@@ -5,10 +5,10 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "recruiter-feedback-taxonomy",
-    "published_at": "2026-11-02",
-    "article_count": 1,
-    "locale_page_count": 2
+    "article_id": "career-sabbatical-decision-framework",
+    "published_at": "2026-11-30",
+    "article_count": 4,
+    "locale_page_count": 8
   },
   "release_queue": [
     {
@@ -438,7 +438,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-11-30"
     },
     {
       "article_id": "offer-risk-evidence-checklist",
@@ -447,7 +448,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-11-30"
     },
     {
       "article_id": "manager-change-career-risk",
@@ -456,11 +458,58 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-11-30"
     },
     {
       "article_id": "career-sabbatical-decision-framework",
       "due_at": "2026-11-06",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "published",
+      "published_at": "2026-11-30"
+    },
+    {
+      "article_id": "internal-promotion-vs-external-offer",
+      "due_at": "2026-12-01",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "skills-portfolio-concentration-risk",
+      "due_at": "2026-12-02",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "recruiter-claim-verification",
+      "due_at": "2026-12-03",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "career-decision-postmortem",
+      "due_at": "2026-12-04",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "ai-review-capacity-budget",
+      "due_at": "2026-12-07",
       "locales": [
         "ja",
         "en"

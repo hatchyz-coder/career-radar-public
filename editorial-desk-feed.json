@@ -2,7 +2,7 @@
   "schema_version": "hdn-editorial-desk-source.v1",
   "source_id": "career_radar",
   "source_label": "CareerRadar",
-  "generated_at": "2026-11-02T14:54:10.365218+09:00",
+  "generated_at": "2026-11-30T06:39:16.291435+09:00",
   "timezone": "Asia/Tokyo",
   "lookback_days": 14,
   "manual_publish_only": true,
@@ -29,63 +29,41 @@
       "manual_publish_only": true
     },
     "selected_today": {
-      "article_id": "recruiter-feedback-taxonomy",
-      "title": "紹介会社のフィードバックを市場データへ変える分類法",
+      "article_id": "career-sabbatical-decision-framework",
+      "title": "キャリア休職・離職期間を選ぶための判断フレーム",
       "phase": "day0",
-      "due_at": "2026-11-02",
+      "due_at": "2026-11-30",
       "posts": {
-        "linkedin": "【紹介会社のフィードバックを市場データへ変える分類法】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n\n#CareerRadar #キャリア #市場価値",
-        "facebook": "【紹介会社のフィードバックを市場データへ変える分類法】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n\n#CareerRadar #キャリア",
-        "x": "【紹介会社のフィードバックを市場データへ変える分類法】\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n#CareerRadar"
+        "linkedin": "【キャリア休職・離職期間を選ぶための判断フレーム】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n\n#CareerRadar #キャリア #市場価値",
+        "facebook": "【キャリア休職・離職期間を選ぶための判断フレーム】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n\n#CareerRadar #キャリア",
+        "x": "【キャリア休職・離職期間を選ぶための判断フレーム】\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n#CareerRadar"
       }
     },
     "due_today": [
       {
-        "article_id": "recruiter-feedback-taxonomy",
-        "title": "紹介会社のフィードバックを市場データへ変える分類法",
+        "article_id": "career-sabbatical-decision-framework",
+        "title": "キャリア休職・離職期間を選ぶための判断フレーム",
         "phase": "day0",
-        "due_at": "2026-11-02",
+        "due_at": "2026-11-30",
         "posts": {
-          "linkedin": "【紹介会社のフィードバックを市場データへ変える分類法】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n\n#CareerRadar #キャリア #市場価値",
-          "facebook": "【紹介会社のフィードバックを市場データへ変える分類法】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n\n#CareerRadar #キャリア",
-          "x": "【紹介会社のフィードバックを市場データへ変える分類法】\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=recruiter-feedback-taxonomy_day0\n#CareerRadar"
-        }
-      },
-      {
-        "article_id": "portfolio-claim-verification",
-        "title": "ポートフォリオの実績主張を公開前に検証するチェック",
-        "phase": "day3",
-        "due_at": "2026-11-02",
-        "posts": {
-          "linkedin": "【3日後にもう一度考えたい：ポートフォリオの実績主張を公開前に検証するチェック】\n\n公開から3日たって、もう一度『ポートフォリオの実績主張を公開前に検証するチェック』を考えます。最初に読んだ時より、自分の経験に置き換えると違う論点が見えることがあります。\n\n記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=portfolio-claim-verification_day3\n\n#CareerRadar #キャリア #市場価値",
-          "facebook": "【3日後にもう一度考えたい：ポートフォリオの実績主張を公開前に検証するチェック】\n\n公開から3日たって、もう一度『ポートフォリオの実績主張を公開前に検証するチェック』を考えます。最初に読んだ時より、自分の経験に置き換えると違う論点が見えることがあります。\n\n記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=portfolio-claim-verification_day3\n\n#CareerRadar #キャリア",
-          "x": "【ポートフォリオの実績主張を公開前に検証するチェック】\n記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=portfolio-claim-verification_day3\n#CareerRadar"
-        }
-      },
-      {
-        "article_id": "ai-work-review-boundary",
-        "title": "AIを使った仕事で人間のレビュー境界を決める方法",
-        "phase": "day7",
-        "due_at": "2026-11-02",
-        "posts": {
-          "linkedin": "【1週間後の問い：AIを使った仕事で人間のレビュー境界を決める方法】\n\n1週間後に『AIを使った仕事で人間のレビュー境界を決める方法』を読み返すなら、知識として理解したかではなく、行動や判断が一つでも変わったかを見ます。\n\nこの1週間で、次の選択肢を増やす行動を一つ実行できたでしょうか。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=ai-work-review-boundary_day7\n\n#CareerRadar #キャリア #市場価値",
-          "facebook": "【1週間後の問い：AIを使った仕事で人間のレビュー境界を決める方法】\n\n1週間後に『AIを使った仕事で人間のレビュー境界を決める方法』を読み返すなら、知識として理解したかではなく、行動や判断が一つでも変わったかを見ます。\n\nこの1週間で、次の選択肢を増やす行動を一つ実行できたでしょうか。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=ai-work-review-boundary_day7\n\n#CareerRadar #キャリア",
-          "x": "【AIを使った仕事で人間のレビュー境界を決める方法】\nこの1週間で、次の選択肢を増やす行動を一つ実行できたでしょうか。\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=ai-work-review-boundary_day7\n#CareerRadar"
+          "linkedin": "【キャリア休職・離職期間を選ぶための判断フレーム】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarで深掘り：\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n\n#CareerRadar #キャリア #市場価値",
+          "facebook": "【キャリア休職・離職期間を選ぶための判断フレーム】\n\n仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。\n\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\n\nCareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。\n\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n\n#CareerRadar #キャリア",
+          "x": "【キャリア休職・離職期間を選ぶための判断フレーム】\n一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-sabbatical-decision-framework_day0\n#CareerRadar"
         }
       }
     ]
   },
-  "item_count": 7,
+  "item_count": 1,
   "warnings": [],
   "items": [
     {
-      "stable_id": "career_radar:2026-11-02:recruiter-feedback-taxonomy",
+      "stable_id": "career_radar:2026-11-30:career-sabbatical-decision-framework",
       "source_id": "career_radar",
       "source_label": "CareerRadar",
-      "article_id": "recruiter-feedback-taxonomy",
-      "published_at": "2026-11-02",
-      "title": "紹介会社のフィードバックを市場データへ変える分類法",
-      "content_version": "7aff9f4b417d2c1c",
+      "article_id": "career-sabbatical-decision-framework",
+      "published_at": "2026-11-30",
+      "title": "キャリア休職・離職期間を選ぶための判断フレーム",
+      "content_version": "282dacdf75585e15",
       "default_state": "ready_for_review",
       "manual_publish_only": true,
       "recommended_platform_order": [
@@ -96,258 +74,24 @@
       "platforms": {
         "linkedin": {
           "priority": "P0",
-          "copy": "【紹介会社のフィードバックを市場データへ変える分類法 / A Taxonomy for Turning Recruiter Feedback into Market Data】\n\n一社の感想を結論にせず、求人在庫、役割適合、証拠不足、条件不一致などに分類して次の検証へつなげます。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_ja\n\nEnglish follows below.\n\nRecruiter feedback is more useful when classified by inventory, role fit, evidence quality, and constraints rather than treated as a verdict.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/recruiter-feedback-taxonomy.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_en"
+          "copy": "【キャリア休職・離職期間を選ぶための判断フレーム / A Decision Framework for a Career Break】\n\n休む・学ぶ・働き方を変える選択を、健康、資金、復帰経路、検証可能な目的から判断します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja\n\nEnglish follows below.\n\nEvaluate a career break through health, runway, return paths, and a purpose that can be reviewed rather than romanticized.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_en\n\n#CareerRadar #キャリア #転職 #市場価値",
+          "url_ja": "https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja",
+          "url_en": "https://career.hdnjapan.com/en/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_en"
         },
         "facebook": {
           "priority": "P1",
-          "copy": "【紹介会社のフィードバックを市場データへ変える分類法】\n\n一社の感想を結論にせず、求人在庫、役割適合、証拠不足、条件不一致などに分類して次の検証へつなげます。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-feedback-taxonomy_ja"
+          "copy": "【キャリア休職・離職期間を選ぶための判断フレーム】\n\n休む・学ぶ・働き方を変える選択を、健康、資金、復帰経路、検証可能な目的から判断します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
+          "url": "https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja"
         },
         "x": {
           "priority": "P2",
-          "copy": "【紹介会社のフィードバックを市場データへ変える分類法】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/recruiter-feedback-taxonomy.html?utm_source=x&utm_medium=social"
+          "copy": "【キャリア休職・離職期間を選ぶための判断フレーム】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=x&utm_medium=social\n#CareerRadar",
+          "url": "https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=x&utm_medium=social"
         }
       },
       "redistribution": {
-        "day_3": "2026-11-05",
-        "day_7": "2026-11-09",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-30:portfolio-claim-verification",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "portfolio-claim-verification",
-      "published_at": "2026-10-30",
-      "title": "ポートフォリオの実績主張を公開前に検証するチェック",
-      "content_version": "e2c5e49930a31aa5",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【ポートフォリオの実績主張を公開前に検証するチェック / A Pre-Publication Verification Check for Portfolio Claims】\n\n公開実績は、帰属・測定期間・守秘義務・第三者の役割・再現条件を確認してから掲載します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_ja\n\nEnglish follows below.\n\nPortfolio claims need attribution, measurement boundaries, confidentiality review, and transfer conditions before publication.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/portfolio-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/portfolio-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【ポートフォリオの実績主張を公開前に検証するチェック】\n\n公開実績は、帰属・測定期間・守秘義務・第三者の役割・再現条件を確認してから掲載します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=portfolio-claim-verification_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【ポートフォリオの実績主張を公開前に検証するチェック】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/portfolio-claim-verification.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-11-02",
-        "day_7": "2026-11-06",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-29:role-authority-interview",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "role-authority-interview",
-      "published_at": "2026-10-29",
-      "title": "面談で役割の意思決定権を確かめる質問",
-      "content_version": "4f854e1a4c92a5bb",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【面談で役割の意思決定権を確かめる質問 / Interview Questions That Reveal Real Decision Authority】\n\n抽象的な「裁量がある」を、予算・人員・優先順位・品質・例外時の権限へ分解して確認します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_ja\n\nEnglish follows below.\n\nVague autonomy becomes testable when interviews clarify authority over budget, people, priorities, quality, and exceptions.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/role-authority-interview.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/role-authority-interview.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【面談で役割の意思決定権を確かめる質問】\n\n抽象的な「裁量がある」を、予算・人員・優先順位・品質・例外時の権限へ分解して確認します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=role-authority-interview_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【面談で役割の意思決定権を確かめる質問】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/role-authority-interview.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-11-01",
-        "day_7": "2026-11-05",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-28:freelance-change-control",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "freelance-change-control",
-      "published_at": "2026-10-28",
-      "title": "フリーランス案件の追加依頼を管理する変更手順",
-      "content_version": "36fde18f0d7288c4",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【フリーランス案件の追加依頼を管理する変更手順 / A Change-Control Workflow for Freelance Scope Requests】\n\n追加依頼を善意で吸収せず、目的・工数・期限・費用・既存成果物への影響を確認して合意を更新します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_ja\n\nEnglish follows below.\n\nScope changes should update purpose, effort, timing, price, and impact instead of being absorbed as invisible extra work.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/freelance-change-control.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/freelance-change-control.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【フリーランス案件の追加依頼を管理する変更手順】\n\n追加依頼を善意で吸収せず、目的・工数・期限・費用・既存成果物への影響を確認して合意を更新します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=freelance-change-control_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【フリーランス案件の追加依頼を管理する変更手順】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/freelance-change-control.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-10-31",
-        "day_7": "2026-11-04",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-27:offer-assumption-log",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "offer-assumption-log",
-      "published_at": "2026-10-27",
-      "title": "転職オファー比較で前提条件を取り違えない記録法",
-      "content_version": "bd7a36ee5e54634d",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【転職オファー比較で前提条件を取り違えない記録法 / An Assumption Log for Comparing Job Offers】\n\n年収や肩書きだけでなく、変動報酬、権限、勤務地、評価条件など未確認の前提を分けて比較します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_ja\n\nEnglish follows below.\n\nOffer comparison improves when unverified assumptions about compensation, authority, location, and evaluation are recorded separately from confirmed terms.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/offer-assumption-log.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/offer-assumption-log.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【転職オファー比較で前提条件を取り違えない記録法】\n\n年収や肩書きだけでなく、変動報酬、権限、勤務地、評価条件など未確認の前提を分けて比較します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=offer-assumption-log_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【転職オファー比較で前提条件を取り違えない記録法】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/offer-assumption-log.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-10-30",
-        "day_7": "2026-11-03",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-26:ai-work-review-boundary",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "ai-work-review-boundary",
-      "published_at": "2026-10-26",
-      "title": "AIを使った仕事で人間のレビュー境界を決める方法",
-      "content_version": "dec43bc0459bb94e",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【AIを使った仕事で人間のレビュー境界を決める方法 / How to Set Human Review Boundaries for AI-Assisted Work】\n\nAI利用の有無ではなく、誤りの影響と検証可能性に応じて、人間が承認すべき箇所と停止条件を設計します。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_ja\n\nEnglish follows below.\n\nHuman review should be placed according to error impact and verifiability, with explicit approval points and stop conditions.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/ai-work-review-boundary.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/ai-work-review-boundary.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【AIを使った仕事で人間のレビュー境界を決める方法】\n\nAI利用の有無ではなく、誤りの影響と検証可能性に応じて、人間が承認すべき箇所と停止条件を設計します。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-work-review-boundary_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【AIを使った仕事で人間のレビュー境界を決める方法】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/ai-work-review-boundary.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-10-29",
-        "day_7": "2026-11-02",
-        "mode": "candidate_only_review_before_repost"
-      }
-    },
-    {
-      "stable_id": "career_radar:2026-10-25:career-evidence-audit-trail",
-      "source_id": "career_radar",
-      "source_label": "CareerRadar",
-      "article_id": "career-evidence-audit-trail",
-      "published_at": "2026-10-25",
-      "title": "キャリア実績の根拠を監査可能な形で残す方法",
-      "content_version": "60161b6b6f2b89fc",
-      "default_state": "ready_for_review",
-      "manual_publish_only": true,
-      "recommended_platform_order": [
-        "linkedin",
-        "facebook",
-        "x"
-      ],
-      "platforms": {
-        "linkedin": {
-          "priority": "P0",
-          "copy": "【キャリア実績の根拠を監査可能な形で残す方法 / How to Keep an Auditable Trail of Career Evidence】\n\n成果の主張を後から検証できるよう、数値・判断・担当範囲・確認資料を守秘義務の範囲で結び付けます。\n\nCareerRadarでは今回、次の3点に分けて整理しました。\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n記事はこちら\nhttps://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_ja\n\nEnglish follows below.\n\nCareer claims become more credible when metrics, decisions, scope, and permitted evidence remain traceable without exposing confidential data.\n\nRead the full article:\nhttps://career.hdnjapan.com/en/articles/career-evidence-audit-trail.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_en\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url_ja": "https://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_ja",
-          "url_en": "https://career.hdnjapan.com/en/articles/career-evidence-audit-trail.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_en"
-        },
-        "facebook": {
-          "priority": "P1",
-          "copy": "【キャリア実績の根拠を監査可能な形で残す方法】\n\n成果の主張を後から検証できるよう、数値・判断・担当範囲・確認資料を守秘義務の範囲で結び付けます。\n\nキャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。\n\nでも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。\n\n今回のCareerRadarでは、\n・市場の反応を一つの評価で決めない\n・実績を外部から確認できる形へ変える\n・次の行動を小さく試して更新する\nという視点で整理しました。\n\nこのテーマを、自分の次のキャリア判断にどう使えるでしょうか。\n\n転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。\n\nhttps://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_ja\n\n#CareerRadar #キャリア #転職 #市場価値",
-          "url": "https://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-evidence-audit-trail_ja"
-        },
-        "x": {
-          "priority": "P2",
-          "copy": "【キャリア実績の根拠を監査可能な形で残す方法】\n一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。\nhttps://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=x&utm_medium=social\n#CareerRadar",
-          "url": "https://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html?utm_source=x&utm_medium=social"
-        }
-      },
-      "redistribution": {
-        "day_3": "2026-10-28",
-        "day_7": "2026-11-01",
+        "day_3": "2026-12-03",
+        "day_7": "2026-12-07",
         "mode": "candidate_only_review_before_repost"
       }
     }
