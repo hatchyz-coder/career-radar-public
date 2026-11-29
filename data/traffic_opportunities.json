@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-10-29",
-    "end_date": "2026-11-25",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-26",
     "days": 28
   },
-  "source_generated_at": "2026-11-28T03:29:30+00:00",
+  "source_generated_at": "2026-11-29T02:35:40+00:00",
   "input_rows": 21,
   "scored_rows": 21,
   "summary": {
@@ -14,23 +14,23 @@
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
-    "long_term": 2,
-    "observe": 19
+    "long_term": 1,
+    "observe": 20
   },
   "top_opportunities": [
     {
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 21,
       "ctr": 0.0,
-      "position": 81.26,
+      "position": 82.29,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.1,
       "category": "long_term",
       "recommended_action": "cluster_or_expand",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
-      "priority_score": 32.6
+      "priority_score": 33.3
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -47,20 +47,6 @@
       "priority_score": 31.8
     },
     {
-      "query": "転職エージェント 副業",
-      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 69.6,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "long_term",
-      "recommended_action": "cluster_or_expand",
-      "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
-      "priority_score": 27.9
-    },
-    {
       "query": "転職エージェントを選ぶ際の比較ポイントを教えてください。",
       "page": "https://career.hdnjapan.com/ja/articles/career-agent-comparison-framework.html",
       "clicks": 0,
@@ -75,18 +61,18 @@
       "priority_score": 24.6
     },
     {
-      "query": "フリーランス 転向 タイミング",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
+      "query": "転職エージェント 副業",
+      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 15.0,
-      "expected_ctr": 0.015,
+      "position": 70.44,
+      "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 23.2
+      "priority_score": 17.2
     },
     {
       "query": "人材 アフィリエイト",
@@ -117,20 +103,6 @@
       "priority_score": 16.0
     },
     {
-      "query": "0地点 転職",
-      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0.0,
-      "position": 42.57,
-      "expected_ctr": 0.008,
-      "estimated_missed_clicks": 0.1,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 15.7
-    },
-    {
       "query": "実査 データ分析",
       "page": "https://career.hdnjapan.com/ja/articles/career-evidence-audit-trail.html",
       "clicks": 0,
@@ -143,6 +115,20 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 14.8
+    },
+    {
+      "query": "0地点 転職",
+      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 42.17,
+      "expected_ctr": 0.008,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 14.7
     },
     {
       "query": "フリーランス 転向 タイミング",
@@ -185,6 +171,20 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 12.1
+    },
+    {
+      "query": "フリーランス 転向 タイミング",
+      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 28.0,
+      "expected_ctr": 0.008,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 10.4
     },
     {
       "query": "株式会社hdnコーポレーション",
