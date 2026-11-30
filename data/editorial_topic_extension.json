@@ -35,7 +35,12 @@
     "skills-portfolio-concentration-risk",
     "recruiter-claim-verification",
     "career-decision-postmortem",
-    "ai-review-capacity-budget"
+    "ai-review-capacity-budget",
+    "probation-period-exit-signals",
+    "internal-transfer-vs-resignation",
+    "remote-work-compensation-geography",
+    "reference-check-preparation",
+    "bonus-timing-job-change"
   ],
   "topics": {
     "40s-market-value-reset": {
@@ -3363,114 +3368,82 @@
       "section_copy": [
         {
           "ja": [
-            "「約束と確定を分ける」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、昇進の打診とオファーの文面を並べ、内示・内定通知・契約書など文書で確定している条件と、面談での口頭の見通しにとどまる条件を分けます。第1の観点では、誰がいつ何を述べたかと、その根拠になる資料をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、約束と確定を分けるを抽象論で終わらせず、手元にある2つの選択肢へ当てはめます。例えば「来期には昇進させる」「裁量は大きい」といった表現を、評価会議の日程、役職定義、決裁権限の上限といった確認可能な単位へ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い解釈だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、約束と確定を分けるについて反対の証拠も探します。過去に内示が取り消された例、組織変更で役職そのものが消えた例、オファー条件が最終契約で変わった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、発言者、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、約束と確定を分けるから「次に何をするか」まで落とし込みます。未確定の条件が大きければ書面化を求める、時期が曖昧なら確認期限を置く、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「来期は君を上げるつもりだ」は約束であって、確定ではない。確定とは、役職・報酬・開始日が文書に残っている状態を言う。",
+            "社内の打診は好意として受け取り、比較表には書くな。オファーレターに書かれた条件だけを、同じ表に載せる資格がある。"
           ],
           "en": [
-            "“Separate promises from confirmed terms” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by placing the promotion discussion and the external offer side by side, separating terms confirmed in documents such as appointment notices, offer letters, and contracts from expectations stated only in conversation. For review point 1, record who said what, when, and which document supports it, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn separate promises from confirmed terms into a concrete case rather than an abstract principle. Take the two options actually in front of you and translate phrases such as “promotion next term” or “broad authority” into checkable units: the evaluation calendar, the written role definition, and the approval limit attached to the title. If an exception materially changes the conclusion, write the exception explicitly so one favorable reading is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate promises from confirmed terms. Review cases where an informal appointment was withdrawn, a reorganization removed the role itself, or final contract terms differed from what was discussed at offer stage. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, speakers, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the separate promises from confirmed terms review with a next action. If a material term is unconfirmed, request it in writing; if timing is vague, set a confirmation deadline; if a promise cannot be documented, price it as uncertain inside the comparison. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened."
+            "\"We intend to promote you next term\" is a promise, not a confirmed term. A term is confirmed only when title, pay, and start date exist in writing.",
+            "Accept the internal hint graciously, but keep it off the comparison table. Only what an offer letter states in writing earns a row next to it."
           ]
         },
         {
           "ja": [
-            "「権限と予算を比較する」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、肩書きの上下ではなく、採用・評価・支出のそれぞれについて、誰が最終決裁を持つのかを両案で書き出します。第2の観点では、予算の金額そのものより、配分の変更や追加要求をどこまで自分の判断で進められるかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、権限と予算を比較するを抽象論で終わらせず、直近の意思決定場面に当てはめます。例えば「チームを持てる」と言われた場合、メンバーの評価者なのか、採用の最終判断者なのか、単なる推薦者なのかで実態は大きく変わります。具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更できたかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、権限と予算を比較するについて反対の証拠も探します。役職は上がったが決裁上限は変わらなかった例、予算は付いたが執行に毎回承認が要った例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば決裁規程の該当箇所、金額の上限、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、権限と予算を比較するから「次に何をするか」まで落とし込みます。権限の範囲が曖昧なら具体的な決裁事例を質問する、予算の執行条件が弱ければ交渉する、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "肩書きの格ではなく、決められる範囲を比べろ。採用、予算、優先順位。その3つに触れない昇進は、責任だけが増えた異動だ。",
+            "外部オファーも同じ物差しで測る。面談で「何を決められますか」と聞けない候補者は、入社後に気づいて驚くことになる。"
           ],
           "en": [
-            "“Compare authority and budget” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by writing down, for both options, who holds final approval over hiring, evaluation, and spending, instead of comparing titles at face value. For review point 2, record not only the size of the budget but how far you can reallocate it or request additions on your own judgment, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn compare authority and budget into a concrete case rather than an abstract principle. When an option says you will “lead a team,” establish whether that means you evaluate the members, make final hiring decisions, or only recommend candidates, because the operating reality differs sharply. Choose one recent decision and reconstruct who initiated it, what conditions applied, and what you were actually able to change. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about compare authority and budget. Review cases where the title rose but the approval limit did not, where a budget existed but every spend needed separate approval, or where actual authority differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Approval-rule references, monetary limits, scope boundaries, and source records make the conclusion easier to audit later.",
-            "End the compare authority and budget review with a next action. If the scope of authority is unclear, ask for a concrete approval example; if budget execution terms are weak, negotiate them before deciding; if evidence is thin, treat the claimed authority as unverified in the comparison. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened."
+            "Compare decision scope, not title prestige. Hiring, budget, and priorities: a promotion that touches none of these is a transfer with extra responsibility.",
+            "Apply the same ruler to the external offer. If you cannot ask \"what will I be able to decide?\" in the interview, you will learn the answer after joining, the hard way."
           ]
         },
         {
           "ja": [
-            "「実現時期を確認する」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、昇進の発令時期と外部オファーの入社・条件適用時期を、評価サイクルや決算期などの組織の暦に当てはめて書き出します。第3の観点では、「来期」「早期に」といった表現を、具体的な年月と、その時期を決める会議体や条件をセットで残します。前提は短いメモでも固定しておきます。",
-            "実務では、実現時期を確認するを抽象論で終わらせず、過去の実績に当てはめます。例えば同じ部署で昇進打診から発令まで何か月かかったか、内定から条件確定まで何が起きたかを一つ選び、誰が判断し、どの条件で遅れたかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、実現時期を確認するについて反対の証拠も探します。昇進が組織変更で1年先送りになった例、オファーの入社時期が事業都合で変わった例、試用期間の終了条件が説明と違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、実現時期を確認するから「次に何をするか」まで落とし込みます。時期が未確定なら確認の期限と確認先を決める、遅延時の扱いが曖昧なら条件として交渉する、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "昇進が「いつか」なら、それは条件ではなく希望だ。期日、評価会議の日程、承認者の名前。3つ言えない話は比較の土台に乗らない。",
+            "外部の開始日は契約で固まる。固まらない社内の予定と並べるときは、実現確率で割り引いて読むのが公平な比較だ。"
           ],
           "en": [
-            "“Verify timing” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by mapping when the promotion would actually take effect and when the external offer's start and conditions apply onto the organization's calendar, such as evaluation cycles and fiscal periods. For review point 3, convert expressions like “next term” or “soon” into a specific month plus the meeting or condition that decides it, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn verify timing into a concrete case rather than an abstract principle. Use precedent: how long a comparable promotion in the same department took from discussion to appointment, and what happened between offer and final terms in a comparable hire. Reconstruct who decided, which conditions caused delay, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about verify timing. Review cases where a promotion slipped a full year after a reorganization, where a start date moved for business reasons, or where probation conditions differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the verify timing review with a next action. If timing is unconfirmed, set who will confirm it and by when; if the treatment of a delay is ambiguous, negotiate it as a condition; if the timeline cannot be evidenced, discount the option's value accordingly. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened."
+            "A promotion scheduled for \"sometime\" is a hope, not a term. A date, a review-board schedule, and an approver's name: without all three, it does not belong in a comparison.",
+            "An external start date is fixed by contract. When you line it up against an unfixed internal plan, discount the plan by its probability. That is what a fair comparison looks like."
           ]
         },
         {
           "ja": [
-            "「成果の持ち運びやすさを見る」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、現在の成果のうち、社外でも説明できる形で残っているものと、社内の文脈がなければ伝わらないものを分けます。第4の観点では、数字の根拠、担当範囲、自分の寄与を切り分けられるかどうかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、成果の持ち運びやすさを見るを抽象論で終わらせず、代表的な成果を一つ選んで当てはめます。例えば売上や改善の実績について、市場の条件と自分の判断のどちらが結果を動かしたのか、誰が依頼し、どの条件で判断し、何を変更したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、成果の持ち運びやすさを見るについて反対の証拠も探します。社内では評価されたが社外の面接で再現性を疑われた例、数字が組織の追い風で説明できてしまった例、守秘のため核心を示せなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、成果の持ち運びやすさを見るから「次に何をするか」まで落とし込みます。証拠が弱ければ、残る期間で外部に示せる成果や推薦の形を作る、説明できない数字は比較表から外す、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "今の会社でしか通用しない実績は、昇進しても外では値が付かない。数字、判断、成果物が社外の言葉で説明できるかを確認しろ。",
+            "外部オファーは、その逆のテストになる。新しい環境でも再現できる実績の上に立つ提案かどうかを見極める材料になる。"
           ],
           "en": [
-            "“Assess portable evidence” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by separating results that can be explained outside the company in documented form from results that only make sense inside its internal context. For review point 4, record whether the numbers, your scope, and your individual contribution can be separated from the team's and the market's, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn assess portable evidence into a concrete case rather than an abstract principle. Choose one representative result, such as a revenue gain or a process improvement, and reconstruct who initiated it, what conditions applied, which decisions were yours, and what outcome was observed. Replace labels such as “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about assess portable evidence. Review cases where internal praise did not survive external interview scrutiny, where results were explained by market tailwinds, or where confidentiality blocked showing the core evidence. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the assess portable evidence review with a next action. If evidence is thin, use the remaining time to create externally presentable proof or references; if a number cannot be explained, remove it from the comparison rather than letting it inflate one option. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened."
+            "Results that only make sense inside your current company carry no price outside, promotion or not. Check whether your outcomes, decisions, and artifacts can be explained in language an outsider understands.",
+            "An external offer runs the test in reverse. It shows whether your record stands on evidence that travels, which is exactly the information a promotion discussion rarely gives you."
           ]
         },
         {
           "ja": [
-            "「人間関係コストを見積もる」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、昇進すれば同僚との関係がどう変わり、退職すればどの関係が切れ、どちらでも維持できる関係はどれかを書き出します。第5の観点では、感情論ではなく、推薦者、顧客接点、情報源といった実務上のつながりをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、人間関係コストを見積もるを抽象論で終わらせず、具体的な相手を一人ずつ当てはめます。例えば昇進で評価する側に回る相手、退職で競合関係になる相手、転職後も相談できる相手を選び、それぞれ何が変わり、何が観測できるかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、人間関係コストを見積もるについて反対の証拠も探します。退職しても関係が続いた例、逆に残ったことで関係が悪化した例、引き止め交渉で評価が変わった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば関係の種類、接点の頻度、最後の接点を追記し、後から検証できる状態にします。",
-            "最終的には、人間関係コストを見積もるから「次に何をするか」まで落とし込みます。失うと大きい関係には先に連絡の機会を作る、競業や守秘の制約があれば条件を確認する、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "残るコストは、同僚との関係が「昇進した人」として作り直されることだ。昨日までの同僚が、明日から部下になる。その摩擦は給与明細に載らない。",
+            "移るコストは、信頼の残高がゼロに戻ることだ。どちらにも値札がある。無料に見える側にも、必ず請求書は後から来る。"
           ],
           "en": [
-            "“Estimate relationship costs” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by listing how key relationships change under each option: which ties shift if you become a colleague's evaluator, which end if you leave, and which survive either way. For review point 5, record practical connections such as references, client access, and information sources rather than general feelings, and note them rather than relying on memory or a confident verbal summary.",
-            "Turn estimate relationship costs into a concrete case rather than an abstract principle. Go person by person: someone you would start evaluating after promotion, someone who becomes a competitor after a move, and someone who would remain an advisor. For each, reconstruct what changes, what stays, and what outcome could be observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about estimate relationship costs. Review cases where relationships survived a resignation, where staying damaged a relationship instead, or where a retention negotiation changed how someone was evaluated. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Relationship type, contact frequency, scope boundaries, and last-contact dates make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the estimate relationship costs review with a next action. If a valuable relationship is at risk, create a contact opportunity before deciding; if non-compete or confidentiality limits affect a tie, verify those conditions first. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Staying has a price: relationships get rebuilt around you as \"the one who got promoted.\" Yesterday's peers become tomorrow's reports, and that friction never appears on a payslip.",
+            "Leaving has a price too: your trust balance resets to zero. Both options carry a cost. The one that looks free simply sends the invoice later."
           ]
         },
         {
           "ja": [
-            "「報酬の変動条件を揃える」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、基本給だけでなく賞与、インセンティブ、退職金、株式報酬などの構成要素と、それぞれの変動条件を両案で同じ項目に並べます。第6の観点では、満額の想定ではなく、標準的な評価だった場合に実際に支払われる水準をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、報酬の変動条件を揃えるを抽象論で終わらせず、過去の実績値に当てはめます。例えば賞与が「業績連動」とされる場合、直近数年で実際に何か月分支払われたか、評価分布のどこにいればいくらになるかを一つ選び、分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、報酬の変動条件を揃えるについて反対の証拠も探します。初年度だけ高く翌年下がった例、インセンティブの対象期間がずれて受け取れなかった例、昇進しても手当の廃止で総額が変わらなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、算定式、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、報酬の変動条件を揃えるから「次に何をするか」まで落とし込みます。変動幅が読めない項目は下限で評価する、保証範囲が曖昧なら書面で確認する、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "基本給だけで比べるな。賞与の算定条件、昇給の実績、退職金、残業の扱い。前提が違う数字を並べても、比較ではなく気分の問題になる。",
+            "外部の提示額は初年度の条件にすぎない。2年目以降に何が変わるかを聞き、社内の実績ベースの伸びと同じ土俵に載せろ。"
           ],
           "en": [
-            "“Normalize compensation conditions” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by aligning both options on the same components: base salary, bonus, incentives, retirement benefits, and equity, together with the conditions that make each vary. For review point 6, record the level actually paid under a standard evaluation, not the maximum scenario, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn normalize compensation conditions into a concrete case rather than an abstract principle. Where a bonus is described as performance-linked, reconstruct what was actually paid in recent years and what evaluation position produced which amount. Choose one component and decompose who decides it, under what formula, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about normalize compensation conditions. Review cases where pay was high only in the first year, where an incentive period shifted and nothing was received, or where a promotion left total pay unchanged after an allowance was removed. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, calculation formulas, and source records make the conclusion easier to audit later.",
-            "End the normalize compensation conditions review with a next action. If a component's range cannot be estimated, value it at its floor; if the guaranteed portion is ambiguous, confirm it in writing before deciding. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next decision."
+            "Never compare base salary alone. Bonus formulas, raise history, retirement terms, and overtime treatment change the real number. Figures built on different assumptions produce a mood, not a comparison.",
+            "An external offer is a first-year figure. Ask what changes in year two, and place it against your internal track record of actual increases, on the same footing."
           ]
         },
         {
           "ja": [
-            "「撤退可能性を比較する」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、選んだ後に合わなかった場合、元の役割へ戻れるか、社内で異動できるか、再転職までの期間とコストはどの程度か、両案で書き出します。第7の観点では、戻る先の有無だけでなく、戻る判断をいつまでに下す必要があるかという期限をセットで残します。",
-            "実務では、撤退可能性を比較するを抽象論で終わらせず、具体的な失敗場面を一つ選んで当てはめます。例えば昇進後に役割が合わなかった場合の異動実績、転職後に試用期間で終了した場合の選択肢など、誰が判断し、どの条件で何が起きたかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、撤退可能性を比較するについて反対の証拠も探します。戻れると思ったが席がなかった例、逆に早期に動いたことで選択肢が残った例、競業制限で同業へ戻れなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、対象期間、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、撤退可能性を比較するから「次に何をするか」まで落とし込みます。撤退コストが高い側には検証期間や条件を厚くする、戻り先が不確かなら先に確認する、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "失敗したときに戻れるか。社内昇進は元の役割に戻る交渉がまだ可能だが、外部へ出れば戻り道は基本的に閉じる。",
+            "逆に、残って失敗する方が取り返しがつかない場合もある。市場での賞味期限は、社内の席より先に切れることがある。"
           ],
           "en": [
-            "“Compare reversibility” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by writing down, for both options, what happens if the choice does not fit: whether you can return to the previous role, move internally, or search again, and what time and cost that would take. For review point 7, record not only whether a way back exists but the deadline by which a return decision must be made, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn compare reversibility into a concrete case rather than an abstract principle. Choose one failure scenario, such as a promotion that mismatched the role or a move that ended during probation, and reconstruct who decided, under what conditions, and what options actually remained. Replace labels such as “low risk” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about compare reversibility. Review cases where an expected return seat no longer existed, where acting early preserved options, or where a non-compete blocked returning to the same industry. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, applicable periods, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the compare reversibility review with a next action. If one option carries high exit costs, add verification steps or conditions to that side; if a return path is uncertain, confirm it before committing. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Ask what happens if it fails. After an internal promotion, negotiating a return to your old role may still be possible. After leaving, that door is normally closed.",
+            "The reverse can also be true: staying and stalling may be the irreversible move. Your market shelf life can expire before your internal seat does."
           ]
         },
         {
           "ja": [
-            "「期限を決めて選ぶ」は、社内昇進と外部オファーを同じ基準で比較する方法を実務で扱ううえで外せない確認点です。最初に、オファーの回答期限、昇進判断の確定日、現職への引き継ぎに必要な期間を一つの暦に並べ、自分が決める日を先に置きます。第8の観点では、期限までに揃える情報と、揃わなかった場合にどの前提で決めるかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、期限を決めて選ぶを抽象論で終わらせず、直近の判断に当てはめます。例えば情報収集を続けるほど確度は上がりますが、オファーの有効期限や現職の評価確定が先に来る場面を一つ選び、誰が何をいつまでに決めるのかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、期限を決めて選ぶについて反対の証拠も探します。期限を延ばしたことで条件が悪化した例、急いで決めて確認不足が残った例、回答を保留して双方の選択肢を失った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、残りの確認項目、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、期限を決めて選ぶから「次に何をするか」まで落とし込みます。決定期限を暦に入れる、未確認事項には判断への影響度を付ける、決めたら関係者へ順序立てて伝える、といった具体的な行動に変換します。社内昇進と外部オファーを同じ基準で比較する方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "比較は、締切があって初めて判断になる。決める日を先に置き、その日までに揃わない情報は「無いもの」として扱え。",
+            "期限を過ぎても迷うなら、足りないのは情報ではなく優先順位だ。何を一番守りたいか。それを決めれば、答えはほぼ出ている。"
           ],
           "en": [
-            "“Make the decision by a defined date” is a core control point when applying How to Compare an Internal Promotion with an External Offer in real work. Start by placing the offer's response deadline, the date the promotion decision becomes final, and the handover period your current role needs onto one calendar, then set your own decision date first. For review point 8, record which information must be ready by that date and which assumptions you will decide under if it is not, rather than relying on memory or a confident verbal summary.",
-            "Turn make the decision by a defined date into a concrete case rather than an abstract principle. More research raises confidence, but deadlines arrive first: choose the binding one, such as the offer expiry or the current employer's evaluation lock, and reconstruct who must decide what by when. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about make the decision by a defined date. Review cases where extending a deadline worsened the terms, where deciding in haste left material facts unchecked, or where holding both options open lost both. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, remaining unknowns, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the make the decision by a defined date review with a next action. Put the decision date on the calendar, attach an impact rating to each remaining unknown, and once decided, notify stakeholders in a deliberate order. How to Compare an Internal Promotion with an External Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "A comparison becomes a decision only when it has a deadline. Set the date first, and treat any information that has not arrived by then as information you do not have.",
+            "If you still hesitate past the deadline, what you lack is not information but priorities. Decide what you are protecting most, and the answer is usually already there."
           ]
         }
       ]
@@ -3517,114 +3490,82 @@
       "section_copy": [
         {
           "ja": [
-            "「スキルを利用環境と分ける」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、自分のスキルの説明文から会社名、製品名、社内制度の名前を取り除き、それでも成立する部分と成立しない部分を分けます。第1の観点では、スキルの本体と、それが機能した前提条件である環境をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、スキルを利用環境と分けるを抽象論で終わらせず、代表的な実績に当てはめます。例えば「業務改善ができる」という主張について、社内の承認フローや既存の顧客基盤があったから成立したのか、環境が変わっても再現できるのかを、誰が依頼し、どの条件で判断し、何を変更したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、スキルを利用環境と分けるについて反対の証拠も探します。社外の案件や副業で同じ手法が通用しなかった例、逆に環境が変わっても結果が出た例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、スキルを利用環境と分けるから「次に何をするか」まで落とし込みます。環境依存が大きいスキルには移転の検証機会を作る、汎用部分は言語化して証拠に残す、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「この会社の、この製品の、この手順に詳しい」はスキルではない。環境の知識だ。環境が消えれば、一緒に消える。",
+            "スキルとは、場所を変えても再現できる判断と技術のことだ。まず自分の実績を、環境の知識と持ち運べる能力に仕分けろ。"
           ],
           "en": [
-            "“Separate skill from operating context” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by removing the employer name, product names, and internal system names from the description of each skill, then separate what still holds from what collapses without them. For review point 1, record the skill itself together with the environmental conditions that made it work, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn separate skill from operating context into a concrete case rather than an abstract principle. Take a representative achievement behind a claim such as “I improve operations” and reconstruct whether it depended on internal approval flows or an existing customer base, or whether it would reproduce in a different setting. Record who initiated the work, what conditions applied, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate skill from operating context. Review cases where the same method failed in an external project or side engagement, where results did reproduce in a new environment, or where a metric could not be repeated. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the separate skill from operating context review with a next action. If a skill is heavily environment-dependent, create a small opportunity to test its transfer; if a portion is general, document it as evidence while the details are fresh. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "\"Deep knowledge of this company, this product, this procedure\" is not a skill. It is knowledge of an environment, and it disappears when the environment does.",
+            "A skill is a judgment or technique you can reproduce somewhere else. Start by sorting your record into environment knowledge and portable capability."
           ]
         },
         {
           "ja": [
-            "「企業固有知識を識別する」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、日々の判断で使っている知識を、業界共通の知識、その会社の制度・製品・顧客に固有の知識、個人の評判に依存する知識へ分類します。第2の観点では、固有知識の割合だけでなく、それを学ぶのに要した年数と、他社で再取得するコストをセットで残します。",
-            "実務では、企業固有知識を識別するを抽象論で終わらせず、直近の業務判断に当てはめます。例えば障害対応や価格判断の場面を一つ選び、使った知識の出所が公開情報か、社内文書か、特定の顧客との履歴かを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、企業固有知識を識別するについて反対の証拠も探します。固有だと思った知識が業界標準だった例、逆に汎用だと思った手順がその会社の例外運用だった例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば知識の出所、最終利用日、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、企業固有知識を識別するから「次に何をするか」まで落とし込みます。固有知識が多い場合は隣接する共通知識への読み替えを進める、共通知識は外部の資格や公開資料で裏付ける、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "社内略語、独自ツール、特定の承認フロー。社外で説明に3分以上かかる知識は、固有知識の疑いが濃い。",
+            "固有知識は無価値ではない。ただし、それは今の会社の中でのみ換金できる通貨だ。両替できない資産は、資産として数え方を変える。"
           ],
           "en": [
-            "“Identify employer-specific knowledge” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by classifying the knowledge used in daily decisions into industry-common knowledge, knowledge specific to this employer's systems, products, and clients, and knowledge that rests on personal reputation. For review point 2, record not only the share of specific knowledge but the years it took to acquire and the cost of reacquiring it elsewhere, rather than relying on memory or a confident verbal summary.",
-            "Turn identify employer-specific knowledge into a concrete case rather than an abstract principle. Choose one recent judgment, such as an incident response or a pricing decision, and reconstruct whether the knowledge behind it came from public sources, internal documents, or history with a specific client. Record who initiated the work, what conditions applied, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about identify employer-specific knowledge. Review cases where supposedly specific knowledge turned out to be industry standard, where an assumed general procedure was actually a company exception, or where actual practice differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Knowledge sources, last-used dates, scope boundaries, and source records make the conclusion easier to audit later.",
-            "End the identify employer-specific knowledge review with a next action. If specific knowledge dominates, translate it into adjacent common knowledge; if common knowledge is present, corroborate it with external credentials or public references. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Internal acronyms, proprietary tools, a unique approval flow: knowledge that needs three minutes of explanation outside the company is probably employer-specific.",
+            "Specific knowledge is not worthless. It is a currency that only converts inside your current employer, and assets that cannot be exchanged must be counted differently."
           ]
         },
         {
           "ja": [
-            "「市場で使う証拠を集める」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、採用担当者や顧客など社外の相手が読んで判断できる証拠が何かを、職務経歴書、公開資料、推薦、数値実績の形で棚卸しします。第3の観点では、証拠の量より、第三者が自分の担当範囲と寄与を確認できるかどうかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、市場で使う証拠を集めるを抽象論で終わらせず、最も強い実績を一つ選んで当てはめます。例えば改善実績について、社外の読者が前提条件を理解できるか、数字の母数と期間が示せるか、守秘に触れずに寄与を切り分けられるかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、市場で使う証拠を集めるについて反対の証拠も探します。社内評価は高いが外部に示せる材料がなかった例、数字はあるが再現性を疑われた例、推薦が得られなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、市場で使う証拠を集めるから「次に何をするか」まで落とし込みます。不足する証拠は現在の業務の中で作る計画に変える、古い証拠は更新する、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "市場の言葉で書かれた証拠を用意しろ。求人票の要件に対応する成果、第三者が確認できる成果物、数字の前提まで書かれた記録だ。",
+            "社内の表彰状は市場で読み替えてもらえない。翻訳の手間は、売る側が引き受けるものだ。"
           ],
           "en": [
-            "“Collect market-facing evidence” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by inventorying what an external reader such as a hiring manager or client could actually judge: resumes, public work, references, and quantified results. For review point 3, record whether a third party can verify your scope and contribution from the material, not just how much material exists, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn collect market-facing evidence into a concrete case rather than an abstract principle. Take your strongest achievement and test whether an outside reader can understand its context, see the denominator and period behind its numbers, and separate your contribution without breaching confidentiality. Reconstruct who initiated it, what conditions applied, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about collect market-facing evidence. Review cases where internal ratings were high but nothing presentable existed externally, where numbers existed but reproducibility was questioned, or where a reference could not be obtained. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the collect market-facing evidence review with a next action. If a category of evidence is missing, plan to create it inside current work; if key evidence is aging, refresh it while verification is still possible. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Prepare evidence written in the market's language: outcomes mapped to posting requirements, artifacts a third party can inspect, and records that state the assumptions behind the numbers.",
+            "An internal award certificate does not get translated by the market. Translation is the seller's job, and the seller is you."
           ]
         },
         {
           "ja": [
-            "「隣接職種で試す」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、現在のスキルがそのまま使える隣接職種を2つから3つ挙げ、それぞれで不足する要件と、既存の証拠で代替できる要件を分けます。第4の観点では、希望や適性の印象ではなく、求人要件と自分の証拠の突き合わせ結果をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、隣接職種で試すを抽象論で終わらせず、小さな検証に当てはめます。例えば隣接職種の求人を10件読み、共通して求められる要件を抽出する、社内の兼務や副業で一部業務を試す、といった場面を一つ選び、どの条件で何が観測できたかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、隣接職種で試すについて反対の証拠も探します。要件は満たすのに書類で落ちた例、逆に不足を補う学習で通過した例、職種名は同じでも実務が大きく違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば求人の出所、日付、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、隣接職種で試すから「次に何をするか」まで落とし込みます。不足が小さい職種には証拠の整備を進める、不足が大きい職種には学習か実務機会を置く、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "隣の職種の求人を読み、自分の実績がどこまで刺さるか試せ。応募は最後の手段で、最初は読み比べで十分だ。",
+            "刺さらない部分が、集中の正体だ。足りないのは経験そのものではなく、隣の市場が読める形の証拠であることが多い。"
           ],
           "en": [
-            "“Test adjacent roles” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by naming two or three adjacent roles your current skills could serve, then separate the requirements you already meet with evidence from those you lack. For review point 4, record the result of matching actual job requirements against your evidence, not impressions of fit or preference, and keep it rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn test adjacent roles into a concrete case rather than an abstract principle. Run a small test: read ten postings for one adjacent role and extract the recurring requirements, or trial part of the work through an internal assignment or a side engagement. Reconstruct which conditions were tested and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about test adjacent roles. Review cases where requirements were met but screening still failed, where targeted learning closed a gap, or where the same job title hid very different work. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Posting sources, dates, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the test adjacent roles review with a next action. If the gap for a role is small, prepare the missing evidence; if it is large, place a learning step or a practical trial before relying on that path. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Read postings for adjacent roles and test how far your record reaches. Applications come later; comparison comes first.",
+            "Where your record fails to land is the shape of your concentration. What is usually missing is not experience itself, but evidence written in a form the adjacent market can read."
           ]
         },
         {
           "ja": [
-            "「陳腐化の兆候を確認する」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、自分の主力スキルについて、求人件数、単価、社内での代替手段の登場など、外部から観測できる変化の指標を決めます。第5の観点では、危機感や楽観ではなく、指標の向きと変化の速度をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、陳腐化の兆候を確認するを抽象論で終わらせず、直近の市場データに当てはめます。例えば同じ職種の求人で求められる技術要件が1年前とどう変わったか、自動化や外部委託に置き換わった業務がどれかを一つ選び、誰が何を根拠に判断したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、陳腐化の兆候を確認するについて反対の証拠も探します。衰退と言われた技術の需要が特定業界で残った例、逆に安定と思われた業務が急に置き換わった例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、調査範囲、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、陳腐化の兆候を確認するから「次に何をするか」まで落とし込みます。兆候が強いスキルには依存度を下げる計画を置く、観測が足りなければ指標の定期取得を決める、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "求人票から自分の主力技術の名前が減っていく。それが最初の兆候だ。次に来るのは、新規案件ではなく保守案件ばかり回ってくる変化だ。",
+            "兆候は感情ではなく件数で追え。四半期ごとに、求人の出現頻度と自分の案件の内訳を記録するだけでいい。"
           ],
           "en": [
-            "“Observe obsolescence signals” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by choosing externally observable indicators for your core skills, such as posting volume, market rates, and the arrival of substitutes like automation or outsourcing inside your own organization. For review point 5, record the direction and speed of those indicators rather than anxiety or optimism, and keep the record rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn observe obsolescence signals into a concrete case rather than an abstract principle. Compare the technical requirements in current postings for your role with those from a year ago, or identify which of your tasks have already been replaced by automation or external providers. Reconstruct who judged the change, on what evidence, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about observe obsolescence signals. Review cases where a supposedly declining technology kept demand in a specific industry, where stable work was replaced abruptly, or where a reported trend failed to reproduce in the data. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, survey scope, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the observe obsolescence signals review with a next action. If signals are strong for a core skill, plan to reduce dependence on it; if observation is thin, schedule regular collection of the chosen indicators. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "The first signal is your core technology appearing in fewer postings. The next is quieter: new-build work stops coming to you, and only maintenance remains.",
+            "Track signals as counts, not feelings. Once a quarter, record how often the market asks for your skills and what mix of work actually reaches you."
           ]
         },
         {
           "ja": [
-            "「学習投資を優先順位付けする」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、学習候補を、集中リスクを下げる効果、証拠化までの期間、現在の業務での利用機会の3点で並べ替えます。第6の観点では、興味の強さではなく、どの不足を埋めると選択肢が増えるのかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、学習投資を優先順位付けするを抽象論で終わらせず、直近の学習計画に当てはめます。例えば候補が3つある場合、それぞれ何週間で何が作れるようになり、どの職種や案件の要件に効くのかを一つずつ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、学習投資を優先順位付けするについて反対の証拠も探します。学んだが使う機会がなく証拠化できなかった例、逆に小さな学習が案件獲得に直結した例、想定より習得に時間がかかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば学習時間、費用、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、学習投資を優先順位付けするから「次に何をするか」まで落とし込みます。最優先の1件に期間と成果物の形を決めて着手する、優先度の低い候補は保留として明示する、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "学ぶべきは「流行」ではなく「隣接性」だ。今の実績と地続きで、別の市場でも読める能力に投資しろ。",
+            "投資の順番は、証拠化の速さで決める。学んだ直後に成果物として見せられるものから手を付けろ。"
           ],
           "en": [
-            "“Prioritize learning investment” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by ranking learning candidates on three points: how much they reduce concentration risk, how long they take to become evidence, and whether current work offers chances to use them. For review point 6, record which gap, once closed, actually widens your options, rather than ranking by interest alone or relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn prioritize learning investment into a concrete case rather than an abstract principle. Take the current learning plan and, for each of three candidates, decompose how many weeks it needs, what you will be able to produce afterward, and which role or engagement requirements it addresses. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about prioritize learning investment. Review cases where learning produced no usable evidence, where a small learning step led directly to winning work, or where acquisition took far longer than assumed. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Study hours, costs, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the prioritize learning investment review with a next action. For the top candidate, fix the period and the form of the deliverable and start; for lower candidates, record them explicitly as deferred rather than silently dropped. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Invest by adjacency, not by trend. The right target connects to your existing record and reads clearly in at least one other market.",
+            "Sequence the investment by speed of proof. Start with whatever can be shown as an artifact soon after you learn it."
           ]
         },
         {
           "ja": [
-            "「守秘義務と実績を両立する」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、実績の各要素について、開示できる範囲、匿名化すれば示せる範囲、一切出せない範囲を、契約と社内規程に照らして分けます。第7の観点では、証拠を弱めずに守秘を守る代替表現があるかどうかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、守秘義務と実績を両立するを抽象論で終わらせず、最も示したい実績を一つ選んで当てはめます。例えば顧客名を伏せても課題の種類、規模感、自分の担当範囲と結果の指標が示せるかを、誰が確認し、どの条件で開示可否が決まるかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、守秘義務と実績を両立するについて反対の証拠も探します。匿名化しても特定可能だった例、逆に公開許可を得て正式に示せた例、後から規程の解釈が変わった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば規程の該当箇所、確認日、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、守秘義務と実績を両立するから「次に何をするか」まで落とし込みます。示せない実績には代替の公開可能な成果を作る、許可が必要なものは正式に申請する、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "固有名詞と機密数値を外せば、課題の構造と自分の判断は語れる。守秘は「何も話せない」という意味ではない。",
+            "話せる形に整える作業は、在職中にしかできない。辞めてからでは、確認も修正もできないからだ。"
           ],
           "en": [
-            "“Preserve confidentiality and evidence” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by sorting each element of your track record into what can be disclosed, what can be shown anonymized, and what cannot leave the organization, checked against contracts and internal rules. For review point 7, record whether an alternative expression preserves the evidence value without weakening confidentiality, rather than relying on memory or a confident verbal summary.",
-            "Turn preserve confidentiality and evidence into a concrete case rather than an abstract principle. Take the achievement you most want to show and test whether the problem type, scale, your scope, and outcome metrics can be presented with the client name withheld. Reconstruct who approves disclosure and under what conditions. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about preserve confidentiality and evidence. Review cases where anonymized material was still identifiable, where formal permission allowed full disclosure, or where the interpretation of a rule changed afterward. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Rule references, check dates, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the preserve confidentiality and evidence review with a next action. If a key achievement cannot be shown, create a public alternative; if permission is required, request it through the formal route instead of assuming it. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next decision."
+            "Remove names and confidential figures, and the problem structure and your decisions remain speakable. Confidentiality does not mean silence; it means editing.",
+            "Do that editing while you are still employed. After you leave, you can neither verify the details nor correct the record."
           ]
         },
         {
           "ja": [
-            "「四半期ごとに集中度を更新する」は、一つの会社・技術に偏ったスキル資産を見直す方法を実務で扱ううえで外せない確認点です。最初に、集中度の指標を固定します。収入や案件の単一依存先の割合、企業固有知識の比率、市場証拠の鮮度など、毎回同じ物差しで測れる項目を選びます。第8の観点では、前回値との差分と、その差分を生んだ行動をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、四半期ごとに集中度を更新するを抽象論で終わらせず、前四半期の記録に当てはめます。例えば学習投資や隣接職種の検証が集中度をどれだけ動かしたかを一つ選び、誰が何を根拠に判断し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、四半期ごとに集中度を更新するについて反対の証拠も探します。指標は改善したが実感と合わなかった例、組織変更で前提が崩れた例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、四半期ごとに集中度を更新するから「次に何をするか」まで落とし込みます。悪化した指標には次の四半期の対策を置く、良化した指標は維持の仕組みを確認する、といった具体的な行動に変換します。一つの会社・技術に偏ったスキル資産を見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "集中度は一度測って終わりの数字ではない。案件構成も市場の需要も動く。四半期ごとに、依存先の上位3つを書き直せ。",
+            "書き直すたびに「一つの依存先が消えたら何が残るか」を答えろ。答えが薄い四半期は、学習投資を増やす合図だ。"
           ],
           "en": [
-            "“Refresh concentration quarterly” is a core control point when applying How to Audit Concentration Risk in a Skills Portfolio in real work. Start by fixing the concentration indicators so they can be measured the same way each time: the share of income or work dependent on a single source, the ratio of employer-specific knowledge, and the freshness of market-facing evidence. For review point 8, record the change from the previous value together with the actions that caused it, rather than relying on memory or a confident verbal summary.",
-            "Turn refresh concentration quarterly into a concrete case rather than an abstract principle. Apply it to last quarter's record: how much did learning investment or adjacent-role testing actually move the concentration figures? Reconstruct who judged the change, on what evidence, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about refresh concentration quarterly. Review cases where indicators improved but the underlying position did not, where a reorganization invalidated the premises, or where a metric failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the refresh concentration quarterly review with a next action. If an indicator worsened, place a countermeasure in the next quarter's plan; if one improved, confirm the mechanism that keeps it there. How to Audit Concentration Risk in a Skills Portfolio works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns a one-off audit into a maintained record of career risk."
+            "Concentration is not a number you measure once. Your project mix and market demand both move, so rewrite your top three dependencies every quarter.",
+            "Each time, answer one question: if this dependency vanished, what would remain? A thin answer is the signal to raise your learning investment that quarter."
           ]
         }
       ]
@@ -3671,114 +3612,82 @@
       "section_copy": [
         {
           "ja": [
-            "「説明の情報源を確認する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、エージェントの説明の一つひとつについて、それが求人票や企業の公開情報に基づくのか、担当者の推測や過去の類似案件からの類推なのかを分けます。第1の観点では、主張ごとに「誰から聞いた何か」を出典付きで残し、出典のない主張は未確認として扱います。",
-            "実務では、説明の情報源を確認するを抽象論で終わらせず、直近に受けた求人紹介に当てはめます。例えば「急募である」「年収は交渉可能である」といった説明について、企業側の文書、面談での発言、担当者の見立て、のどれに当たるかを一つずつ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、説明の情報源を確認するについて反対の証拠も探します。出典があるとされた情報が古い求人票だった例、担当者の推測が面談で否定された例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、発言者、資料の版、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、説明の情報源を確認するから「次に何をするか」まで落とし込みます。出典が曖昧な主張には確認先を質問する、重要事項は企業の一次情報で裏を取る、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「年収は800万まで出ます」の主語は誰か。企業の確定条件か、担当者の見込みか、過去の類似事例か。情報源で重みがまるで違う。",
+            "聞き方は簡単だ。「それは企業から確認済みの条件ですか」。この一問に答えられない説明は、希望としてメモしろ。"
           ],
           "en": [
-            "“Identify the claim source” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by separating each statement in the recruiter's explanation into what rests on the job posting or the employer's published information, and what is the recruiter's inference or analogy from similar past searches. For review point 1, record the source behind every claim, and treat any claim without a source as unverified rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn identify the claim source into a concrete case rather than an abstract principle. Take a recent introduction and decompose statements such as “urgent hire” or “salary is negotiable” into whether they come from an employer document, a statement in an interview, or the recruiter's own estimate. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about identify the claim source. Review cases where supposedly sourced information came from an outdated posting, where a recruiter's inference was denied in the interview, or where actual conditions differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, speakers, document versions, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the identify the claim source review with a next action. If a claim's origin is vague, ask where it can be confirmed; if the matter is material, verify it against the employer's primary information before proceeding. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Ask who is speaking in a claim like \"they can go up to this salary.\" Is it a confirmed employer term, the recruiter's estimate, or a past similar case? The weight differs completely.",
+            "The question is simple: \"Has the employer confirmed that?\" A claim that cannot survive this question goes in your notes as a hope, not a fact."
           ]
         },
         {
           "ja": [
-            "「求人票との差分を記録する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、口頭説明を求人票の項目へ一つずつ対応付け、票に書かれていること、票に無いが説明されたこと、票と食い違うことの3種に分けます。第2の観点では、差分そのものより、差分が生じた理由として何が考えられるかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、求人票との差分を記録するを抽象論で終わらせず、実際に紹介された求人に当てはめます。例えば勤務地、雇用形態、想定年収、必須要件について、票の記載と面談での説明を並べ、誰がいつ何を述べたかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、求人票との差分を記録するについて反対の証拠も探します。票が古く実態が先に変わっていた例、逆に口頭説明が誤りで票が正しかった例、票の読み違いだった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、資料の版、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、求人票との差分を記録するから「次に何をするか」まで落とし込みます。差分が大きい項目は企業への確認事項に回す、軽微な差分は記録したうえで進める、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "口頭の説明と求人票が違うことは珍しくない。問題は違いそのものではなく、違いが記録されないことだ。",
+            "差分は日付つきで残せ。「いつ、誰が、どう言ったか」。後で食い違ったとき、記憶は交渉材料にならないが記録はなる。"
           ],
           "en": [
-            "“Record differences from the posting” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by mapping each verbal explanation onto the items of the written posting and sorting them into three kinds: what the posting states, what was explained but is not in the posting, and what contradicts it. For review point 2, record the plausible reasons a difference exists alongside the difference itself, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn record differences from the posting into a concrete case rather than an abstract principle. Take an actual introduction and place the posting and the interview explanation side by side on location, employment type, expected salary, and mandatory requirements, reconstructing who said what and when. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about record differences from the posting. Review cases where the posting was outdated and reality had moved first, where the verbal explanation was wrong and the posting was right, or where the difference was your own misreading. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, document versions, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the record differences from the posting review with a next action. If a difference is material, route it to the employer-confirmation list; if it is minor, record it and proceed with it visible. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Verbal explanations differing from the written posting is not unusual. The problem is never the difference itself; it is the difference going unrecorded.",
+            "Log each gap with a date: when, who, and what was said. When accounts diverge later, memory is not leverage. A record is."
           ]
         },
         {
           "ja": [
-            "「採用企業へ直接確認する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、面談や面接の場で直接確かめられる事項を、役割の範囲、評価者、採用背景、入社時期などの項目で先にリスト化します。第3の観点では、エージェント経由の回答と企業担当者本人の発言を区別して残し、両者がずれた場合にどちらを正とするかも決めておきます。",
-            "実務では、採用企業へ直接確認するを抽象論で終わらせず、次回の面談に当てはめます。例えば「裁量が大きい」という説明について、現場責任者に最近の意思決定事例を聞き、誰が依頼し、どの条件で判断し、何を変更できたかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、採用企業へ直接確認するについて反対の証拠も探します。企業側の発言自体が部署で割れた例、面談では肯定されたが内定条件で変わった例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、発言者、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、採用企業へ直接確認するから「次に何をするか」まで落とし込みます。確認できなかった事項は未確認として比較表に残す、回答がずれた事項は書面での確認を求める、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "役割の範囲、必須要件、選考の段取り。企業の一次情報で確かめられることは、仲介の伝言で済ませるな。",
+            "面談の場は確認の場でもある。担当者の説明と企業の説明が一致するか、その場で静かに照合しろ。"
           ],
           "en": [
-            "“Verify with the employer” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by listing, before any meeting, the points that can be checked directly with the employer: role scope, who evaluates you, the hiring background, and start timing. For review point 3, record answers obtained through the recruiter separately from statements by the employer's own staff, and decide in advance which source governs when they differ, rather than relying on memory or a confident verbal summary.",
-            "Turn verify with the employer into a concrete case rather than an abstract principle. In the next meeting, take a claim such as “broad discretion” and ask the hiring manager for a recent decision example, reconstructing who initiated it, under what conditions, and what could actually be changed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about verify with the employer. Review cases where the employer's own statements differed between departments, where a point affirmed in meetings changed in the offer terms, or where actual practice differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, speakers, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the verify with the employer review with a next action. If a point could not be confirmed, keep it marked as unverified in the comparison; if two answers conflict, request written confirmation before deciding. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Role scope, hard requirements, and process steps can be checked against the employer's own information. Do not let relayed messages substitute for primary sources.",
+            "The interview is also a verification event. Quietly compare what the employer says with what you were told, while both versions are in the same room."
           ]
         },
         {
           "ja": [
-            "「報酬条件を書面化する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、想定年収の内訳を基本給、賞与、インセンティブ、手当に分解し、それぞれが口頭の目安なのか、内定通知や雇用契約に載る確定条件なのかを分けます。第4の観点では、満額の前提ではなく、標準評価の場合に支払われる水準と、その算定根拠をセットで残します。",
-            "実務では、報酬条件を書面化するを抽象論で終わらせず、手元のオファー過程に当てはめます。例えば「年収800万円程度」とされた場合、賞与の実績月数、試用期間中の扱い、初年度の按分条件を一つずつ確認し、誰がどの資料で示したかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、報酬条件を書面化するについて反対の証拠も探します。口頭の想定と内定通知の金額がずれた例、賞与が業績で大きく下がった例、評価期間のずれで受け取れなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、算定式、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、報酬条件を書面化するから「次に何をするか」まで落とし込みます。書面化されていない項目は確定として扱わない、差異があれば受諾前に確認を求める、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "基本給、賞与の算定、固定残業代の内訳。口頭で「だいたいこのくらい」と言われた数字は、オファー面談で静かに蒸発する。",
+            "書面化とは疑うことではない。条件を同じ文字列で共有することだ。それを嫌がる相手とは、条件以前の問題がある。"
           ],
           "en": [
-            "“Put compensation terms in writing” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by decomposing the expected annual pay into base salary, bonus, incentives, and allowances, and separating verbal estimates from terms that will appear in the offer letter or employment contract. For review point 4, record the level paid under a standard evaluation and its calculation basis, not the maximum case, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn put compensation terms in writing into a concrete case rather than an abstract principle. Take a figure described as “around eight million yen” and check each component: actual bonus months paid in recent years, treatment during probation, and first-year proration, reconstructing who presented which document. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about put compensation terms in writing. Review cases where the verbal estimate differed from the offer letter, where bonuses fell sharply with company performance, or where an evaluation-period shift meant nothing was received. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, calculation formulas, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the put compensation terms in writing review with a next action. If an item is not documented, do not treat it as confirmed; if a discrepancy appears, request confirmation before acceptance rather than after joining. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Base pay, bonus formula, and what fixed overtime allowances actually contain: numbers described verbally as \"roughly this much\" have a way of evaporating quietly at the offer stage.",
+            "Putting terms in writing is not suspicion. It is sharing the same string of characters. A counterpart who resists that has a problem that precedes the terms themselves."
           ]
         },
         {
           "ja": [
-            "「独占・緊急性の主張を検証する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、「この求人は当社だけ」「今週中に返事が必要」といった主張について、それを裏付ける観測可能な事実があるかを分けます。第5の観点では、主張の真偽そのものより、その主張が自分の判断期限にどう影響するかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、独占・緊急性の主張を検証するを抽象論で終わらせず、直近の紹介場面に当てはめます。例えば同じ求人が他の経路でも公開されているか、企業の選考日程に実際の締切があるかを、誰がいつ何を根拠に述べたかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、独占・緊急性の主張を検証するについて反対の証拠も探します。急かされたが実際は翌週でも問題なかった例、逆に本当に枠が埋まった例、独占とされた求人が複数社で扱われていた例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、確認経路、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、独占・緊急性の主張を検証するから「次に何をするか」まで落とし込みます。裏付けのない緊急性には自分の確認期限を優先する、実在する締切には逆算して確認項目を絞る、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「この求人は当社だけ」「今週決めないと流れる」。緊急性を煽る言葉ほど、検証に値する。求人は公開情報でも確かめられる。",
+            "本当に締切があるなら、日付と理由を聞けばいい。答えが曖昧な締切は、あなたの判断を急がせるための装置だ。"
           ],
           "en": [
-            "“Test exclusivity and urgency claims” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by separating claims such as “only we handle this role” or “they need an answer this week” into what is supported by observable facts and what is not. For review point 5, record how the claim would change your own decision deadline, not only whether it is true, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn test exclusivity and urgency claims into a concrete case rather than an abstract principle. For a recent introduction, check whether the same role appears through other channels and whether the employer's selection calendar contains a real cutoff, reconstructing who stated what, when, and on what basis. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about test exclusivity and urgency claims. Review cases where pressure existed but the following week was acceptable, where a slot genuinely closed, or where an “exclusive” role was handled by several agencies. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, verification routes, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the test exclusivity and urgency claims review with a next action. If urgency is unsubstantiated, keep your own verification schedule; if a deadline is real, work backward from it and narrow the checks to what matters. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "\"Only we carry this role\" and \"decide this week or lose it\" deserve the most verification, not the least. Much of it can be checked against public information.",
+            "If a deadline is real, it has a date and a reason. Ask for both. A deadline that stays vague is a device for hurrying your judgment."
           ]
         },
         {
           "ja": [
-            "「利益相反を理解する」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、エージェントの報酬が入社決定や年収に連動する構造を前提に、助言が候補者と企業のどちらの利益に寄りやすい場面があるかを書き出します。第6の観点では、相手を疑うためではなく、助言の向きを割り引いて読むための材料として残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、利益相反を理解するを抽象論で終わらせず、実際の助言場面に当てはめます。例えば年収交渉を早く切り上げる提案、特定企業の強力な推薦、他社選考の終了を急ぐ提案について、誰にどの利益があるかを一つずつ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、利益相反を理解するについて反対の証拠も探します。候補者の条件改善のために企業と粘り強く交渉した例、逆に早期成約へ誘導されたと後から分かった例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、提案の内容、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、利益相反を理解するから「次に何をするか」まで落とし込みます。利害が強く関わる助言は一次情報で裏を取る、交渉の希望条件は自分で先に決めて伝える、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "エージェントの報酬は、あなたが入社して初めて発生する。つまり彼らの「おすすめ」には、常に背後の計算がある。",
+            "それは悪意ではない。構造だ。構造を理解した上で聞く説明と、知らずに聞く説明では、同じ言葉でも情報量が違う。"
           ],
           "en": [
-            "“Understand incentives and conflicts” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start from the structure itself: agency fees are typically tied to placement and salary, so write down where advice may lean toward the employer's or the agency's interest rather than the candidate's. For review point 6, record this as a discount factor for reading advice, not as grounds for suspicion, and keep it rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn understand incentives and conflicts into a concrete case rather than an abstract principle. Take real advice you received, such as closing salary negotiation early, a strong push toward one employer, or pressure to end other processes, and decompose who benefits from each suggestion and by how much. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about understand incentives and conflicts. Review cases where a recruiter negotiated persistently to improve the candidate's terms, where guidance was later revealed as steering toward a quick placement, or where actual practice differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, proposal contents, scope boundaries, and source records make the conclusion easier to audit later.",
-            "End the understand incentives and conflicts review with a next action. If advice touches a strong interest, verify it against primary information; decide your own negotiation conditions in advance and state them explicitly. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next decision."
+            "An agency is paid when you accept and join. That means every recommendation carries a calculation behind it, whether or not anyone states it aloud.",
+            "That is not malice; it is structure. The same words carry different information depending on whether you understand the structure behind them."
           ]
         },
         {
           "ja": [
-            "「個人情報の共有範囲を決める」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、職務経歴書、年収情報、現職の社名などを、どの企業へ、いつの段階で、どの形式で渡すのかを項目ごとに決めます。第7の観点では、共有の可否だけでなく、共有後に取り消しや削除を求められる経路があるかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、個人情報の共有範囲を決めるを抽象論で終わらせず、直近の応募場面に当てはめます。例えば推薦時に企業へ渡る情報の範囲、匿名推薦と実名推薦の切り替わる時点、他社選考状況の伝え方を一つずつ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、個人情報の共有範囲を決めるについて反対の証拠も探します。想定外の企業へ情報が渡った例、逆に範囲を限定しても選考に影響しなかった例、規約の説明と運用が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、共有先、文書の版、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、個人情報の共有範囲を決めるから「次に何をするか」まで落とし込みます。共有は応募意思を示した企業に限る、現職への配慮が必要な情報は段階を分ける、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "職務経歴書を「とりあえず全部に回しておきます」と言われたら止めろ。送付先は、企業ごとにあなたの許可が要る。",
+            "現職の社名や年収の開示範囲も同じだ。情報は一度出すと戻らない。出す順番と範囲は、自分で握れ。"
           ],
           "en": [
-            "“Control personal-data sharing” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by deciding, item by item, what may be shared with which employer, at which stage, and in what form: resume, salary information, and current employer name are separate decisions. For review point 7, record not only the sharing boundary but whether a route exists to withdraw or delete the data afterward, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn control personal-data sharing into a concrete case rather than an abstract principle. Take a recent application and decompose what actually reaches the employer at referral, when anonymous referral becomes named, and how your other ongoing processes are described. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about control personal-data sharing. Review cases where information reached an unexpected employer, where limiting the scope did not affect selection, or where actual handling differed from the stated terms. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, recipients, document versions, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the control personal-data sharing review with a next action. If sharing is broader than intended, narrow it to employers you have actually approved; if current-employer sensitivity matters, stage the disclosure deliberately. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "When you hear \"we will send your resume around for now,\" stop the process. Each destination company requires your explicit permission.",
+            "The same applies to your current employer name and salary. Information, once released, does not come back. Keep the order and scope of disclosure in your own hands."
           ]
         },
         {
           "ja": [
-            "「判断記録を残す」は、転職エージェントの説明を事実確認する実務手順を実務で扱ううえで外せない確認点です。最初に、確認した事実、未確認のまま進めた事項、最終判断とその理由を、判断した日の状態で固定します。第8の観点では、後から結果だけで判断を評価しないよう、当時知り得た情報の範囲をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、判断記録を残すを抽象論で終わらせず、直近の意思決定に当てはめます。例えば応募を決めた、辞退した、条件交渉をしたといった判断について、誰の説明をどの資料で確認し、何を未確認として許容したかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、判断記録を残すについて反対の証拠も探します。記録がなく記憶と食い違った例、記録があったために条件の変更に気付けた例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、判断記録を残すから「次に何をするか」まで落とし込みます。記録の雛形を決めて次の案件から使う、一定期間後に記録と結果を見比べる、といった具体的な行動に変換します。転職エージェントの説明を事実確認する実務手順では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "最後に残すのは、誰のどの説明を信じて、何を根拠に決めたかだ。この記録が、次の転職では最初の防御になる。",
+            "記録は反省文ではない。検証の材料だ。説明と結果のズレを並べれば、次に誰の言葉をどう聞くべきかが見える。"
           ],
           "en": [
-            "“Keep a decision record” is a core control point when applying How to Verify Recruiter Claims Before a Career Decision in real work. Start by fixing, as of the decision date, the facts you verified, the matters you proceeded on while unverified, and the final decision with its reasons. For review point 8, record the range of information available at the time so the decision is not later judged by outcome alone, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn keep a decision record into a concrete case rather than an abstract principle. Take a recent decision—applying, declining, or negotiating—and reconstruct whose explanation was checked against which document, and which unknowns were consciously accepted. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about keep a decision record. Review cases where the absence of a record caused a dispute with memory, where a record made a changed condition visible, or where actual terms differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the keep a decision record review with a next action. If no template exists, fix a simple one and use it from the next case; after a defined interval, compare the record with what actually happened. How to Verify Recruiter Claims Before a Career Decision works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns individual cases into a reusable verification habit."
+            "End by recording whose claims you relied on and what evidence backed each decision. That record becomes your first line of defense in the next move.",
+            "A record is not an apology. It is verification material. Line up claims against outcomes, and you will see whose words to weight, and how, next time."
           ]
         }
       ]
@@ -3825,114 +3734,82 @@
       "section_copy": [
         {
           "ja": [
-            "「当時の情報を復元する」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、判断時点の日付を固定し、その時点で手元にあった求人票、面談メモ、条件通知、相談記録を集め、後から知った情報を混ぜないよう分けます。第1の観点では、情報の有無そのものより、どの情報がいつ届いたかという順序をセットで残します。前提は短いメモでも固定しておきます。",
-            "実務では、当時の情報を復元するを抽象論で終わらせず、検証したい判断を一つ選んで当てはめます。例えば入社後に「聞いていた話と違う」と感じた点について、当時のメモに記載があったか、口頭だけだったか、そもそも確認していなかったかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、当時の情報を復元するについて反対の証拠も探します。記録が残っておらず復元できない箇所、記憶と資料が食い違う箇所、後知恵で重要度が膨らんでいる箇所も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、資料の版、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、当時の情報を復元するから「次に何をするか」まで落とし込みます。復元できない情報は「不明」と明記する、次回からは判断時点の資料を一式で保存する、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "検証の出発点は「あの時、何を知っていたか」だ。今知っている結果を持ち込んだ時点で、それは検証ではなく裁きになる。",
+            "求人票、面談メモ、その時の家計と体調。当時の材料だけを机に並べ直せ。並べ直せない部分は「不明」と正直に書く。"
           ],
           "en": [
-            "“Reconstruct information available then” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by fixing the date of the decision and gathering what was actually at hand at that moment—postings, interview notes, term sheets, and advice records—while keeping information learned afterward strictly separate. For review point 1, record the order in which information arrived, not only whether it existed, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn reconstruct information available then into a concrete case rather than an abstract principle. Choose the decision under review and, for each point that later felt different from what was described, establish whether it was in your notes, stated only verbally, or never checked at all. Reconstruct who said what, when, and in which document. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about reconstruct information available then. Review places where no record survives, where memory and documents disagree, and where hindsight has inflated a detail's importance. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, document versions, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the reconstruct information available then review with a next action. If information cannot be reconstructed, mark it explicitly as unknown instead of filling the gap; from the next decision onward, preserve the full set of materials as of the decision date. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "A postmortem starts with what you knew at the time. The moment you import today's outcome, the exercise stops being a review and becomes a trial.",
+            "Rebuild the desk as it was: the posting, interview notes, your finances and health then. Whatever cannot be reconstructed gets labeled honestly as unknown."
           ]
         },
         {
           "ja": [
-            "「結果と判断品質を分ける」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、結果の良し悪しと、その時点の情報で下した判断の妥当性を別の欄に書き、混ぜて評価しない形を作ります。第2の観点では、運や外部環境で結果が動いた部分と、判断の手続きで改善できた部分をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、結果と判断品質を分けるを抽象論で終わらせず、結果が悪かった判断に当てはめます。例えば入社後に組織変更があった場合、当時にその兆候を確認する手段があったか、確認したが合理的に許容したのか、そもそも論点に上がらなかったのかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、結果と判断品質を分けるについて反対の証拠も探します。結果は良かったが手続きに穴があった例、結果は悪かったが当時の判断は妥当だった例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、結果と判断品質を分けるから「次に何をするか」まで落とし込みます。評価の物差しを判断手続き側に置く、結果の原因帰属は証拠がある範囲に限る、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "悪い結果は、悪い判断の証明ではない。良い判断でも外れることはあるし、雑な判断が偶然当たることもある。",
+            "混ぜると学びが消える。結果への悔しさは判断の検証とは別の箱に入れ、検証では手順だけを採点しろ。"
           ],
           "en": [
-            "“Separate outcome from decision quality” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by writing the quality of the outcome and the soundness of the decision, given the information available at the time, in separate columns, so they are not scored as one. For review point 2, record which parts of the outcome moved because of luck or external conditions and which parts the decision process itself could have improved, rather than relying on memory or a confident verbal summary.",
-            "Turn separate outcome from decision quality into a concrete case rather than an abstract principle. Apply it to a decision whose outcome disappointed you: if a reorganization followed your start, establish whether any means existed to detect it, whether you checked and reasonably accepted the risk, or whether the point never surfaced. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate outcome from decision quality. Review cases where the outcome was good but the process had holes, where the outcome was poor but the decision was sound at the time, or where a metric failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the separate outcome from decision quality review with a next action. If your scoring mixes the two, restate the criteria on the process side; attribute causes only where evidence supports them. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "A bad outcome is not proof of a bad decision. Sound decisions miss, and sloppy decisions occasionally land. Confusing the two erases the lesson.",
+            "Put regret about the result in a separate box. In the review, grade only the process: what was checked, what was assumed, what was skipped."
           ]
         },
         {
           "ja": [
-            "「仮説と未確認事項を並べる」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、判断の根拠になった前提を文章の形で列挙し、それぞれが確認済みの事実か、検証されていない仮説か、当時は未確認と自覚していた事項かを分類します。第3の観点では、仮説が外れた場合の影響度をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、仮説と未確認事項を並べるを抽象論で終わらせず、実際の判断理由に当てはめます。例えば「この上司の下なら成長できる」「この事業は伸びる」といった前提について、根拠にした観測は何か、確認する手段はあったかを一つずつ分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、仮説と未確認事項を並べるについて反対の証拠も探します。当時は事実だと思っていたが根拠がなかった前提、逆に未確認でも結果に影響しなかった事項、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、前提の出所、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、仮説と未確認事項を並べるから「次に何をするか」まで落とし込みます。影響度の大きい仮説には次回から確認手順を対応付ける、確認不能な事項は許容するかどうかを明示する、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「成長できるはず」「文化が合うはず」。当時の自分が置いた仮説を全部書き出せ。仮説は外れても罪ではない。",
+            "問題は、確認できるのにしなかった仮説だ。書き出すと、次に確認すべきだった一手が自然に浮かぶ。"
           ],
           "en": [
-            "“List assumptions and unknowns” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by enumerating, in sentence form, every premise the decision rested on, and classifying each as a verified fact, an untested assumption, or a matter you knowingly left unverified at the time. For review point 3, record the impact if each assumption had failed, alongside the classification, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn list assumptions and unknowns into a concrete case rather than an abstract principle. Take the actual reasons behind the decision, such as “I can grow under this manager” or “this business will expand,” and decompose what observation supported each premise and whether any means existed to check it. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about list assumptions and unknowns. Review premises that felt factual but had no basis, unknowns that turned out not to matter, and cases where actual conditions differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, premise sources, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the list assumptions and unknowns review with a next action. If a high-impact assumption had no check attached, pair one with it for the next decision; if a matter cannot be verified, record explicitly whether you accept it. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Write down every assumption your past self made: \"it should help me grow,\" \"the culture should fit.\" An assumption that misses is not a crime.",
+            "The problem is the assumption you could have tested and did not. Once the list exists, the check you skipped names itself."
           ]
         },
         {
           "ja": [
-            "「見落とした兆候を探す」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、判断時点の資料へ戻り、結果を知った今だから目に付く情報ではなく、当時の自分でも観測可能だった兆候だけを拾います。第4の観点では、兆候が見えたのに軽く扱ったのか、見る手段自体がなかったのかをセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、見落とした兆候を探すを抽象論で終わらせず、具体的な違和感に当てはめます。例えば面接官の説明の不一致、選考の進み方の異常な速さや遅さ、条件提示の曖昧さといった場面を一つ選び、当時どう解釈し、どう行動したかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、見落とした兆候を探すについて反対の証拠も探します。兆候はあったが結果には無関係だった例、兆候がなく問題が起きた例、同じ兆候が別の案件では正常だった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、観測経路、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、見落とした兆候を探すから「次に何をするか」まで落とし込みます。再現性のある兆候は次回の確認項目に追加する、一度きりの偶然は過剰に一般化しない、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "兆候は、たいてい当時も見えていた。面談での言い淀み、条件の後出し、担当者の異動。見落としたのではなく、見ないことにしたのだ。",
+            "だから責めるのではなく、なぜ素通りしたかを聞け。急いでいた、期待が強かった。その理由こそ次の判断で使える。"
           ],
           "en": [
-            "“Identify missed signals” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by returning to the materials from the decision date and collecting only signals that were observable then, not details that stand out merely because the outcome is now known. For review point 4, record whether each signal was visible but discounted, or whether no means of seeing it existed at all, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn identify missed signals into a concrete case rather than an abstract principle. Choose one specific discomfort from the process, such as inconsistent explanations between interviewers, an unusually fast or slow selection pace, or vague term-setting, and reconstruct how you interpreted it and what you did. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about identify missed signals. Review cases where a signal existed but proved unrelated to the outcome, where a problem arose with no signal at all, or where the same signal was normal in another process. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, observation routes, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the identify missed signals review with a next action. If a signal recurs across cases, add it to the next decision's checklist; if it was a one-off coincidence, record it without overgeneralizing. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence. Store the record where the next review will actually find it, with the date of this check attached."
+            "The signals were usually visible at the time: a hesitation in the interview, a term that changed late, a hiring manager who moved on. You did not miss them; you declined to see them.",
+            "So do not assign blame. Ask why you walked past them: you were in a hurry, or you wanted it to be true. That reason is the usable lesson."
           ]
         },
         {
           "ja": [
-            "「外部要因を分離する」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、結果に影響した出来事を、自分の判断と行動で左右できたものと、市場の変動、組織の都合、他者の決定など外部から与えられたものに分けます。第5の観点では、外部要因についても、発生時期と当時の予測可能性をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、外部要因を分離するを抽象論で終わらせず、結果を動かした最大の出来事に当てはめます。例えば事業撤退、予算凍結、上司の異動といった事象について、いつ発生し、どの結果にどう影響し、自分の対応余地がどこにあったかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、外部要因を分離するについて反対の証拠も探します。外部のせいにしたが自分の確認不足もあった例、逆に自分の責任に見えて実は構造的な問題だった例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、影響範囲、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、外部要因を分離するから「次に何をするか」まで落とし込みます。予測可能な外部要因は次回の確認項目に入れる、予測不能なものは撤退条件の設計で備える、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "事業の撤退、組織再編、市場の急変。あなたの判断の外側で起きたことは、判断の採点から外せ。",
+            "全部を自分のせいにすると、次も同じ間違いをする。正確には、直せるものだけを自分の担当に残すことが再発防止だ。"
           ],
           "en": [
-            "“Separate external conditions” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by dividing the events that shaped the outcome into those your judgment and actions could influence and those imposed from outside, such as market shifts, organizational decisions, and other people's choices. For review point 5, record when each external factor occurred and whether it was foreseeable at the time, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn separate external conditions into a concrete case rather than an abstract principle. Take the single event that moved the outcome most, such as a business withdrawal, a budget freeze, or a manager transfer, and reconstruct when it happened, how it affected the result, and where your room to respond actually was. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate external conditions. Review cases where an outcome blamed on external factors also involved your own missed checks, where an apparent personal failure was structural, or where a metric failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, impact ranges, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the separate external conditions review with a next action. If an external factor was foreseeable, add it to the next decision's checks; if it was not, prepare through exit conditions rather than prediction. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "A withdrawn business, a reorganization, a market shock: events outside your decision do not belong in its grade. Remove them before scoring anything.",
+            "Blaming yourself for everything guarantees a repeat performance. Prevention means keeping only the fixable parts in your own column."
           ]
         },
         {
           "ja": [
-            "「再利用できる判断ルールを作る」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、今回の検証から得た教訓を、「次回、条件Xを見たらYを確認する」という実行可能な形に書き換えます。第6の観点では、ルールの適用範囲と、適用しない例外条件をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、再利用できる判断ルールを作るを抽象論で終わらせず、教訓を一つ選んで当てはめます。例えば「条件は書面で確認する」という教訓について、どの段階で、誰に、何を、どの形式で確認するのかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、再利用できる判断ルールを作るについて反対の証拠も探します。ルールを厳しくしすぎて良い機会を逃す例、ルールがあっても運用されなかった例、単一事例からは一般化できない例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば根拠になった事例数、適用範囲、見直し時期を追記し、後から検証できる状態にします。",
-            "最終的には、再利用できる判断ルールを作るから「次に何をするか」まで落とし込みます。ルールを次回の判断チェックリストへ組み込む、一定回数使ったら有効性を見直す、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "学びは「次は気をつける」では残らない。「条件は書面で確認してから辞める」のように、行動の形に落として初めて残る。",
+            "ルールは3つまでに絞れ。多いルールは守られない。守られないルールは、無いのと同じだ。"
           ],
           "en": [
-            "“Create reusable decision rules” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by rewriting each lesson from the review into executable form: “next time, when condition X appears, verify Y.” For review point 6, record the scope in which each rule applies and the exceptions where it does not, rather than relying on memory or a confident verbal summary. Conditions recorded at this point become the baseline against which later changes are judged, so capture them while documents and participants are still available.",
-            "Turn create reusable decision rules into a concrete case rather than an abstract principle. Choose one lesson, such as “confirm terms in writing,” and decompose it into at which stage, with whom, what exactly, and in what format the confirmation happens. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about create reusable decision rules. Review cases where a stricter rule would have lost a good opportunity, where a rule existed but was not followed, or where a single case cannot support a general rule. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Supporting case counts, application scope, scope boundaries, and review timing make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the create reusable decision rules review with a next action. If a rule is ready, embed it in the checklist used for the next decision; after it has been applied several times, review whether it helped. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Lessons do not survive as \"be more careful.\" They survive as behavior: \"confirm terms in writing before resigning.\" Convert each lesson into that shape.",
+            "Keep the list to three rules. Rules beyond that go unobserved, and an unobserved rule is the same as no rule."
           ]
         },
         {
           "ja": [
-            "「修復可能な行動を決める」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、検証で見つかった問題を、現在の立場でまだ修復できるものと、過ぎたこととして記録に留めるものに分けます。第7の観点では、修復行動ごとに、相手、期限、完了の確認方法をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、修復可能な行動を決めるを抽象論で終わらせず、最も影響の大きい問題に当てはめます。例えば役割の認識ずれが残っている場合、上司との再合意の場を持つ、期待値を文書で揃えるといった行動を、誰がいつ何をするかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、修復可能な行動を決めるについて反対の証拠も探します。修復を試みて悪化した例、時間を置いたことで自然に解消した例、修復より撤退が適切だった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、関係者、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、修復可能な行動を決めるから「次に何をするか」まで落とし込みます。修復の期限を暦に入れる、期限までに改善が見えなければ次の選択肢へ移る条件を先に決める、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "過去は直せないが、残った傷は直せることがある。人間関係、スキルの空白、資金の回復。修復できるものを1つ選んで着手しろ。",
+            "修復に手をつけると、検証は「反省」で終わらず「回復計画」になる。気分の問題ではなく、手順の問題として前に進める。"
           ],
           "en": [
-            "“Choose repair actions” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by dividing the problems found in the review into those still repairable from your current position and those that belong only in the record. For review point 7, record for each repair action the counterpart, the deadline, and how completion will be confirmed, rather than relying on memory or a confident verbal summary. Conditions recorded at this point become the baseline against which later changes are judged, so capture them while documents and participants are still available.",
-            "Turn choose repair actions into a concrete case rather than an abstract principle. Take the highest-impact problem, such as a lingering mismatch in role expectations, and decompose the repair into who does what by when: scheduling a re-alignment discussion, putting expectations into a shared document, or renegotiating scope. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about choose repair actions. Review cases where attempting repair made things worse, where time resolved the issue on its own, or where exit was more appropriate than repair. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, counterparts, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the choose repair actions review with a next action. If a repair is chosen, put its deadline on the calendar and decide in advance what happens if no improvement is visible by then. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "The past cannot be edited, but some of its damage can: a relationship, a skills gap, a depleted reserve. Pick one repairable item and start on it.",
+            "Starting a repair turns the postmortem from reflection into a recovery plan. The problem becomes procedural, and procedural problems can move."
           ]
         },
         {
           "ja": [
-            "「次回レビュー日を置く」は、転職判断を責めずに検証するキャリア・ポストモーテムを実務で扱ううえで外せない確認点です。最初に、今回作った判断ルールと修復行動を点検する日を、入社後の節目や評価時期に合わせて暦へ入れます。第8の観点では、レビューで何を持ち寄るか、前提と結果の突き合わせに必要な記録の所在をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、次回レビュー日を置くを抽象論で終わらせず、今回の検証結果に当てはめます。例えば3か月後に、前提として置いた条件が実際にどうなったか、修復行動が完了したかを一つずつ確認する場面を想定し、誰が何を根拠に判断するかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、次回レビュー日を置くについて反対の証拠も探します。レビューを設定しても実施されなかった例、早すぎて変化が観測できなかった例、遅すぎて修復の機会を逃した例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、確認項目、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、次回レビュー日を置くから「次に何をするか」まで落とし込みます。レビュー日を暦に登録する、確認項目を記録の冒頭に固定する、といった具体的な行動に変換します。転職判断を責めずに検証するキャリア・ポストモーテムでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "最後に、次にこの記録を開く日を決めろ。転職の直後ではなく、3か月後がいい。新しい環境の現実が見え始める頃だ。",
+            "日付のない検証は、二度と開かれない。カレンダーに入れた瞬間、ポストモーテムは一度きりの行事ではなく仕組みになる。"
           ],
           "en": [
-            "“Set the next review date” is a core control point when applying A Blameless Postmortem for Career Decisions in real work. Start by placing a date on the calendar, aligned with a post-start milestone or an evaluation point, at which the decision rules and repair actions from this review will be checked. For review point 8, record what materials the review needs and where the records comparing assumptions with results are kept, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn set the next review date into a concrete case rather than an abstract principle. Picture the review three months later: which assumed conditions are checked against reality, which repair actions are confirmed complete, and who judges each item on what evidence. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about set the next review date. Review cases where a scheduled review never happened, where it ran too early to observe change, or where it ran too late to repair anything. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, check items, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the set the next review date review with a next action. If the date is set, register it on the calendar and pin the check items at the top of the decision record so they are found again. A Blameless Postmortem for Career Decisions works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop is what turns a postmortem from a reflection into a maintained decision asset."
+            "Finally, set the date you will open this record again. Not right after the move; three months in, when the new environment's reality has started to show.",
+            "A review without a date is never reopened. The moment it enters a calendar, a postmortem stops being a ceremony and becomes a system."
           ]
         }
       ]
@@ -3979,114 +3856,692 @@
       "section_copy": [
         {
           "ja": [
-            "「生成量と確認量を測る」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、AIが一定期間に生む成果物の量と、人間が同じ期間に実質的に確認できる量を、件数と所要時間の両方で書き出します。第1の観点では、生成側の増加率と確認側の上限を同じ期間で並べ、差が開く速度をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、生成量と確認量を測るを抽象論で終わらせず、直近の業務フローに当てはめます。例えば文書作成の工程を一つ選び、生成にかかる時間、確認にかかる時間、差し戻しの発生率を、誰が何を根拠に測ったかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、生成量と確認量を測るについて反対の証拠も探します。件数は増えたが1件あたりの確認が軽くなった例、逆に生成量を抑えたことで品質が安定した例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、生成量と確認量を測るから「次に何をするか」まで落とし込みます。測れていない工程には計測の仕組みを置く、差が開く工程には先に上限や振り分けを設計する、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "AIの生成量は桁で増えるが、人間の確認量は勤務時間で頭打ちだ。まず両方の実数を並べろ。感覚の議論はそこからだ。",
+            "1件あたりの平均確認時間と、1日の確認可能件数。この2つが、自動化の上限を静かに決めている。"
           ],
           "en": [
-            "“Measure generation and review volume” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by writing down, for a fixed period, both how much output the AI produces and how much of it humans can substantively review, in counts and in hours. For review point 1, place the growth rate on the generation side next to the ceiling on the review side over the same period, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn measure generation and review volume into a concrete case rather than an abstract principle. Choose one workflow, such as document drafting, and decompose generation time, review time, and the rework rate, recording who measured them and on what basis. Replace labels such as “efficient” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about measure generation and review volume. Review cases where volume rose but per-item review quietly thinned, where limiting generation stabilized quality, or where a reported figure failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the measure generation and review volume review with a next action. If a workflow is unmeasured, install measurement before expanding automation there; if the gap is widening, design caps or routing before volume grows further. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "AI output grows by orders of magnitude; human review grows by working hours, if at all. Put both real numbers side by side before arguing from impressions.",
+            "Average minutes per review and reviews possible per day: those two figures quietly set the ceiling on your automation, whatever the plan says."
           ]
         },
         {
           "ja": [
-            "「重要度でレビューを分ける」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、成果物を、誤りが外部に損害を与えるもの、社内コストで済むもの、ほぼ無害なものへ分類し、分類ごとに確認の深さを変える前提を置きます。第2の観点では、分類の判断を誰がどの基準で行い、迷った場合にどちらへ寄せるかをセットで残します。",
-            "実務では、重要度でレビューを分けるを抽象論で終わらせず、直近の成果物に当てはめます。例えば顧客向け文書、下書き資料、内部メモを一つずつ取り、誤りの影響範囲と発見のしやすさから、全文確認、要点確認、抜き取り確認のどれが妥当かを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、重要度でレビューを分けるについて反対の証拠も探します。低重要と分類した文書から問題が出た例、逆に全件確認を続けて肝心な確認が薄くなった例、説明と実態が違った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば分類基準、判断者、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、重要度でレビューを分けるから「次に何をするか」まで落とし込みます。分類表を運用文書として固定する、分類に迷う事例は上位区分で扱う、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "全部を同じ深さで見るな。誤りが金・安全・信用に直結するものは全件、軽微なものは抜き取り。それが配分の基本だ。",
+            "分けない組織では、重要な1件が大量の軽微な確認の列に埋もれる。列の設計が、そのままリスクの設計になる。"
           ],
           "en": [
-            "“Tier review by consequence” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by classifying outputs into those whose errors cause external harm, those whose errors cost only internal effort, and those that are nearly harmless, and set a different review depth for each class. For review point 2, record who classifies, by what criteria, and which side a doubtful case falls to, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn tier review by consequence into a concrete case rather than an abstract principle. Take recent outputs one by one—a client-facing document, a working draft, an internal memo—and decompose, from impact range and detectability, whether full review, key-point review, or sampling is appropriate. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about tier review by consequence. Review cases where an output classed as low-consequence caused a problem, where reviewing everything diluted attention on what mattered, or where actual practice differed from the description. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Classification criteria, decision owners, scope boundaries, and source records make the conclusion easier to audit later.",
-            "End the tier review by consequence review with a next action. If no tier table exists, fix one as an operating document; if a case is doubtful, handle it at the higher tier until evidence supports otherwise. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Do not review everything at the same depth. Errors that hit money, safety, or trust get full review; minor items get sampling. That split is the whole design.",
+            "Without tiers, the one critical item waits in the same queue as a hundred trivial ones. Queue design is risk design."
           ]
         },
         {
           "ja": [
-            "「専門知識の空洞化を防ぐ」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、レビュー担当が誤りを検出するために必要な知識を挙げ、その知識が実務経験のどこで維持されてきたのかを書き出します。第3の観点では、生成を任せる工程と、人の学習のために残す工程を区別して残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、専門知識の空洞化を防ぐを抽象論で終わらせず、担当者の育成場面に当てはめます。例えば新人や中堅が下書き作成を通じて身に付けていた判断が、AIの下書き前提でどう変わるかを一つ選び、誰が何を根拠に判断し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、専門知識の空洞化を防ぐについて反対の証拠も探します。AI活用でむしろ高度な判断に集中できた例、逆に検出率が下がって初めて空洞化に気付いた例、ベテランの引退で知識が失われた例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば知識項目、保持者、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、専門知識の空洞化を防ぐから「次に何をするか」まで落とし込みます。学習用の手作業枠やレビュー記録の共有を設計する、知識が一人に集中している箇所には複数者での確認を置く、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "AIの下書きだけを見続けると、ゼロから作る力が痩せる。レビューアの専門性は、生成を止めるのではなく訓練で維持しろ。",
+            "定期的にAIなしで作る機会を残せ。筋肉と同じで、使わない能力は確認の場面でも戻ってこない。"
           ],
           "en": [
-            "“Prevent domain knowledge erosion” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by listing the knowledge reviewers need in order to detect errors, and where in daily practice that knowledge has historically been maintained. For review point 3, distinguish the steps delegated to generation from the steps deliberately kept manual because they train judgment, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn prevent domain knowledge erosion into a concrete case rather than an abstract principle. Take a development situation: the judgments junior and mid-level staff used to acquire by drafting from scratch, and how they change once AI drafts are the default starting point. Reconstruct who judged the change, on what evidence, and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Note who else was present when the facts were established, so the account does not rest on a single recollection.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about prevent domain knowledge erosion. Review cases where AI use freed reviewers for higher judgment, where erosion surfaced only after detection rates fell, or where a veteran's departure removed knowledge entirely. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Knowledge items, current holders, scope boundaries, and source records make the conclusion easier to audit later. Treat repeated conditions as structural, not incidental.",
-            "End the prevent domain knowledge erosion review with a next action. If learning depends on manual work, reserve a training portion or share review records deliberately; if knowledge sits with one person, place multi-person review there first. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Reviewing only AI drafts erodes the ability to create from zero. Reviewer expertise is maintained by training, not by slowing the generator down.",
+            "Keep regular occasions to produce work without AI. Like a muscle, unused capability does not return on demand at review time."
           ]
         },
         {
           "ja": [
-            "「抜き取り検査を設計する」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、全件確認をやめる範囲について、抜き取りの割合、対象の選び方、問題が見つかった場合に全件へ戻す条件を先に決めます。第4の観点では、抜き取りが「確認したこと」ではなく「品質を推定する手段」である前提をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、抜き取り検査を設計するを抽象論で終わらせず、直近の成果物群に当てはめます。例えば無作為抽出と、リスクの高い条件での抽出では何が見えるかが違う場面を一つ選び、誰がどの条件で抽出し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、抜き取り検査を設計するについて反対の証拠も探します。抜き取りで問題が見つからなかったが後から集中発生した例、逆に小さい問題の段階で全件確認へ戻せた例、抽出が偏っていた例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、抽出条件、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、抜き取り検査を設計するから「次に何をするか」まで落とし込みます。抽出条件と戻し条件を運用文書に書く、結果を定期的に集計して割合を見直す、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "抜き取りは「時々見る」ことではない。比率、対象の選び方、見つけた誤りの扱いまで決めて初めて検査になる。",
+            "ランダムだけに頼るな。新規パターンや変更直後の出力は、誤りが集まりやすい。そこを厚く抜くのが実務だ。"
           ],
           "en": [
-            "“Design meaningful sampling” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start, for any range where full review ends, by fixing the sampling rate, how items are selected, and the condition that triggers a return to full review when problems appear. For review point 4, record the premise that sampling is a means of estimating quality, not a substitute for having checked, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn design meaningful sampling into a concrete case rather than an abstract principle. Apply it to a recent batch of outputs and compare what random sampling reveals against what condition-based sampling of high-risk items reveals, reconstructing who sampled under what rules and what outcome was observed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about design meaningful sampling. Review cases where sampling found nothing but problems later clustered, where an early small finding correctly triggered a return to full review, or where selection was biased. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, sampling conditions, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the design meaningful sampling review with a next action. If selection or return conditions are unwritten, put them in the operating document; aggregate results periodically and revisit the rate. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Sampling is not \"looking in occasionally.\" The rate, the selection method, and what happens when an error is found all have to be decided before it counts as inspection.",
+            "Do not rely on pure random selection. New patterns and freshly changed outputs attract errors; sample those more heavily."
           ]
         },
         {
           "ja": [
-            "「異常検知を優先する」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、通常の確認項目とは別に、数値の桁違い、固有名詞の取り違え、前提の欠落など、AI生成物に特有の異常パターンを列挙します。第5の観点では、異常を見つけるための観測点を、担当者の注意力ではなく仕組みとしてどこに置くかをセットで残します。",
-            "実務では、異常検知を優先するを抽象論で終わらせず、過去の見逃し事例に当てはめます。例えば流暢だが事実が違う文書が通過した場面を一つ選び、どの段階で、誰が、何を見れば止められたかを分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、異常検知を優先するについて反対の証拠も探します。異常として検出したが実は正常だった例、異常パターンに当てはまらない新しい誤りが出た例、検知が増えて確認が滞った例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば事例の日付、検出経路、担当境界を追記し、後から検証できる状態にします。",
-            "最終的には、異常検知を優先するから「次に何をするか」まで落とし込みます。異常パターンの一覧をレビュー観点として共有する、新しい誤りが出たらパターンへ追加する、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "人間の目は、全部を読む作業では鈍るが、異常を探す作業では冴える。形式の崩れ、数字の桁、固有名詞の違和感に集中させろ。",
+            "チェックリストは「正常の確認」ではなく「異常の発見」のために作れ。観点が変われば、同じ時間でも検出率は変わる。"
           ],
           "en": [
-            "“Prioritize anomaly detection” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by listing, separately from routine checks, the anomaly patterns specific to AI output: figures off by an order of magnitude, swapped proper nouns, and silently missing premises. For review point 5, record where detection points are placed as a mechanism, not left to reviewer attentiveness, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn prioritize anomaly detection into a concrete case rather than an abstract principle. Take a past miss, such as a fluent but factually wrong document that passed review, and decompose at which stage, by whom, and by looking at what it could have been stopped. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about prioritize anomaly detection. Review cases where a flagged anomaly was actually correct, where a new error type matched no known pattern, or where detection volume grew until review stalled. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Case dates, detection routes, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the prioritize anomaly detection review with a next action. If the pattern list is informal, share it as explicit review viewpoints; when a new error type appears, add it to the list rather than treating it as an isolated slip. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Human attention dulls when reading everything, but sharpens when hunting anomalies. Aim it at broken formats, wrong digit counts, and names that look off.",
+            "Build checklists to find abnormalities, not to confirm normality. The same hour of review detects more when the viewpoint changes."
           ]
         },
         {
           "ja": [
-            "「レビュー品質を測る」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、レビュー自体の成果指標として、見逃しの発生率、差し戻しの妥当性、承認までの時間などを、測れる形で定義します。第6の観点では、速さと正確さを別の指標として持ち、片方だけで評価しない前提をセットで残します。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。",
-            "実務では、レビュー品質を測るを抽象論で終わらせず、直近のレビュー記録に当てはめます。例えば通過後に問題が見つかった件について、レビューのどの段階で何が起きていたかを一つ選び、担当、所要時間、確認項目の実施状況まで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、レビュー品質を測るについて反対の証拠も探します。指標は良いが現場の実感と合わない例、見逃しがゼロでも確認が過剰だった例、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、レビュー品質を測るから「次に何をするか」まで落とし込みます。測れていない指標には記録の取り方から設計する、悪化した指標には負荷と配分の見直しを対応付ける、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "レビューした件数ではなく、見逃し率を測れ。後工程で見つかった誤りのうち、レビューを通過したものの割合だ。",
+            "測らないレビューは、やがて「押しただけの承認」になる。品質の数字があって初めて、配分の議論ができる。"
           ],
           "en": [
-            "“Measure review quality” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by defining measurable indicators for the review itself: the rate of issues found after approval, the validity of rework requests, and time to approval. For review point 6, keep speed and accuracy as separate indicators so neither is judged alone, rather than relying on memory or a confident verbal summary. Conditions recorded at this point become the baseline against which later changes are judged, so capture them while documents and participants are still available.",
-            "Turn measure review quality into a concrete case rather than an abstract principle. Take a recent case where a problem surfaced after approval and decompose what happened at each review stage: who reviewed, how long it took, and which check items were actually performed. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about measure review quality. Review cases where indicators looked good but practice felt different, where zero misses came at the cost of excessive checking, or where a metric failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the measure review quality review with a next action. If an indicator cannot be measured, design the recording method first; if one worsens, pair it with a workload and allocation review rather than exhortation. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Measure the miss rate, not the review count: of the errors found downstream, what share had already passed through review?",
+            "Unmeasured review degrades into approval-as-clicking. Only with a quality number can you argue about allocation at all."
           ]
         },
         {
           "ja": [
-            "「担当者の負荷上限を置く」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、担当者1人あたりの1日のレビュー件数や連続確認時間の上限を、品質が落ち始める実測の兆候と結び付けて決めます。第7の観点では、上限を超えた場合に生成側を絞るのか、担当を増やすのか、納期を動かすのかの優先順位をセットで残します。前提は短いメモでも固定しておきます。",
-            "実務では、担当者の負荷上限を置くを抽象論で終わらせず、繁忙期の実績に当てはめます。例えば件数が増えた期間に見逃しや差し戻しの質がどう変わったかを一つ選び、誰がどの条件で判断し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、担当者の負荷上限を置くについて反対の証拠も探します。上限を置いても逼迫が解消しなかった例、逆に負荷が高いのに品質が保たれた時期とその条件、数字が再現しなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、担当者の負荷上限を置くから「次に何をするか」まで落とし込みます。上限を運用ルールとして明文化する、超過が見えたら早めに振り分けを変える、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "1人あたりの確認件数に上限を置け。上限を超えた分は、質が落ちるのではなく、見たことにする作業に変わる。",
+            "上限は甘えではない。検出率を守るための設備容量だ。生成側を増やす前に、受け側の容量を確認しろ。"
           ],
           "en": [
-            "“Set reviewer workload limits” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by setting per-reviewer daily review counts and continuous-review durations, tied to observed signs that quality begins to drop rather than to endurance. For review point 7, record the priority order when a limit is exceeded—throttle generation, add reviewers, or move the deadline—rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn set reviewer workload limits into a concrete case rather than an abstract principle. Apply it to a peak period and decompose how misses and rework quality changed as volume rose, recording who judged the change and what outcome was observed. Replace labels such as “busy” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about set reviewer workload limits. Review cases where limits did not relieve the pressure, where quality held under high load and under what conditions, or where a reported figure failed to reproduce. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the set reviewer workload limits review with a next action. If limits exist only as custom, write them as operating rules; if an excess is visible early, change the allocation before quality absorbs the cost. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence."
+            "Cap the number of reviews per person. Beyond the cap, work does not get slightly worse; it turns into pretending to look.",
+            "A cap is not indulgence. It is installed capacity for detection. Before scaling generation, check the capacity of the receiving side."
           ]
         },
         {
           "ja": [
-            "「自動化範囲を定期的に戻す」は、AI導入後に人間のレビュー能力を枯らさない設計を実務で扱ううえで外せない確認点です。最初に、自動化した工程の一覧と、それぞれを自動化した時点の前提を記録し、見直しの周期を先に決めます。第8の観点では、戻す判断の条件として、見逃しの増加、担当者の知識低下、業務内容の変化といった観測可能な兆候をセットで残します。前提は短いメモでも固定しておきます。",
-            "実務では、自動化範囲を定期的に戻すを抽象論で終わらせず、導入から最も時間が経った工程に当てはめます。例えば当時の前提と現在の業務量や品質指標を並べ、誰が何を根拠に継続可否を判断するかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。その際、担当者や日付が特定できない情報は、確認済みの事実とは分けて扱います。",
-            "確認の精度を上げるには、自動化範囲を定期的に戻すについて反対の証拠も探します。戻したことで効率が落ちただけだった例、逆に戻すのが遅れて問題が大きくなった例、前提の変化に気付けなかった例も同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、自動化範囲を定期的に戻すから「次に何をするか」まで落とし込みます。見直し日を暦に入れる、前提が崩れた工程は一時的に確認を厚くする、といった具体的な行動に変換します。AI導入後に人間のレビュー能力を枯らさない設計では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "自動化の範囲は、一度決めたら終わりではない。誤りの出方も業務も変わる。四半期ごとに、戻す範囲と広げる範囲を決め直せ。",
+            "「戻す」判断ができる組織だけが、安心して広げられる。撤退路のない自動化は、拡大ではなく固定化だ。"
           ],
           "en": [
-            "“Periodically reassess automation scope” is a core control point when applying How to Preserve Human Review Capacity After AI Adoption in real work. Start by recording the list of automated steps together with the assumptions made when each was automated, and fix the review cycle in advance. For review point 8, record the observable triggers for rolling a step back, such as rising misses, declining reviewer knowledge, or changes in the work itself, rather than relying on memory or a confident verbal summary. Keep the record with the materials used for the decision so it can be retrieved without reconstruction.",
-            "Turn periodically reassess automation scope into a concrete case rather than an abstract principle. Take the step automated longest ago and place its original assumptions next to current volumes and quality indicators, reconstructing who judges continuation and on what evidence. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts, and note who else was present when the facts were established.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about periodically reassess automation scope. Review cases where rolling back only cost efficiency, where rolling back late let a problem grow, or where a changed premise went unnoticed. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later. Where the same condition appears in several cases, treat it as structural rather than incidental.",
-            "End the periodically reassess automation scope review with a next action. If no review date exists, register one on the calendar; if a step's premises have collapsed, thicken its review temporarily while the decision is made. How to Preserve Human Review Capacity After AI Adoption works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. Store the record where the next review will actually find it, with the date of this check attached."
+            "Automation scope is not decided once. Error patterns and the work itself change, so re-decide quarterly what to pull back and what to extend.",
+            "Only an organization that can pull back can extend with confidence. Automation without a retreat path is not expansion; it is lock-in."
+          ]
+        }
+      ]
+    },
+    "probation-period-exit-signals": {
+      "ja": "試用期間で『合わない』と判断するための確認項目",
+      "en": "How to Judge Fit During a Probation Period",
+      "ja_intro": "試用期間は、会社があなたを見る期間であると同時に、あなたが会社を見る期間だ。違和感を「慣れの問題」で片付けず、確認できる事実で判断する。",
+      "en_intro": "Probation runs both ways: the company is testing you, and you are testing the company. Judge the fit from checkable facts, not from a hope that discomfort fades.",
+      "sections": [
+        [
+          "約束と実態の差を見る",
+          "Compare promises with reality"
+        ],
+        [
+          "評価者の顔が見えるか",
+          "Identify who evaluates you"
+        ],
+        [
+          "引き継ぎと教育の有無",
+          "Check handover and training"
+        ],
+        [
+          "数字の目標が現実的か",
+          "Test target realism"
+        ],
+        [
+          "違和感を記録する",
+          "Record the discomfort"
+        ],
+        [
+          "相談相手の反応を見る",
+          "Watch how concerns are received"
+        ],
+        [
+          "健康の変化を基準に入れる",
+          "Include health signals"
+        ],
+        [
+          "終了と継続の条件を先に決める",
+          "Set exit and stay conditions in advance"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "面接で聞いた役割と、実際に任された仕事。最初の差分はここに出る。差があること自体より、説明があるかどうかを見ろ。",
+            "説明なく差が放置される職場では、試用期間後も同じことが起きる。最初の1件は、組織の誠実さのサンプルだ。"
+          ],
+          "en": [
+            "Compare the role described in interviews with the work actually assigned. The first gap appears here. What matters is not the gap itself, but whether anyone explains it.",
+            "Where a gap sits unexplained, the same pattern continues after probation. Treat the first case as a sample of the organization's honesty."
+          ]
+        },
+        {
+          "ja": [
+            "誰が評価し、何を見ているのか分からない試用期間は、運任せの期間だ。評価者と基準を、最初の2週間で確認しろ。",
+            "確認を嫌がる上司は、評価の言葉を持っていないことが多い。言葉のない評価は、最後に「なんとなく」で決まる。"
+          ],
+          "en": [
+            "A probation period where you cannot name your evaluator or their criteria is a lottery. Confirm both within the first two weeks.",
+            "A manager who resists that conversation often has no language for evaluation. Evaluation without language gets decided by vague impressions at the end."
+          ]
+        },
+        {
+          "ja": [
+            "前任者の記録、業務の手順、聞ける相手。新人に投資する気のない組織は、育てる前に使い切る。",
+            "教育がないことと、忙しいことは違う。忙しくても教える順番を用意する組織はある。その差を見ろ。"
+          ],
+          "en": [
+            "Handover notes, documented procedures, someone you may ask: an organization that will not invest in a newcomer will consume them before developing them.",
+            "No training is not the same as busy. Busy organizations still prepare a teaching order. That difference is worth watching."
+          ]
+        },
+        {
+          "ja": [
+            "試用期間の目標が、先輩の実績と比べてどうなっているか。達成不可能な目標は、落とすための装置であることがある。",
+            "目標の根拠を聞け。「なぜこの数字か」に答えられる組織は、数字で人を追い詰める組織ではない。"
+          ],
+          "en": [
+            "Compare your probation targets with what experienced staff actually achieve. An impossible target is sometimes a device for failing you.",
+            "Ask for the basis of the number. An organization that can explain why a target exists is not one that uses numbers to corner people."
+          ]
+        },
+        {
+          "ja": [
+            "「なんとなく合わない」は、記録すると事実に変わる。言われたこと、約束と違ったこと、体調の変化を日付つきで残せ。",
+            "記録は辞めるためだけのものではない。改善を相談するときの材料にもなる。感情のメモは、どちらの判断にも使える。"
+          ],
+          "en": [
+            "\"Something feels off\" becomes fact when recorded. Log what was said, what differed from promises, and changes in your health, with dates.",
+            "The record is not only for leaving. It is also material for negotiating an improvement. A dated note serves either decision."
+          ]
+        },
+        {
+          "ja": [
+            "小さな相談を1つ持ち込め。真面目に扱われるか、面倒がられるか。その反応が、この組織の本音の温度だ。",
+            "試用期間中の相談を「評価に響く」と脅す文化なら、入社後の相談はもっと難しくなる。"
+          ],
+          "en": [
+            "Bring one small concern early. Whether it is handled seriously or treated as a nuisance tells you the organization's real temperature.",
+            "In a culture where raising a concern during probation is held against you, raising one after confirmation only gets harder."
+          ]
+        },
+        {
+          "ja": [
+            "眠れない、食欲が落ちる、休日に回復しない。体の変化は、適性の問題ではなく環境の情報だ。",
+            "我慢強さで乗り切る設計は長く持たない。試用期間は、辞めやすさが一番高い時期でもある。その事実を使え。"
+          ],
+          "en": [
+            "Poor sleep, lost appetite, weekends that no longer restore you: physical changes are information about the environment, not defects in your fit.",
+            "Endurance is not a design that lasts. Probation is also when leaving costs the least. Use that fact while it is true."
+          ]
+        },
+        {
+          "ja": [
+            "「この条件が続けば辞める」「ここが改善されれば残る」。線引きは、感情が荒れていない今のうちに書いておけ。",
+            "条件を決めずに耐え続けると、判断は疲労に委ねられる。疲れた人の判断は、たいてい現状維持に倒れる。"
+          ],
+          "en": [
+            "Write the lines now, while you are calm: \"if this continues, I leave; if that improves, I stay.\" Lines drawn in advance protect the decision.",
+            "Enduring without conditions hands the decision to exhaustion. Exhausted people default to staying, whatever the facts say."
+          ]
+        }
+      ]
+    },
+    "internal-transfer-vs-resignation": {
+      "ja": "社内異動と退職、どちらが得かを先に計算する方法",
+      "en": "Internal Transfer or Resignation: Calculate Before You Choose",
+      "ja_intro": "社内異動は「辞めずに変える」手段だが、万能ではない。異動で解ける問題と、会社を変えなければ解けない問題を分けて計算する。",
+      "en_intro": "An internal transfer changes your job without changing your employer, but it is not a universal solvent. Calculate which problems a transfer solves and which only a resignation does.",
+      "sections": [
+        [
+          "問題の住所を特定する",
+          "Locate the problem"
+        ],
+        [
+          "異動の実績を確認する",
+          "Check the transfer track record"
+        ],
+        [
+          "評価の引き継ぎを見る",
+          "See how evaluations carry over"
+        ],
+        [
+          "希望先の実態を聞く",
+          "Investigate the destination"
+        ],
+        [
+          "退職との機会費用を比べる",
+          "Compare opportunity costs"
+        ],
+        [
+          "異動願いは交渉材料にもなる",
+          "Use the request as information"
+        ],
+        [
+          "観察期間を置く",
+          "Set an observation period"
+        ],
+        [
+          "期限を切って両にらみを終わらせる",
+          "End the double watch with a date"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "仕事の内容か、相手か、評価の仕組みか。問題の住所が部署の中なら異動で解ける。会社全体なら解けない。",
+            "住所を間違えると、異動しても同じ不満を新しい席で再生することになる。引っ越し先で同じ荷物を開けるようなものだ。"
+          ],
+          "en": [
+            "Is the problem the work, the people, or the evaluation system? If its address is inside your department, a transfer can solve it. If it is company-wide, it cannot.",
+            "Get the address wrong and you will unpack the same dissatisfaction at a new desk. A transfer moves your seat, not the structure around it."
+          ]
+        },
+        {
+          "ja": [
+            "制度があることと、実際に人が動いていることは別だ。過去1年で何人が異動し、どこへ行ったかを調べろ。",
+            "実績のない異動制度は、退職を引き止めるための看板であることがある。看板と実態を見分けるのは数字だ。"
+          ],
+          "en": [
+            "A transfer system existing on paper and people actually moving are different things. Count how many moved in the past year, and where they went.",
+            "A system with no track record is sometimes a signboard for retaining people who threaten to leave. Numbers separate the signboard from the system."
+          ]
+        },
+        {
+          "ja": [
+            "異動すると、積み上げた評価はどこまでついてくるか。新しい上司の元では、実績の通貨が両替される。",
+            "両替レートが悪い異動は、実質的な降格になり得る。昇進の時期と異動の時期の重なりも計算に入れろ。"
+          ],
+          "en": [
+            "When you transfer, how much of your accumulated evaluation travels with you? Under a new manager, your record is exchanged into a new currency.",
+            "A bad exchange rate makes a transfer a quiet demotion. Factor in how the move interacts with promotion timing."
+          ]
+        },
+        {
+          "ja": [
+            "異動希望先の離職率と残業の実態を聞け。今の部署の不満から逃げる異動は、次の不満への直行便になりやすい。",
+            "希望先のメンバーに話を聞く機会を作れ。求人票のない異動こそ、一次情報の価値が高い。"
+          ],
+          "en": [
+            "Ask about turnover and actual overtime at the destination. A transfer made to escape travels in a straight line to the next dissatisfaction.",
+            "Find a chance to talk with members of that team. Precisely because there is no job posting, primary information is worth more here."
+          ]
+        },
+        {
+          "ja": [
+            "異動は年収の交渉機会を先送りにする。市場での値付けは、社内の異動では発生しない。",
+            "逆に、社内の信用と情報は退職で失われる。どちらが今の自分に不足しているかで、機会費用の重さは変わる。"
+          ],
+          "en": [
+            "A transfer postpones your chance to renegotiate pay. The market's repricing of your value does not happen inside a company move.",
+            "Resignation, in turn, spends internal trust and information. Which loss weighs more depends on what you currently lack."
+          ]
+        },
+        {
+          "ja": [
+            "異動の相談は、会社があなたをどう見ているかを教えてくれる。引き止めの本気度は、提示される条件に出る。",
+            "ただし、退職を匂わせる交渉は一度しか使えない。本命が退職なら、順番を間違えるな。"
+          ],
+          "en": [
+            "A transfer consultation tells you how the company values you. The seriousness of retention shows up in the terms they offer.",
+            "But hinting at resignation as leverage works only once. If resignation is the real intent, do not spend that card on a transfer negotiation."
+          ]
+        },
+        {
+          "ja": [
+            "異動が決まったら、最初の3か月を観察期間と決めろ。問題が解けたかを、感情ではなく当初の住所で判定する。",
+            "解けていなければ、その時点で退職の検討に戻ればいい。異動は退職の代替ではなく、検証の一手にもなる。"
+          ],
+          "en": [
+            "Once transferred, treat the first three months as an observation period. Judge by the original problem's address, not by mood.",
+            "If the problem survives the move, return to the resignation question with better data. A transfer can be a test, not only an alternative."
+          ]
+        },
+        {
+          "ja": [
+            "異動の返事を待ちながら市場も見る期間は、短く区切れ。両にらみは、どちらの準備も中途半端にする。",
+            "期限までに異動が決まらなければ、それ自体が会社の答えだ。答えが出たら、迷う理由はもうない。"
+          ],
+          "en": [
+            "Keep the period of waiting for a transfer answer while watching the market short. Watching both directions halves the preparation for each.",
+            "If no transfer is decided by your deadline, that silence is itself the company's answer. Once the answer exists, the hesitation has nothing left to feed on."
+          ]
+        }
+      ]
+    },
+    "remote-work-compensation-geography": {
+      "ja": "リモート勤務の報酬が勤務地で変わる仕組みと交渉の進め方",
+      "en": "Why Remote Pay Changes with Location, and How to Negotiate It",
+      "ja_intro": "リモート勤務でも、報酬は勤務地に引っ張られる。その仕組みを知らずに交渉すると、同じ仕事で違う値札を受け入れることになる。",
+      "en_intro": "Remote work does not float free of geography; pay still follows location. Negotiate without knowing the mechanism and you accept a different price for the same work.",
+      "sections": [
+        [
+          "勤務地バンドの仕組みを知る",
+          "Understand location bands"
+        ],
+        [
+          "生活費と市場価格を分ける",
+          "Separate living cost from market price"
+        ],
+        [
+          "完全リモート求人の母数を調べる",
+          "Count fully remote postings"
+        ],
+        [
+          "出社の実態を確認する",
+          "Verify actual attendance requirements"
+        ],
+        [
+          "税・社会保険の扱いを確認する",
+          "Check tax and social insurance handling"
+        ],
+        [
+          "引っ越し予定を開示する順番",
+          "Sequence relocation disclosure"
+        ],
+        [
+          "同一企業の地域差を記録する",
+          "Record intra-company location gaps"
+        ],
+        [
+          "場所に縛られない証拠を作る",
+          "Build location-independent evidence"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "多くの企業は、居住地ごとに報酬の帯を持っている。帯の存在自体は公表されなくても、提示額の差として現れる。",
+            "まず聞くべきは「この額は勤務地で調整されていますか」だ。仕組みの有無を確認するだけで、交渉の土俵が変わる。"
+          ],
+          "en": [
+            "Many employers hold pay bands by location. The bands may never be published, but they surface as differences in offered amounts.",
+            "Start by asking whether the figure is adjusted for location. Confirming the mechanism exists changes the ground you negotiate on."
+          ]
+        },
+        {
+          "ja": [
+            "企業が使うのは生活費の論理だが、あなたの値段を決めるのは市場の論理だ。この2つは同じ数字を指さない。",
+            "生活費が安い場所に住むことは、安く売る理由にはならない。買い手が複数いる市場では、価格は需要で決まる。"
+          ],
+          "en": [
+            "Employers argue from cost of living; your price is set by the market. The two logics do not point at the same number.",
+            "Living somewhere cheaper is not a reason to sell yourself cheaper. Where several buyers exist, price follows demand."
+          ]
+        },
+        {
+          "ja": [
+            "勤務地不問の求人がどれだけあるかで、交渉力は変わる。母数が多い市場では、勤務地の言い訳は弱くなる。",
+            "母数は感覚ではなく件数で持て。同じ職種・同じ水準の求人を数えるだけでいい。"
+          ],
+          "en": [
+            "Your leverage depends on how many location-independent postings exist for your role. In a deep market, the location argument weakens.",
+            "Hold that number as a count, not an impression. Counting comparable postings at your level is enough."
+          ]
+        },
+        {
+          "ja": [
+            "「リモート可」の内訳を聞け。月1回の出社か、週2日か。実態が違えば、勤務地の制約も引っ越しの計算も変わる。",
+            "出社頻度は、報酬と同じく条件だ。曖昧なまま入社すると、後から静かに条件が育っていく。"
+          ],
+          "en": [
+            "Ask what \"remote available\" actually contains: monthly visits or two days a week. The reality changes both location constraints and relocation math.",
+            "Attendance frequency is a term of employment like pay. Left vague at signing, it tends to grow quietly afterward."
+          ]
+        },
+        {
+          "ja": [
+            "勤務地が変わると、住民税や社会保険の手続き、場合によっては支給の扱いも変わる。総額ではなく手取りで比べろ。",
+            "海外からのリモートが絡む場合は、雇用形態そのものが変わることがある。契約の形は先に確認する項目だ。"
+          ],
+          "en": [
+            "A change of work location can alter residence tax, social insurance procedures, and sometimes payment handling. Compare take-home figures, not gross ones.",
+            "Cross-border remote work can change the employment structure itself. The contract form belongs on the early checklist, not the later surprises."
+          ]
+        },
+        {
+          "ja": [
+            "引っ越しの予定は、提示額が出る前に話すか後かで結果が変わる。順番は戦略だ。正直さと順番は両立する。",
+            "決まっていない移転を前提に減額されるのは避けろ。確定した事実と、検討中の話は分けて伝えよ。"
+          ],
+          "en": [
+            "Whether you mention a planned move before or after an offer figure appears changes the outcome. Sequence is strategy, and honesty is compatible with sequence.",
+            "Do not let an undecided move be priced as a decided one. Communicate confirmed facts and possibilities as separate items."
+          ]
+        },
+        {
+          "ja": [
+            "同じ会社・同じ職種で、勤務地によって提示がどう違うか。記録があれば、次回の交渉は推測ではなく資料で戦える。",
+            "記録は自分のためだけではない。条件の不透明さは、情報を持つ側にだけ有利に働く。"
+          ],
+          "en": [
+            "Record how offers differ by location for the same company and role. With a record, your next negotiation runs on documents instead of guesses.",
+            "The record is not only for you. Opaque terms advantage only the side holding the information."
+          ]
+        },
+        {
+          "ja": [
+            "最終的に勤務地の言い訳を無効化するのは、場所に依存しない実績だ。オンラインで完結した成果と、その再現性を示せ。",
+            "証拠が強いほど、交渉は「どこに住んでいるか」から「何ができるか」に戻る。それが本来の土俵だ。"
+          ],
+          "en": [
+            "What ultimately defeats the location argument is location-independent evidence: outcomes delivered fully online, with their repeatability shown.",
+            "The stronger the evidence, the more the negotiation returns from \"where do you live\" to \"what can you do.\" That is the ground it belongs on."
+          ]
+        }
+      ]
+    },
+    "reference-check-preparation": {
+      "ja": "リファレンスチェックで評価を落とさないための準備",
+      "en": "How to Prepare for Reference Checks Without Losing the Offer",
+      "ja_intro": "リファレンスチェックは、内定の直前に静かに行われる最終確認だ。準備の差は、当日の運ではなく、事前の段取りで決まる。",
+      "en_intro": "Reference checks are the quiet final verification before an offer firms up. The outcome is decided by preparation done in advance, not by luck on the day.",
+      "sections": [
+        [
+          "依頼されるタイミングを知る",
+          "Know when references are requested"
+        ],
+        [
+          "推薦者の選び方",
+          "Choose referees deliberately"
+        ],
+        [
+          "事前承諾と段取り",
+          "Get consent and brief them"
+        ],
+        [
+          "現職への配慮",
+          "Protect the current employer relationship"
+        ],
+        [
+          "弱点の先回り",
+          "Pre-empt the weak points"
+        ],
+        [
+          "職務経歴書との一致",
+          "Align with the resume"
+        ],
+        [
+          "推薦者への報告と礼",
+          "Report back and thank"
+        ],
+        [
+          "断られた場合の代替",
+          "Have a fallback referee"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "多くの場合、最終面接の後、条件提示の前後に来る。この段階で慌てる人は、候補者の選定からやり直しになる。",
+            "応募の初期に「リファレンスは誰に頼むか」を決めておけ。人選は、締切のある仕事にしてはいけない。"
+          ],
+          "en": [
+            "Requests usually arrive after final interviews, around the offer stage. Scrambling at that point means restarting from choosing the people.",
+            "Decide your referees at the start of the search. Choosing them should never become deadline work."
+          ]
+        },
+        {
+          "ja": [
+            "役職の高さより、あなたの仕事を具体的に語れる人を選べ。「すごい人」より「見ていた人」が強い。",
+            "直属の上司が難しければ、協働した他部署の管理職や顧客側の担当者も候補になる。評価の角度が増える組み合わせがいい。"
+          ],
+          "en": [
+            "Choose people who can describe your work concretely over people with impressive titles. Someone who watched the work beats someone famous.",
+            "If a direct manager is difficult, a manager from a partner team or a client-side contact also works. A mix of angles strengthens the set."
+          ]
+        },
+        {
+          "ja": [
+            "無断で名前を出すな。事前に承諾を取り、どの企業から、どんな確認が来るかを伝えておくのが最低限の礼儀であり実務だ。",
+            "推薦者に渡すのは、応募先の職種と、語ってほしい実績の要点だ。台本ではなく、記憶を呼び起こす材料を渡せ。"
+          ],
+          "en": [
+            "Never submit a name without consent. Tell each referee which company may call and what they will be asked; it is both courtesy and practice.",
+            "Give them the target role and the points of your record worth recalling. Not a script: material that revives their memory."
+          ]
+        },
+        {
+          "ja": [
+            "現職に知られたくない場合、その意向は企業側に早めに伝えろ。多くの企業は、内定承諾後への延期に応じてくれる。",
+            "言わずに進めて事故になるより、条件として先に置く方が安全だ。隠すのではなく、順番を管理する。"
+          ],
+          "en": [
+            "If your current employer must not know yet, say so early. Many employers will defer the current-employer reference until after you accept.",
+            "Placing it as a condition is safer than letting it become an accident. You are not hiding; you are managing sequence."
+          ]
+        },
+        {
+          "ja": [
+            "推薦者が聞かれそうな弱点は、先に自分で言語化しておけ。推薦者と認識が揃っていれば、弱点は「改善済みの課題」に変わる。",
+            "隠した弱点は、チェックで見つかった瞬間に拡大解釈される。先に言う側が、話の大きさを決められる。"
+          ],
+          "en": [
+            "Put your likely weak points into words before the calls happen. When you and your referee share the same framing, a weakness becomes a handled issue.",
+            "A concealed weakness gets magnified the moment it surfaces. The side that raises it first controls its size."
+          ]
+        },
+        {
+          "ja": [
+            "経歴書の数字と推薦者の記憶が食い違うと、全体の信用が揺らぐ。担当範囲と成果の表現は、事前に突き合わせておけ。",
+            "盛った表現はここで請求書が来る。チェックは、誇張に対する最も静かな監査だ。"
+          ],
+          "en": [
+            "If the numbers on your resume differ from your referee's memory, the credibility of everything shakes. Align scope and outcomes in advance.",
+            "Inflated phrasing gets its invoice here. A reference check is the quietest audit exaggeration ever faces."
+          ]
+        },
+        {
+          "ja": [
+            "終わったら、結果を報告し、礼を伝えろ。推薦は一度きりの消費ではなく、次のキャリアでも使う関係だ。",
+            "内定が出なかった場合も同じだ。報告のない推薦者は、次に名前を貸してくれない。"
+          ],
+          "en": [
+            "When it ends, report the outcome and give thanks. A reference is not a single-use consumable; it is a relationship your next move will need.",
+            "The same applies when the offer does not come. A referee who hears nothing will not lend their name again."
+          ]
+        },
+        {
+          "ja": [
+            "推薦を断られることもある。その場合に備え、候補は常に1人多く持て。断られた理由は、関係の情報として受け取れ。",
+            "代替の質を落とすな。慌てて頼んだ遠い知人の推薦は、具体性を欠き、かえって弱く見える。"
+          ],
+          "en": [
+            "Refusals happen. Keep one more candidate than you need, and treat a refusal as information about the relationship, not a verdict on you.",
+            "Do not lower the fallback's quality. A distant acquaintance asked in a panic gives a vague reference that reads as weakness."
+          ]
+        }
+      ]
+    },
+    "bonus-timing-job-change": {
+      "ja": "賞与の支給日と転職タイミングを感情で決めない方法",
+      "en": "Bonus Dates and Job-Change Timing: Decide by Rules, Not Mood",
+      "ja_intro": "「賞与をもらってから辞める」は感情ではなく計算の問題だ。支給日、在籍条件、転職市場の季節性を並べれば、答えは先に出る。",
+      "en_intro": "\"Leave after the bonus\" is arithmetic, not sentiment. Line up the payment date, the eligibility conditions, and the hiring market's seasons, and the answer appears early.",
+      "sections": [
+        [
+          "支給日在籍条件を確認する",
+          "Check the eligibility condition"
+        ],
+        [
+          "金額の見込みを確定情報と分ける",
+          "Separate expected from confirmed amounts"
+        ],
+        [
+          "市場の季節性を見る",
+          "Read the hiring market's seasons"
+        ],
+        [
+          "退職予告の期間を逆算する",
+          "Work back the notice period"
+        ],
+        [
+          "内定の入社日交渉",
+          "Negotiate the start date"
+        ],
+        [
+          "賞与を当てにした支出を止める",
+          "Stop spending against the bonus"
+        ],
+        [
+          "もらわずに辞める選択肢も残す",
+          "Keep the option of leaving without it"
+        ],
+        [
+          "決めたら記録して動く",
+          "Record the decision and move"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "多くの賞与は、支給日に在籍していることが条件だ。まず就業規則で、その日付と条件を確認しろ。推測で動くな。",
+            "算定期間と支給日は別物だ。働いた期間に対応するお金でも、支給日にいなければ受け取れない設計が普通にある。"
+          ],
+          "en": [
+            "Most bonuses require you to be employed on the payment date. Check the date and conditions in the work rules first; do not move on guesses.",
+            "The assessment period and the payment date are different things. Money earned over months worked can still vanish if you are gone on the day it is paid."
+          ]
+        },
+        {
+          "ja": [
+            "昨年の賞与額は、今年の保証ではない。業績と評価で動く部分を割り引いて、期待値は低めに置け。",
+            "低めに置いた期待値でも残る方が得なら、その判断は堅い。高い期待値でしか成り立たない計画は、計画ではなく願望だ。"
+          ],
+          "en": [
+            "Last year's bonus is not this year's guarantee. Discount the parts driven by company results and evaluation, and set expectations low.",
+            "If leaving still wins under a low estimate, the decision is robust. A plan that only works at a high estimate is a wish wearing a spreadsheet."
+          ]
+        },
+        {
+          "ja": [
+            "求人は年度の節目に増える。賞与を待つ間に、狙う市場の求人シーズンを逃していないか確認しろ。",
+            "待つことにも値段がある。賞与の額と、逃す求人の質を並べて初めて「待つ」が判断になる。"
+          ],
+          "en": [
+            "Postings swell at fiscal turning points. While you wait for a bonus, check whether you are missing the hiring season in your target market.",
+            "Waiting has a price too. Put the bonus amount next to the quality of postings you would miss, and only then does waiting become a decision."
+          ]
+        },
+        {
+          "ja": [
+            "支給日、退職日、引き継ぎ、有給消化。カレンダーを逆向きに読めば、意思表示の締切は自然に決まる。",
+            "民法上の予告期間と社内規程の両方を確認しろ。揉める退職は、最後の印象として市場にも残る。"
+          ],
+          "en": [
+            "Payment date, last day, handover, and unused leave: read the calendar backwards and the deadline for giving notice sets itself.",
+            "Check both the statutory notice period and internal rules. A messy exit remains as your last impression, and impressions travel."
+          ]
+        },
+        {
+          "ja": [
+            "入社日は交渉できる。賞与の支給日を理由に数週間ずらす相談は、珍しいことではない。",
+            "ただし、ずらす幅には限度がある。相手の欠員計画にも締切がある。理由と希望日をセットで早めに伝えろ。"
+          ],
+          "en": [
+            "Start dates are negotiable. Asking to shift by a few weeks around a bonus payment date is not unusual.",
+            "The shift has limits, though; the employer's vacancy plan has its own deadlines. State the reason and your preferred date early, as a set."
+          ]
+        },
+        {
+          "ja": [
+            "支給前の賞与を当てにした大きな支出は、退職の自由を奪う。お金が入る前に、選択肢が閉じていく。",
+            "転職活動の期間は、手元資金の厚さがそのまま交渉力になる。支出は、判断が終わってからでいい。"
+          ],
+          "en": [
+            "Large spending planned against an unpaid bonus quietly removes your freedom to resign. The options close before the money arrives.",
+            "During a job search, cash on hand is negotiating power in physical form. Spending can wait until the decision is made."
+          ]
+        },
+        {
+          "ja": [
+            "賞与のために数か月を売る計算が、本当に得とは限らない。新しい環境での昇給や条件改善が、先に始まる利益もある。",
+            "「もったいない」は会計の言葉ではない。失う金額と得る時間を、同じ表に載せて比べろ。"
+          ],
+          "en": [
+            "Selling several months for a bonus is not always the winning trade. Raises and better terms at the new employer start accruing earlier, too.",
+            "\"What a waste\" is not an accounting term. Put the money forgone and the time gained in the same table and compare them there."
+          ]
+        },
+        {
+          "ja": [
+            "支給日、退職日、入社日、判断の根拠を1枚に残せ。決めた後の迷いは、記録が止めてくれる。",
+            "タイミングの判断は、一度決めたら検証だけに使え。再検討を繰り返すと、市場の締切の方が先に来る。"
+          ],
+          "en": [
+            "Record the payment date, resignation date, start date, and your reasoning on one page. When doubt returns, the record stops it.",
+            "Once decided, use the record for verification only. Re-deciding repeatedly lets the market's deadlines arrive before yours do."
           ]
         }
       ]
