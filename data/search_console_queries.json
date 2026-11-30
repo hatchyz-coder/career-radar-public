@@ -4,27 +4,27 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-10-30",
-    "end_date": "2026-11-26",
+    "start_date": "2026-10-31",
+    "end_date": "2026-11-27",
     "days": 28
   },
-  "generated_at": "2026-11-29T02:35:40+00:00",
+  "generated_at": "2026-11-30T02:55:18+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 23,
       "ctr": 0.0,
-      "position": 82.286
+      "position": 83.304
     },
     {
       "query": "転職エージェント 副業",
       "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 70.444
+      "position": 71.125
     },
     {
       "query": "0地点 転職",
@@ -33,14 +33,6 @@
       "impressions": 6,
       "ctr": 0.0,
       "position": 42.167
-    },
-    {
-      "query": "40代転職 リスク",
-      "page": "https://career.hdnjapan.com/ja/articles/midcareer-risk-budget.html",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 48.0
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -59,12 +51,12 @@
       "position": 24.5
     },
     {
-      "query": "40代転職 年収アップ",
-      "page": "https://career.hdnjapan.com/ja/topics/40s-career-market-value.html",
+      "query": "40代転職 リスク",
+      "page": "https://career.hdnjapan.com/ja/articles/midcareer-risk-budget.html",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0.0,
-      "position": 87.0
+      "position": 49.0
     },
     {
       "query": "フリーランス 正社員 戻る",
@@ -97,14 +89,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 22.0
-    },
-    {
-      "query": "フリーランス 転向 タイミング",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 23.0
     },
     {
       "query": "フリーランス 年収ダウン",
@@ -161,6 +145,14 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 82.0
+    },
+    {
+      "query": "40代転職 年収アップ",
+      "page": "https://career.hdnjapan.com/ja/topics/40s-career-market-value.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 85.0
     },
     {
       "query": "業務 改善 評価",
