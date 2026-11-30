@@ -1,6 +1,6 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-11-30T06:39:16.247238+09:00
+Generated: 2026-11-30T10:54:22.902171+09:00
 
 ## Today — day0 — キャリア休職・離職期間を選ぶための判断フレーム
 
