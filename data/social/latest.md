@@ -1,12 +1,12 @@
-# CareerRadar Social Pack — 2026-11-30
+# CareerRadar Social Pack — 2026-12-01
 
-Article: `career-sabbatical-decision-framework`
+Article: `internal-promotion-vs-external-offer`
 
 ## LinkedIn
 
-【キャリア休職・離職期間を選ぶための判断フレーム / A Decision Framework for a Career Break】
+【社内昇進と外部オファーを同じ基準で比較する方法 / How to Compare an Internal Promotion with an External Offer】
 
-休む・学ぶ・働き方を変える選択を、健康、資金、復帰経路、検証可能な目的から判断します。
+肩書きと年収だけでなく、権限、資源、成果の持ち運びやすさ、実現確度を同じ表で比較します。
 
 CareerRadarでは今回、次の3点に分けて整理しました。
 ・市場の反応を一つの評価で決めない
@@ -16,14 +16,14 @@ CareerRadarでは今回、次の3点に分けて整理しました。
 このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
 
 記事はこちら
-https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja
+https://career.hdnjapan.com/ja/articles/internal-promotion-vs-external-offer.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-promotion-vs-external-offer_ja
 
 English follows below.
 
-Evaluate a career break through health, runway, return paths, and a purpose that can be reviewed rather than romanticized.
+Compare promotion and external offer using authority, resources, portable evidence, and delivery certainty—not title and salary alone.
 
 Read the full article:
-https://career.hdnjapan.com/en/articles/career-sabbatical-decision-framework.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_en
+https://career.hdnjapan.com/en/articles/internal-promotion-vs-external-offer.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-promotion-vs-external-offer_en
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -31,9 +31,9 @@ https://career.hdnjapan.com/en/articles/career-sabbatical-decision-framework.htm
 
 ## Facebook
 
-【キャリア休職・離職期間を選ぶための判断フレーム】
+【社内昇進と外部オファーを同じ基準で比較する方法】
 
-休む・学ぶ・働き方を変える選択を、健康、資金、復帰経路、検証可能な目的から判断します。
+肩書きと年収だけでなく、権限、資源、成果の持ち運びやすさ、実現確度を同じ表で比較します。
 
 キャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。
 
@@ -49,7 +49,7 @@ https://career.hdnjapan.com/en/articles/career-sabbatical-decision-framework.htm
 
 転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。
 
-https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-sabbatical-decision-framework_ja
+https://career.hdnjapan.com/ja/articles/internal-promotion-vs-external-offer.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-promotion-vs-external-offer_ja
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -57,7 +57,7 @@ https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.htm
 
 ## X
 
-【キャリア休職・離職期間を選ぶための判断フレーム】
+【社内昇進と外部オファーを同じ基準で比較する方法】
 一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。
-https://career.hdnjapan.com/ja/articles/career-sabbatical-decision-framework.html?utm_source=x&utm_medium=social
+https://career.hdnjapan.com/ja/articles/internal-promotion-vs-external-offer.html?utm_source=x&utm_medium=social
 #CareerRadar
