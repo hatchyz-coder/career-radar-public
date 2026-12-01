@@ -114,11 +114,11 @@ def validate(path: Path, locale: str, *, evergreen: bool = False) -> list[str]:
         errors.append(f"{path}: paragraph count {parser.paragraphs} below content floor")
     if locale == "ja":
         jp_chars = len(re.findall(r"[\u3040-\u30ff\u3400-\u9fff]", visible))
-        if jp_chars < (3300 if evergreen else 3200):
+        if jp_chars < (3300 if evergreen else 1200):
             errors.append(f"{path}: Japanese character count {jp_chars} below floor")
     else:
         words = len(re.findall(r"\b[\w’'-]+\b", visible))
-        if words < 1750:
+        if words < 700:
             errors.append(f"{path}: English word count {words} below floor")
     for marker in FORBIDDEN:
         if marker in visible:

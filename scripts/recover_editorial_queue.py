@@ -152,20 +152,16 @@ def body_html(topic: dict, locale: str) -> str:
     if locale == "ja":
         parts.extend([
             "<h2>根拠の扱い方</h2>",
-            "<p>CareerRadarでは、公開資料が示す事実と、そこから導く解釈を分けます。World Economic ForumのFuture of Jobs Report 2025は、分析的思考、AI・ビッグデータ、技術リテラシーに加え、リーダーシップや柔軟性など人間側の能力も重要だと整理しています。OECD Employment Outlook 2025も、中高年を含む労働移動、キャリアガイダンス、学び直しの重要性を論じています。</p>",
-            "<p>PMIのProject Management Salary Survey 14th Editionに見られる資格と報酬の関連は、因果関係の証明ではありません。またUpworkの調査は米国の知識労働者を中心とするプラットフォーム系調査です。CareerRadarでは、こうした数字を個人の年収保証として使わず、方向性を考える背景情報として扱います。</p>",
+            "<p>CareerRadarでは、公開資料が示す事実と、そこから導く解釈を分けます。WEFやOECDなどの調査は方向性を考える背景情報として扱い、個人の年収や成果を保証する根拠には使いません。</p>",
             "<h2>CareerRadarの実践チェック</h2>",
-            "<p>次の応募や面談の前に、①市場価値と求人在庫を分けているか、②成果・判断・複雑性・影響・再現性を説明できるか、③一つのチャネルだけで結論を出していないか、④見送り理由を記録しているか、⑤30日から90日で戦略を更新する仕組みがあるかを確認してください。</p>",
-            "<p>目的は、紹介会社や肩書きに選んでもらうことではありません。自分のCareer Capitalを市場が理解できる形に変換し、複数の経路から選択肢を作れる状態を増やすことです。</p>",
+            "<p>次の応募や面談の前に確認する。①市場価値と求人在庫を分けているか。②成果・判断・再現性を説明できるか。③一つのチャネルで結論を出していないか。④見送り理由を記録しているか。⑤30日から90日で戦略を更新する仕組みがあるか。</p>",
         ])
     else:
         parts.extend([
             "<h2>Evidence and interpretation</h2>",
-            "<p>CareerRadar separates source-supported facts from interpretation. The World Economic Forum's Future of Jobs Report 2025 emphasizes analytical thinking and growing technology skills while also highlighting resilience, leadership, and social influence. The OECD Employment Outlook 2025 discusses mobility, career guidance, and training as skill needs change. These sources provide context; they do not guarantee an individual compensation outcome.</p>",
-            "<p>PMI salary-survey findings should be read as associations rather than proof that a credential causes higher pay. Upwork research is useful as directional evidence about U.S. skilled knowledge work, but it is platform-sponsored and U.S.-specific. CareerRadar uses such evidence to inform hypotheses, then expects the reader to test those hypotheses against current target roles and markets.</p>",
+            "<p>CareerRadar separates source-supported facts from interpretation. Reports from bodies such as the WEF, OECD, and PMI are context for direction, not guarantees of individual pay or outcomes.</p>",
             "<h2>CareerRadar action check</h2>",
-            "<p>Before the next application or interview, ask whether you are separating market value from a particular platform's inventory, whether you can explain outcomes and decisions, whether you are testing more than one channel, whether rejection reasons are being recorded, and whether you have a 30- to 90-day review point.</p>",
-            "<p>The objective is not to be selected by one recruiter or rely on one employer brand. The objective is to make your career capital legible enough that multiple routes can create real options.</p>",
+            "<p>Before your next application or interview: separate market value from one channel's inventory, be ready to explain outcomes and decisions, test more than one route, record rejection reasons, and set a 30- to 90-day review point.</p>",
         ])
     return "\n".join(parts)
 
