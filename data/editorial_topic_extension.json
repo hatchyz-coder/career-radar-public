@@ -40,7 +40,11 @@
     "internal-transfer-vs-resignation",
     "remote-work-compensation-geography",
     "reference-check-preparation",
-    "bonus-timing-job-change"
+    "bonus-timing-job-change",
+    "offer-deadline-negotiation",
+    "resignation-timing-negotiation",
+    "certification-roi-decision",
+    "job-search-while-employed"
   ],
   "topics": {
     "40s-market-value-reset": {
@@ -2752,114 +2756,82 @@
       "section_copy": [
         {
           "ja": [
-            "「選択肢を一覧にする」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第1の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、選択肢を一覧にするを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、選択肢を一覧にするについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、選択肢を一覧にするから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "頭の中の「いつか使える」は在庫ではない。書き出して初めて数えられる。資格、紹介経路、顧客関係、社内公募。4つの棚に分けろ。",
+            "それぞれに名前と最後に使った日を添える。日付のない選択肢は、もう使えないも同然だ。"
           ],
           "en": [
-            "“Inventory current options” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 1, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn inventory current options into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about inventory current options. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the inventory current options review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "\"Useful someday\" is not inventory. Write options down before you can count them: credentials, referral paths, client relationships, internal postings. Sort them onto four shelves. What you cannot count, you cannot use.",
+            "Give each one a name and the last date you used it. An option with no date attached is already half-forgotten, and dates turn a vague asset into something you can manage."
           ]
         },
         {
           "ja": [
-            "「有効期限を置く」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第2の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、有効期限を置くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、有効期限を置くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、有効期限を置くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "期限のない選択肢は冷蔵庫の奥で腐る。資格の更新日、紹介の鮮度、公募の締切。すべてに日付を打て。日付のない選択肢は、忘れられる。",
+            "期限は「いつまでに使うか」ではない。「いつ見直すか」だ。見直す日が決まれば、放置はなくなる。見直す日が、選択肢の命綱だ。"
           ],
           "en": [
-            "“Assign expiry dates” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 2, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn assign expiry dates into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about assign expiry dates. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the assign expiry dates review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "An option with no expiry rots at the back of the fridge. Renewal dates, referral freshness, application deadlines: put a date on everything you still claim to hold.",
+            "The date is not \"use it by then.\" It is \"look at it again then.\" Once the review date is set, nothing gets left to rot unnoticed. The review date is the lifeline that keeps the option alive."
           ]
         },
         {
           "ja": [
-            "「維持コストを測る」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第3の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、維持コストを測るを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、維持コストを測るについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、維持コストを測るから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "選択肢の維持はタダではない。更新講習の費用、付き合いの時間、勉強の手間。払っているコストを書き出せ。タダだと思っている維持ほど、高い。",
+            "コストに見合う見返りがあるか。ないなら、それは資産ではなく趣味だ。維持するか、手放すか決めろ。払う価値のない維持は、やめろ。"
           ],
           "en": [
-            "“Estimate maintenance cost” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 3, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn estimate maintenance cost into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about estimate maintenance cost. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the estimate maintenance cost review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Keeping an option alive is not free. Renewal courses cost money, relationships cost time, and study costs evenings. Write down what you are actually paying to keep each one. The maintenance you think is free is usually the most expensive.",
+            "Does the return justify the cost? If not, it is a hobby, not an asset. Decide whether to keep paying for it or to let it go."
           ]
         },
         {
           "ja": [
-            "「利用条件を確認する」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第4の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、利用条件を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、利用条件を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、利用条件を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "使えるかどうかは条件次第だ。在籍していること、推薦者の存在、求められる実績。条件を一つずつ確かめろ。条件表が、選択肢の取扱説明書だ。",
+            "条件が変われば使えない。変わった条件に気づかず「使えるはず」と思うのが、一番危ない。「使えるはず」は、確認していない証拠だ。"
           ],
           "en": [
-            "“Verify access conditions” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 4, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn verify access conditions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about verify access conditions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the verify access conditions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Whether you can use an option depends on its conditions: still employed, a sponsor who will vouch for you, the track record required. Check each condition, one by one. The list of conditions is the instruction manual for the option.",
+            "Conditions change, and the option dies quietly with them. The most dangerous belief is \"it should still work\" when you never actually checked. Check before you count on it."
           ]
         },
         {
           "ja": [
-            "「価値の低下を検知する」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第5の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、価値の低下を検知するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、価値の低下を検知するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、価値の低下を検知するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "声がかからなくなった。紹介の質が落ちた。相場が下がった。価値の低下は、静かに進む。静かな低下ほど、気づくのが遅い。",
+            "兆候を見逃すな。去年の反応と今年の反応を比べろ。数字で比べられない価値は、もうないのと同じだ。"
           ],
           "en": [
-            "“Detect declining value” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 5, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn detect declining value into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about detect declining value. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the detect declining value review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "The calls stop coming, referrals get thinner, the going rate drops. Value rarely collapses in one day; it leaks away quietly while you are looking elsewhere.",
+            "Do not miss the signs. Compare this year's response with last year's, in numbers. Value you cannot measure has usually already left. The comparison that matters is with your own last year."
           ]
         },
         {
           "ja": [
-            "「延長か終了か決める」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第6の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、延長か終了か決めるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、延長か終了か決めるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、延長か終了か決めるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "期限が来たら二択だ。延ばすか、捨てるか。「いつか使うかも」で延ばすのは、決断の先送りだ。先送りは、決断のふりをした放置だ。",
+            "捨てる基準は一つ。維持コストを払ってまで残す理由があるか。なければ捨てて、空いた手間を次に回せ。空いた手間は、次の選択肢の種だ。"
           ],
           "en": [
-            "“Renew or retire the option” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 6, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn renew or retire the option into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about renew or retire the option. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the renew or retire the option review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "When the date arrives, there are two choices: extend or retire. Extending on \"maybe someday\" is not a decision; it is postponement wearing a deadline. Postponement is neglect dressed up as a decision.",
+            "The test for keeping it is simple: is there a reason worth paying the maintenance cost? If not, drop it and spend the freed time on the next option."
           ]
         },
         {
           "ja": [
-            "「代替経路を作る」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第7の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、代替経路を作るを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、代替経路を作るについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、代替経路を作るから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "一本の綱にぶら下がるな。紹介が一社だけ、顧客が一社だけ。その綱が切れたら、落ちるだけだ。綱は、切れる前に増やせ。",
+            "代替経路は余裕のあるうちに作る。切れてから作る道は、たいてい間に合わない。余裕のある今が、作る最後の好機だ。"
           ],
           "en": [
-            "“Create replacement paths” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 7, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn create replacement paths into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about create replacement paths. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the create replacement paths review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Never hang from a single rope: one agency, one client, one route in. When that rope snaps, there is nothing else to hold onto. Add ropes before one snaps, not after.",
+            "Build the spare route while you still have slack. A replacement built after the break almost always arrives too late to help. Slack time now is the last good moment to build."
           ]
         },
         {
           "ja": [
-            "「四半期ごとに更新する」は、キャリアの選択肢に期限を設定して見直す方法を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第8の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、四半期ごとに更新するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、四半期ごとに更新するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、四半期ごとに更新するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリアの選択肢に期限を設定して見直す方法では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "3ヶ月に一度、棚卸しをしろ。期限、コスト、価値の3点を点検し、使えるものだけを棚に残す。棚卸しは、選択肢の健康診断だ。",
+            "腐ったものは捨てる。捨てた分だけ、新しい選択肢を置く場所ができる。更新しない棚は倉庫になる。倉庫になった棚に、新しいものは置けない。"
           ],
           "en": [
-            "“Review quarterly” is a core control point when applying How to Review Expiring Career Options in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 8, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn review quarterly into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about review quarterly. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the review quarterly review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Review Expiring Career Options works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Every three months, take stock of expiry, cost, and value, and keep only what still works on the shelf. Three months is short enough to catch rot early and long enough to see a trend.",
+            "Throw out what has rotted. Every item you discard makes room for a new option, and a shelf that is never updated becomes a warehouse. Nothing new fits on a shelf that has become a warehouse."
           ]
         }
       ]
@@ -2906,114 +2878,82 @@
       "section_copy": [
         {
           "ja": [
-            "「口頭説明と契約条件を分ける」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第1の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、口頭説明と契約条件を分けるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、口頭説明と契約条件を分けるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、口頭説明と契約条件を分けるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "面談の言葉は風だ。契約書だけが地べただ。「裁量があります」「評価します」は、書面のどこにあるか確かめろ。風の言葉に、人生を預けるな。",
+            "書面にない約束は、ないのと同じだ。口頭の説明はメモに残し、契約書と突き合わせてから判断しろ。書面が、交渉の出発点だ。"
           ],
           "en": [
-            "“Separate verbal claims from contract terms” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 1, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn separate verbal claims from contract terms into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate verbal claims from contract terms. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the separate verbal claims from contract terms review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Interview words are wind; only the contract is ground. \"You will have autonomy\" and \"we will recognise you\" mean nothing until you find them in writing. Never stake your career on words carried by the wind.",
+            "A promise that is not in the document is the same as no promise. Write down what was said aloud, then check it line by line against the contract."
           ]
         },
         {
           "ja": [
-            "「報酬の保証範囲を確認する」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第2の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、報酬の保証範囲を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、報酬の保証範囲を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、報酬の保証範囲を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "年収の数字は額面だ。そのうち保証されるのはいくらか。変動給の条件と、もらえなかった場合の額を聞け。額面は、広告の数字だ。",
+            "「業績による」とだけ書かれた変動給は、保証ゼロと同じだ。保証の数字だけが、生活の数字だ。"
           ],
           "en": [
-            "“Verify guaranteed compensation” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 2, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn verify guaranteed compensation into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about verify guaranteed compensation. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the verify guaranteed compensation review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "The headline salary is a gross figure. Ask how much of it is actually guaranteed, what the variable part depends on, and what you get if the conditions are not met. The headline figure is advertising, not income.",
+            "Variable pay described only as \"depending on performance\" is the same as zero guaranteed. If a company cannot state the payout conditions in numbers, doubt it. Only the guaranteed figure is the number your life runs on."
           ]
         },
         {
           "ja": [
-            "「意思決定権を具体例で確かめる」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第3の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、意思決定権を具体例で確かめるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、意思決定権を具体例で確かめるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、意思決定権を具体例で確かめるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「裁量が大きい」は、聞いただけでは分からない。「予算はいくらまで自分で決められるか」。金額で聞け。形容詞で聞くな。金額で聞け。",
+            "決められる範囲が金額で答えられないなら、その裁量は飾りだ。具体例が出ない権限は、ないのと同じだ。飾りの裁量は、入社後に消える。"
           ],
           "en": [
-            "“Test decision rights with examples” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 3, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn test decision rights with examples into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about test decision rights with examples. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the test decision rights with examples review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "\"Broad autonomy\" cannot be judged by hearing it. Ask for the number: how much budget can you approve on your own? Ask in money, not adjectives.",
+            "If the scope of your authority cannot be answered with a figure, it is decoration. Authority that produces no concrete example is the same as no authority. Decorative authority disappears soon after you join."
           ]
         },
         {
           "ja": [
-            "「評価制度の実績を聞く」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第4の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、評価制度の実績を聞くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、評価制度の実績を聞くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、評価制度の実績を聞くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "制度の説明はパンフレットだ。聞くべきは実績だ。去年、誰が、どんな成果で、どう上がったか。実績のない制度は、飾りだ。",
+            "実績の話が出てこない会社は、制度が動いていない。動いていない制度は、入ってから動かない。動かない制度は、入ってからも動かない。"
           ],
           "en": [
-            "“Inspect how evaluation works in practice” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 4, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn inspect how evaluation works in practice into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about inspect how evaluation works in practice. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the inspect how evaluation works in practice review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "A description of the evaluation system is a brochure. What matters is the track record: who moved up last year, for what result, and by how much. A system with no track record is decoration.",
+            "If no one can tell that story, the system is not actually running. A system that is not running will not start running after you join. A system that is not running will not start for you."
           ]
         },
         {
           "ja": [
-            "「上司と組織変更リスクを見る」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第5の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、上司と組織変更リスクを見るを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、上司と組織変更リスクを見るについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、上司と組織変更リスクを見るから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "面談で会った上司が、入社時にも上司とは限らない。異動や組織変更の予定を聞け。約束の相手は、誰か。",
+            "上司が替われば、口頭の約束は消える。約束の相手が組織なのか、個人なのか。個人なら、消える前提で考えろ。個人の約束は、異動とともに消える。"
           ],
           "en": [
-            "“Assess manager and reorganization risk” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 5, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn assess manager and reorganization risk into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about assess manager and reorganization risk. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the assess manager and reorganization risk review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "The manager you met in the interview may not be your manager on day one. Ask whether a transfer or reorganisation is planned before you accept. Ask who the promise actually belongs to.",
+            "When the manager changes, verbal promises vanish with them. Ask yourself who the promise belongs to: the organisation, or one person. If it is one person, assume it will disappear."
           ]
         },
         {
           "ja": [
-            "「試用期間の条件を読む」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第6の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、試用期間の条件を読むを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、試用期間の条件を読むについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、試用期間の条件を読むから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "試用期間は「お試し」ではない。給与、解雇の条件、評価のタイミング。本採用と何が違うか、条文で読め。条文を読まない受諾は、賭けだ。",
+            "試用期間中の条件が曖昧なら、入社後に揉める。揉める条件は、受諾前に文字で残せ。文字に残せない条件は、飲むな。"
           ],
           "en": [
-            "“Read probation conditions” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 6, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn read probation conditions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about read probation conditions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the read probation conditions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Probation is not a trial run. Read the clauses: pay during probation, the conditions for dismissal, and when you are assessed. Compare them with the terms after confirmation. Accepting without reading the clauses is a gamble.",
+            "If the probation terms are vague, the dispute will happen after you join. Put any term that could cause a fight into writing before you accept. Never swallow a condition that cannot be put in writing."
           ]
         },
         {
           "ja": [
-            "「欠格条件を先に決める」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第7の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、欠格条件を先に決めるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、欠格条件を先に決めるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、欠格条件を先に決めるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "受ける前に、譲れない条件を3つ決めろ。給与の下限、勤務地、働き方。1つでも欠けたら断る。断る基準のない人は、断れない。",
+            "欠格条件のない受諾は、なし崩しの始まりだ。断る基準を先に決めた人だけが、断れる。基準は、冷静な今のうちに決めろ。"
           ],
           "en": [
-            "“Set disqualifying conditions” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 7, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn set disqualifying conditions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about set disqualifying conditions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the set disqualifying conditions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Before accepting, fix three conditions you will not give up: a salary floor, a location, a way of working. If even one is missing, decline.",
+            "Accepting without disqualifying conditions is the start of a slow surrender. Only the person who decided the refusal criteria in advance can actually refuse. Set the criteria now, while you are still calm."
           ]
         },
         {
           "ja": [
-            "「未確認事項を受諾判断へ戻す」は、転職オファーを受諾する前に確認する証拠チェックリストを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第8の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、未確認事項を受諾判断へ戻すを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、未確認事項を受諾判断へ戻すについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、未確認事項を受諾判断へ戻すから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。転職オファーを受諾する前に確認する証拠チェックリストでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "確認できないまま受けるな。未確認の項目をリストにし、返信期限を付けて送り返せ。期限は、相手への敬意でもある。",
+            "答えが返ってこない会社は、それ自体が答えだ。期限までに埋まらない未確認は、受諾の判断材料にしろ。沈黙も、判断材料だ。"
           ],
           "en": [
-            "“Return unknowns to the acceptance decision” is a core control point when applying An Evidence Checklist Before Accepting a Job Offer in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 8, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn return unknowns to the acceptance decision into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about return unknowns to the acceptance decision. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the return unknowns to the acceptance decision review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. An Evidence Checklist Before Accepting a Job Offer works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Never accept while questions are still open. List every unverified item, attach a reply deadline, and send it back for answers. A deadline is also a courtesy to the other side.",
+            "A company that does not answer is giving you an answer. Treat whatever is still unverified at the deadline as evidence in the acceptance decision. Silence is evidence too; use it in the decision."
           ]
         }
       ]
@@ -3060,114 +3000,82 @@
       "section_copy": [
         {
           "ja": [
-            "「上司依存の項目を特定する」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第1の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、上司依存の項目を特定するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、上司依存の項目を特定するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、上司依存の項目を特定するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "自分の評価、案件、昇進のうち、上司一人の胸三寸で決まるものを洗い出せ。それが依存の正体だ。数えないリスクは、管理できない。",
+            "依存が多いほど、交代の衝撃は大きい。まず数えろ。数えないリスクは、管理できない。依存の地図が、備えの出発点だ。"
           ],
           "en": [
-            "“Identify manager-dependent conditions” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 1, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn identify manager-dependent conditions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about identify manager-dependent conditions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the identify manager-dependent conditions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "List everything that rests on one manager's judgment alone: your evaluation, your assignments, your promotion. That list is the true shape of your dependence. A risk you never counted cannot be managed.",
+            "The more that depends on one person, the harder the handover hits. Count it first, because a risk you never counted cannot be managed. A map of your dependence is where preparation starts."
           ]
         },
         {
           "ja": [
-            "「役割合意を記録する」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第2の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、役割合意を記録するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、役割合意を記録するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、役割合意を記録するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "口頭の合意は、言った言わないで消える。役割と権限は、メールで残せ。残っていない合意は、なかったことになる。",
+            "記録の相手は上司だけではない。関係者にも共有しろ。共有された記録は、交代後も生きる。共有された記録は、交代後も生きる。"
           ],
           "en": [
-            "“Document role agreements” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 2, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn document role agreements into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about document role agreements. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the document role agreements review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "A verbal agreement disappears into \"I never said that.\" Put roles and authority in writing, in an email. An agreement with no record is treated as if it never existed.",
+            "Do not keep the record between you and the manager alone. Share it with the people involved, because a shared record survives after the manager leaves. A record shared with others survives after the manager leaves."
           ]
         },
         {
           "ja": [
-            "「評価基準を複数者で共有する」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第3の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、評価基準を複数者で共有するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、評価基準を複数者で共有するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、評価基準を複数者で共有するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "評価者を一人にするな。上司の目だけで測られる仕事は、上司が替われば測り直しだ。一人の目で測られるな。",
+            "2人目、3人目の目を入れろ。複数の目で見られた実績は、誰が来ても消えない。複数の目が、実績を残す。"
           ],
           "en": [
-            "“Share evaluation criteria beyond one person” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 3, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn share evaluation criteria beyond one person into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about share evaluation criteria beyond one person. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the share evaluation criteria beyond one person review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Never let one person be your only evaluator. Work measured by a single manager's eyes gets measured all over again when that manager is replaced. Never let a single pair of eyes measure you.",
+            "Bring in a second and third pair of eyes. Results seen by several people do not disappear when one of them leaves. Several pairs of eyes are what make results stay."
           ]
         },
         {
           "ja": [
-            "「成果の証拠を残す」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第4の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、成果の証拠を残すを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、成果の証拠を残すについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、成果の証拠を残すから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "成果は自分の手元に残せ。数字、顧客の声、決裁の記録。手元にない成果は、他人の記憶の中にある。他人の記憶は、当てにならない。",
+            "他人の記憶は当てにならない。証拠は、自分のフォルダに置け。置いた証拠が、交代後の盾になる。置いた証拠が、交代後の盾になる。"
           ],
           "en": [
-            "“Preserve outcome evidence” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 4, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn preserve outcome evidence into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about preserve outcome evidence. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the preserve outcome evidence review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Keep your results in your own hands: numbers, client words, approval records. Results you do not hold live only in other people's memories. Other people's memories are unreliable.",
+            "Other people's memories are unreliable. File the evidence yourself, because the proof you filed becomes your shield after the handover. The proof you filed becomes your shield after the handover."
           ]
         },
         {
           "ja": [
-            "「後任との再合意を準備する」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第5の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、後任との再合意を準備するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、後任との再合意を準備するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、後任との再合意を準備するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "新しい上司には、最初の1ヶ月で合意を取り直せ。役割、権限、評価の基準。遅れれば、前の合意は風化する。遅れた再合意は、風化する。",
+            "再合意はお願いではない。確認だ。「これまでこうでした」と、記録を見せて話せ。記録を見せて、確認から始めろ。"
           ],
           "en": [
-            "“Prepare to re-contract with a successor” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 5, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn prepare to re-contract with a successor into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about prepare to re-contract with a successor. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the prepare to re-contract with a successor review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "With a new manager, renegotiate the agreement inside the first month: role, authority, and how you will be evaluated. Wait longer and the old agreement fades away. An agreement renegotiated late has already faded.",
+            "This is not a favour you are asking for; it is a confirmation. Show the record and say, \"This is how it has been.\" Start from the record: show it, then confirm."
           ]
         },
         {
           "ja": [
-            "「組織変更の兆候を読む」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第6の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、組織変更の兆候を読むを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、組織変更の兆候を読むについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、組織変更の兆候を読むから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "会議の顔ぶれが変わった。予算の動きが止まった。異動の噂が流れた。組織変更は、静かに近づく。兆候は、発表より先に来る。",
+            "兆候を見たら、準備を始めろ。発表されてから動くのは、遅い。遅れた準備は、準備ではない。遅れた準備は、準備ではない。"
           ],
           "en": [
-            "“Observe reorganization signals” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 6, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn observe reorganization signals into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about observe reorganization signals. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the observe reorganization signals review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "The faces in the meeting change, the budget stops moving, transfer rumours start to circulate. A reorganisation approaches quietly, long before it is announced. The signs always arrive before the announcement.",
+            "When you see the signs, start preparing. Moving only after the announcement is already late, and preparation that starts late is not preparation. Preparation that starts late is not preparation."
           ]
         },
         {
           "ja": [
-            "「社内外の選択肢を保つ」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第7の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、社内外の選択肢を保つを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、社内外の選択肢を保つについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、社内外の選択肢を保つから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "社外の接点を切らすな。社内公募も見ろ。選択肢は、使うときではなく、使う前に用意するものだ。選択肢は、使う前に用意するものだ。",
+            "選択肢のない人は、組織変更に身を任せるしかない。任せるしかない状態が、一番危ない。身を任せるしかない状態が、一番危ない。"
           ],
           "en": [
-            "“Keep internal and external options” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 7, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn keep internal and external options into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about keep internal and external options. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the keep internal and external options review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Keep your outside contacts warm and keep an eye on internal postings. Options are not prepared for the day you use them; they are prepared before that day comes. Options are prepared before the day you need them.",
+            "A person with no options can only surrender to the reorganisation. Having no choice but to surrender is the most dangerous position of all. Having no choice but to surrender is the most dangerous position."
           ]
         },
         {
           "ja": [
-            "「交代後90日を検証する」は、上司交代でキャリア計画が崩れるリスクをどう備えるかを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第8の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、交代後90日を検証するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、交代後90日を検証するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、交代後90日を検証するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。上司交代でキャリア計画が崩れるリスクをどう備えるかでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "交代から90日で、新体制を採点しろ。役割は守られたか、評価は続いているか、約束は生きているか。90日は、見切りの物差しだ。",
+            "3つそろわなければ、動く準備を始めろ。90日の検証は、見切りをつけるための物差しだ。採点しない検証は、ただの観察だ。"
           ],
           "en": [
-            "“Review the first ninety days” is a core control point when applying How to Prepare for Manager-Change Career Risk in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 8, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn review the first ninety days into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about review the first ninety days. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the review the first ninety days review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. How to Prepare for Manager-Change Career Risk works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Ninety days after the handover, grade the new setup: is your role intact, is your evaluation continuing, are the promises still alive? Ninety days is the yardstick for cutting your losses.",
+            "If all three are not in place, start preparing to move. The ninety-day check is the yardstick for deciding when to cut your losses. A review without a grade is only observation."
           ]
         }
       ]
@@ -3214,114 +3122,82 @@
       "section_copy": [
         {
           "ja": [
-            "「休む目的を定義する」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第1の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、休む目的を定義するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、休む目的を定義するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、休む目的を定義するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「休みたい」は目的ではなく症状だ。回復か、学び直しか、働き方そのものを変えたいのか。一文で言えない休暇は先延ばしになる。",
+            "目的が決まれば期間もやることも逆算できる。「回復」なら体調で測り、「学び」なら成果物で測る。物差しは目的が決める。"
           ],
           "en": [
-            "“Define the purpose of the break” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 1, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn define the purpose of the break into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about define the purpose of the break. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the define the purpose of the break review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "\"I want a break\" is a symptom, not a purpose. Is it recovery, reskilling, or a different way of working? A break you cannot state in one sentence is just postponement. The purpose chooses the yardstick.",
+            "Once the purpose is set, the length and the work follow from it. Recovery is measured by health; learning is measured by what you can show. The purpose chooses the yardstick."
           ]
         },
         {
           "ja": [
-            "「医療判断とキャリア判断を分ける」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第2の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、医療判断とキャリア判断を分けるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、医療判断とキャリア判断を分けるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、医療判断とキャリア判断を分けるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "眠れない、集中できない、体がついてこない。これは医師の領分だ。仕事や評価への不満はキャリア判断の領分だ。",
+            "この2つを混ぜると、休んでも何も解決しないまま、期間と貯蓄だけが溶けていく。まず切り分けろ。"
           ],
           "en": [
-            "“Separate medical and career decisions” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 2, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn separate medical and career decisions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about separate medical and career decisions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the separate medical and career decisions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Cannot sleep, cannot focus, body giving out: that belongs to a doctor. Unhappiness with the work or the evaluation belongs to a career decision. Keep the two in separate boxes.",
+            "Mix them and the break solves nothing while time and savings melt away. Separate the medical question from the career question first. Resting with the two mixed melts only your savings."
           ]
         },
         {
           "ja": [
-            "「資金余力を計算する」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第3の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、資金余力を計算するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、資金余力を計算するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、資金余力を計算するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "月収で考えるな。固定費で数えろ。家賃、保険、税金込みの最低生活費で手元資金を割り、無収入で何ヶ月持つかを出す。",
+            "その月数が、焦らず交渉し、選んで応募できる本当の猶予だ。離職後は保険や年金の負担が自己負担に変わる。額面で計算した人から詰む。"
           ],
           "en": [
-            "“Calculate financial runway” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 3, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn calculate financial runway into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about calculate financial runway. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the calculate financial runway review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Do not count in monthly salary. Count in fixed costs: rent, insurance, taxes. Divide your cash by the minimum monthly cost to find how many months you can live with no income. Those months are your real runway.",
+            "Those months are your real runway: the time to negotiate calmly and choose where to apply. After leaving, health insurance and pension become bills you pay yourself, not payroll deductions."
           ]
         },
         {
           "ja": [
-            "「復帰条件を決める」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第4の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、復帰条件を決めるを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、復帰条件を決めるについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、復帰条件を決めるから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "復帰条件は休んでから考えると遅い。戻るのか、戻らないのか。戻るなら条件と期限を、戻らないなら探索を始める時期を先に決めろ。",
+            "出口を決めない休暇は、出口のない迷路だ。休職なら復帰の期限と会社との連絡方法まで先に合意しておく。後決めの条件はほぼ確実にもめる。"
           ],
           "en": [
-            "“Define return conditions” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 4, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn define return conditions into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about define return conditions. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the define return conditions review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Decide the return before the break starts, not after. Back to the same employer, or not? If back, set the terms and the deadline; if not, set when the search begins.",
+            "A break with no exit is a maze with no exit. For leave, agree the return date and how you will stay in touch before you go, because terms decided later almost always cause a fight."
           ]
         },
         {
           "ja": [
-            "「学習計画を検証可能にする」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第5の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、学習計画を検証可能にするを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、学習計画を検証可能にするについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、学習計画を検証可能にするから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "資格でも留学でも、検証できない計画は願望と同じだ。取る資格、作る成果物、受けられる役割を先に決めろ。",
+            "終わった日に第三者へ見せられる形で定義してから始めろ。見せられるものがない学びは、休みの言い訳になる。"
           ],
           "en": [
-            "“Make learning testable” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 5, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn make learning testable into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about make learning testable. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the make learning testable review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "A qualification, a course, a move abroad: if the plan cannot be verified, it is a wish. Name the credential you will hold, the artifact you will make, or the role you will be able to take on.",
+            "Define it in a form you can show a stranger on the day it ends, then start. Learning with nothing to show becomes an excuse for the break."
           ]
         },
         {
           "ja": [
-            "「空白期間の説明を準備する」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第6の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、空白期間の説明を準備するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、空白期間の説明を準備するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、空白期間の説明を準備するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "空白を突かれるのは、空白が悪いからではない。説明が弱いからだ。言い訳ではなく、その期間に何を判断し、何を得たかを語れ。",
+            "語れる記録は休んでいる最中に残せ。「何のために休み、何をして、何が変わったか」。一行で書ければ、空白は判断の証拠になる。"
           ],
           "en": [
-            "“Prepare an honest gap explanation” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 6, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn prepare an honest gap explanation into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about prepare an honest gap explanation. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the prepare an honest gap explanation review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Interviewers press on the gap not because the gap is bad, but because the explanation is weak. Do not defend why you stopped; say what you decided and what you gained.",
+            "Keep that record while you are away, in one line: why you stopped, what you did, what changed. Written that way, the gap becomes evidence of judgment. Keep the record while you are still away."
           ]
         },
         {
           "ja": [
-            "「予定変更の条件を置く」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第7の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、予定変更の条件を置くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、予定変更の条件を置くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、予定変更の条件を置くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "体調が戻らない、資金が想定より早く減る、学びが合わない。想定外は起きる前提で考えろ。",
+            "「この条件になったら短縮する、延長する、方向を変える」。判断基準は、元気な今の自分が決めるのが一番正確だ。"
           ],
           "en": [
-            "“Set conditions for changing the plan” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 7, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn set conditions for changing the plan into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about set conditions for changing the plan. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the set conditions for changing the plan review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Health may not return on schedule, money may run out early, the course may not fit. Assume something will break, and write the response before it happens. Let the healthy person you are now set the criteria.",
+            "\"If this condition arrives, I shorten, extend, or change direction.\" The criteria are most accurate when set by the healthy person you are now."
           ]
         },
         {
           "ja": [
-            "「月次で継続可否を判断する」は、キャリア休職・離職期間を選ぶための判断フレームを実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第8の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、月次で継続可否を判断するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、月次で継続可否を判断するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、月次で継続可否を判断するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。キャリア休職・離職期間を選ぶための判断フレームでは、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "月に一度、目的・資金残・体調・復帰準備の4点を点検し、継続か終了かを決める。惰性で続く休暇が一番高くつく。",
+            "休むこと自体は悪くない。設計のない休みが悪いだけだ。続けるかやめるかは、気分ではなく点検で決めろ。"
           ],
           "en": [
-            "“Review continuation monthly” is a core control point when applying A Decision Framework for a Career Break in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 8, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn review continuation monthly into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about review continuation monthly. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the review continuation monthly review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. A Decision Framework for a Career Break works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Once a month, check four things — purpose, cash left, health, return readiness — and decide: continue or stop. A break that drifts on inertia is the most expensive kind.",
+            "Resting is not the mistake; resting without a design is. Let the monthly check, not your mood, make the call. A break without a design costs the most."
           ]
         }
       ]
@@ -4542,6 +4418,494 @@
           "en": [
             "Record the payment date, resignation date, start date, and your reasoning on one page. When doubt returns, the record stops it.",
             "Once decided, use the record for verification only. Re-deciding repeatedly lets the market's deadlines arrive before yours do."
+          ]
+        }
+      ]
+    },
+    "offer-deadline-negotiation": {
+      "ja": "内定承諾の期限を延ばしてもらう交渉の進め方",
+      "en": "How to Negotiate an Offer Acceptance Deadline",
+      "ja_intro": "内定の承諾期限は、企業が決めた日程であって、法律で決まった期限ではない。短すぎる期限は交渉できる。ただし延ばし方を間違えると、印象の面で損をする。",
+      "en_intro": "An offer deadline is the company's schedule, not a rule of law. A short deadline can be negotiated. What matters is how you ask, and what you do with the time you win.",
+      "sections": [
+        [
+          "期限は「お願い」か「条件」かを見分ける",
+          "Tell a request from a condition"
+        ],
+        [
+          "延ばす理由は一つに絞る",
+          "Give one reason, not three"
+        ],
+        [
+          "必要な日数を先に計算する",
+          "Calculate the days you actually need"
+        ],
+        [
+          "感謝と期限をセットで伝える",
+          "Pair gratitude with a specific date"
+        ],
+        [
+          "他社の選考を理由に使うときの線引き",
+          "Using other processes without bluffing"
+        ],
+        [
+          "延びた時間で何を確認するか決める",
+          "Decide what the extra days are for"
+        ],
+        [
+          "口頭の合意を文面に残す",
+          "Get the extension in writing"
+        ],
+        [
+          "最終期限は絶対に守る",
+          "Treat the final deadline as absolute"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "まず確認すべきは、その期限が人事の運用上の目安か、入社枠に直結する条件かだ。同じ日付でも、交渉の場での重みはまるで違う。",
+            "枠に直結する期限を軽く扱えば熱意を疑われ、目安の期限まで絶対視すれば自分だけが損をする。見分けをつけることが第一歩だ。"
+          ],
+          "en": [
+            "First, work out whether the deadline is an administrative guideline or a condition tied to a headcount slot. The same date carries completely different weight in the negotiation.",
+            "Treat a slot-linked deadline lightly and your enthusiasm is doubted; treat a guideline as absolute and only you lose. Telling them apart is the first step."
+          ]
+        },
+        {
+          "ja": [
+            "延ばす理由は一つでいい。家族との相談、現職の引き継ぎ確認、条件面の最終確認。理由が三つ並ぶと、迷いを隠す言い訳に聞こえてしまう。",
+            "一つに絞った理由は、相手にも説明しやすい。人事担当者はあなたの理由を社内で代弁することになる。代弁しやすい形で渡すのが交渉だ。"
+          ],
+          "en": [
+            "One reason is enough: consulting your family, confirming the handover at your current job, a final check of the terms. Three reasons stacked together sound like an excuse for indecision.",
+            "A single clear reason is easy for the recruiter to carry. They will have to argue your case internally, so hand it over in a form they can repeat."
+          ]
+        },
+        {
+          "ja": [
+            "「少し考えたい」では日数は決まらない。現職への確認に何日、家族の予定に何日。内訳を足し算して、必要な日数を数字で持って臨め。",
+            "根拠のある日数は通りやすい。「来週の金曜まで」と言い切れる人は、入社後の仕事の進め方まで想像させる。それも静かな評価の一部だ。"
+          ],
+          "en": [
+            "Saying you need time to think settles nothing. Count the days: how many to confirm things with your current employer, how many for family schedules. Arrive with a number, not a feeling.",
+            "A number with a breakdown is easy to approve. Someone who can say \"until next Friday\" also signals how they will run work after joining. That, too, is part of the evaluation."
+          ]
+        },
+        {
+          "ja": [
+            "承諾の意思があること、感謝していること。その土台の上で「◯日まで待ってほしい」。順番を逆にすると、条件交渉だけが目的の人に見える。",
+            "期限の提示は日付で具体的に。「もう少し」ではなく日付で言う。日付を言えない延長依頼は、相手の予定を宙に浮かせるだけに終わる。"
+          ],
+          "en": [
+            "Start from intent and gratitude: you want the role, and you appreciate the offer. Only then ask for the date. Reverse the order and you look like someone negotiating for its own sake.",
+            "Name a date, not a duration. \"A little longer\" leaves the other side's schedule floating in the air. A specific date lets them plan, and planning is what you are asking them to redo."
+          ]
+        },
+        {
+          "ja": [
+            "他社の選考が残っている事実は、伝えて構わない。ただし「あちらが先に決まれば辞退します」と言えば、それは第二候補であることの宣言になる。",
+            "存在しない競合をでっち上げる嘘は、必ずどこかでばれる。業界は狭い。ある事実だけを、ある範囲で伝える。それが駆け引きの下手な芝居と違う、大人の交渉だ。"
+          ],
+          "en": [
+            "It is fine to say another process is still running. But adding \"if they decide first, I will decline\" announces that this company is your second choice, whatever you intended.",
+            "Invented competition always surfaces eventually; industries are small. Share the facts that exist, within the range that is yours to share. That is adult negotiation, not theatre."
+          ]
+        },
+        {
+          "ja": [
+            "延びた時間は、考える時間ではない。確認する時間だ。配属先の実態、評価制度、残業の出方。承諾前に聞くべき項目を、先にリスト化しておけ。",
+            "確認が終われば、期限を待たずに即答していい。早い返事は、それ自体が誠意の証拠になる。時間は悩むためではなく、確かめるために使うものだ。"
+          ],
+          "en": [
+            "Extra days are not for pondering; they are for verifying. The real assignment, the evaluation system, how overtime actually happens. List what you must confirm before you accept, in advance.",
+            "When the checks are done, answer early. A fast reply is itself evidence of sincerity. Time you negotiated for is meant to be spent confirming, not drifting."
+          ]
+        },
+        {
+          "ja": [
+            "延長が認められたら、合意はメールで確認を残す。「◯月◯日までに回答いたします」の一文でいい。口頭だけの合意は、担当者が代わった瞬間に消える。",
+            "文面に残すのは相手を疑っているからではない。人事担当者を、社内での確認作業や後の食い違いから守るためでもある。記録は双方を守る。"
+          ],
+          "en": [
+            "Once the extension is granted, confirm it by email: one line stating the date you will answer by. A verbal agreement disappears the moment the person in charge changes.",
+            "Writing it down is not distrust. It also protects the recruiter from internal second-guessing and later mismatched memories. A record defends both sides."
+          ]
+        },
+        {
+          "ja": [
+            "延ばしてもらった期限は、最初の期限より重い。ここを破れば、入社する前から「約束を守らない人」として記録が残ってしまう。",
+            "回答が決まったら、期限を待たずに伝える。承諾でも辞退でも、早い連絡は次の交渉の信用になる。転職市場は、思っているよりずっと狭いのだ。"
+          ],
+          "en": [
+            "A deadline you negotiated carries more weight than the original. Miss it, and you are on record as someone who breaks agreements before day one of the job.",
+            "When your answer is set, send it before the deadline. Accept or decline, an early answer becomes credit for your next negotiation. The hiring market is smaller than you think."
+          ]
+        }
+      ]
+    },
+    "resignation-timing-negotiation": {
+      "ja": "退職の申し出時期と引き継ぎ条件を決める方法",
+      "en": "How to Time Your Resignation and Set the Handover Terms",
+      "ja_intro": "退職は、辞める決断そのものより「いつ、どう切り出すか」で揉める。申し出の時期と引き継ぎの範囲を先に決めた人から、静かに、綺麗に辞めていく。",
+      "en_intro": "Resignations rarely fail on the decision itself. They fail on timing and handover. Decide when to speak, and exactly what you will hand over, before the conversation starts.",
+      "sections": [
+        [
+          "就業規則の退職規定を先に読む",
+          "Read the resignation rules first"
+        ],
+        [
+          "繁忙期と閑散期のどちらに出すか",
+          "Weigh busy season against quiet season"
+        ],
+        [
+          "直属の上司に最初に伝える",
+          "Tell your direct manager first"
+        ],
+        [
+          "退職日と最終出社日を分けて考える",
+          "Separate the resignation date from the last working day"
+        ],
+        [
+          "引き継ぎ範囲を文書で線引きする",
+          "Define the handover scope in writing"
+        ],
+        [
+          "引き留めへの回答を先に用意する",
+          "Prepare your answer to a counteroffer"
+        ],
+        [
+          "有給消化は権利として穏やかに主張する",
+          "Claim remaining leave calmly, as a right"
+        ],
+        [
+          "最終日まで通常運転を保つ",
+          "Work normally until the final day"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "就業規則には、退職の申し出期限が書かれている。まずそこを読むことだ。法律上の原則と会社の規定は別物で、現場の交渉では規定の方が先に効く。",
+            "規定を知らずに切り出すと、交渉の土俵が相手の説明任せになる。退職の交渉は、条文を確認した側が、声を荒らげずに主導権を取るものだ。"
+          ],
+          "en": [
+            "Your work rules state the required notice period. Read them before anything else. The legal default and the company rule are different things, and in practice the rule speaks first.",
+            "Open the conversation without knowing the rules and the other side explains the playing field to you. In resignation talks, the person who checked the text quietly holds the initiative."
+          ]
+        },
+        {
+          "ja": [
+            "繁忙期の申し出は揉めやすいが、閑散期を待つ義務まではない。自分の入社予定や異動の都合と、業務の山場。両方を並べて、自分で判断しろ。",
+            "「今は忙しいから」は毎月言える理屈だ。忙しさを理由に先延ばしを続ければ、辞める時期は永遠に来ない。区切りは自分で引くしかない。"
+          ],
+          "en": [
+            "Announcing during the busy season invites friction, but nothing obliges you to wait for a quiet one. Lay your next start date beside the team's peak and decide for yourself.",
+            "\"We are busy right now\" is a sentence that works every single month. Keep deferring to it and the right moment never arrives. The line has to be drawn by you."
+          ]
+        },
+        {
+          "ja": [
+            "退職の意向は、直属の上司に最初に伝える。人事や同僚を経由して上司が後から知る順番になると、内容とは無関係なところで話がこじれる。",
+            "伝えるのは会議室で、まず口頭から。いきなりの書面提出は宣戦布告のように読まれる。順番と形式は、それ自体が相手へのメッセージだ。"
+          ],
+          "en": [
+            "Tell your direct manager first. If they hear it through HR or a colleague, the conversation gets harder for reasons that have nothing to do with your reasons for leaving.",
+            "Say it in a meeting room, verbally, before anything in writing. A resignation letter that arrives unannounced reads like a declaration of war. Order and form are part of the message."
+          ]
+        },
+        {
+          "ja": [
+            "退職日は雇用が終わる日で、最後の出社日とは別だ。有給消化を挟むなら、この二つを分けて合意しておかないと、後になって認識がずれる。",
+            "社会保険や雇用保険の扱いも、退職日の日付に連動する。認識が一日ずれれば、手続きと給付の話までずれてくる。小さいが、後で効く差だ。"
+          ],
+          "en": [
+            "The resignation date is when employment ends; the last working day is different. If paid leave sits between them, agree on both dates separately or the mismatch surfaces later.",
+            "Social insurance and unemployment procedures also key off the resignation date. A one-day misunderstanding moves paperwork and payments with it. A small difference that matters later."
+          ]
+        },
+        {
+          "ja": [
+            "引き継ぎは、担当業務の棚卸しから始める。誰に、何を、どこまで渡すのか。範囲を文書で示せば、「聞いていない」「言ったはず」の応酬は減る。",
+            "全部を完璧に引き継ぐ必要はない。止まると困る業務と、止まっても回る業務を分けること。その優先順位付け自体が、引き継ぎの本体だ。"
+          ],
+          "en": [
+            "A handover starts with an inventory: who receives what, and how far your responsibility runs. Put the scope in writing and the \"nobody told me\" exchanges mostly disappear.",
+            "Nothing needs to be handed over perfectly. Separate the work that breaks if it stops from the work that survives a pause. That prioritization is the handover itself."
+          ]
+        },
+        {
+          "ja": [
+            "引き留めは、条件の提示か、感情の説得のどちらかで来る。どちらの型が来てもいいように、答えは先に用意しておく。場の空気で決めた返事は、必ず後で揺れる。",
+            "条件が改善されても、辞める理由が消えるとは限らない。給与だけが理由でない限り、カウンターオファーは問題の先送りにすぎないことが多い。"
+          ],
+          "en": [
+            "Retention attempts come in two forms: better terms, or an emotional appeal. Prepare your answer for both in advance. A reply improvised in the room will wobble afterwards.",
+            "Improved terms do not erase your reasons for leaving. Unless pay was the whole story, a counteroffer usually postpones the problem rather than solving it."
+          ]
+        },
+        {
+          "ja": [
+            "残りの有給休暇は、法律で認められた権利だ。申し訳なさそうに頼み込むものではない。時期の調整に応じることと、権利そのものを手放すことは違う。",
+            "消化の計画は、引き継ぎ計画と並べて提示する。業務への配慮と権利の主張は両立する。両方を同じ紙に書ける人が、最後まで信頼される。"
+          ],
+          "en": [
+            "Remaining paid leave is a legal right, not a favor to beg for. Being flexible about timing is one thing; surrendering the right itself is another. Keep the two separate.",
+            "Present the leave schedule next to the handover plan. Consideration for the team and claiming your rights fit on the same page, and people who show both keep trust to the end."
+          ]
+        },
+        {
+          "ja": [
+            "辞めると決めた後の数週間こそ、あなたの評判が作られる時期だ。手を抜いた最終月は、丁寧に働いた数年分を上書きしてしまう。市場は意外と狭い。",
+            "最後まで通常運転を保つのは、会社への義理立てではない。次の職場であなたの名前が挙がったときのためだ。退職は、転職の第一幕である。"
+          ],
+          "en": [
+            "The weeks after you announce are when your reputation is actually written. A careless final month overwrites years of careful work. The market is smaller than it looks.",
+            "Working normally to the end is not loyalty theatre. It is for the moment your name comes up at your next employer. Resignation is act one of the job change."
+          ]
+        }
+      ]
+    },
+    "certification-roi-decision": {
+      "ja": "資格取得に投資する前に費用対効果を見極める方法",
+      "en": "How to Judge the Return on a Certification Before Paying for It",
+      "ja_intro": "資格は、取れば自動で価値が上がる魔法の紙ではない。求人票と評価制度の中でどう効くかを確認してから、時間と金を出す順番を決めるべきものだ。",
+      "en_intro": "A certification is not a magic document that raises your value on its own. Check where it actually counts — in job postings and in evaluation systems — before you spend time and money.",
+      "sections": [
+        [
+          "求人票にその資格が書かれているか",
+          "Check whether job postings name it"
+        ],
+        [
+          "「必須」と「歓迎」の差を読む",
+          "Read the difference between required and preferred"
+        ],
+        [
+          "費用は受験料ではなく総額で数える",
+          "Count the total cost, not the exam fee"
+        ],
+        [
+          "時間単価で学習コストを換算する",
+          "Convert study time into money"
+        ],
+        [
+          "現職の評価制度で報われるか",
+          "See whether your current employer rewards it"
+        ],
+        [
+          "資格の賞味期限を確認する",
+          "Check the credential's shelf life"
+        ],
+        [
+          "実務経験で代替できないか",
+          "Ask whether experience substitutes for it"
+        ],
+        [
+          "取る順番とやめる条件を決める",
+          "Set the order, and a stop rule"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "狙う求人の募集要項を開いてみろ。資格の名前が要件に載っていない資格は、その市場では通貨として流通していない。情熱の話は、それを確認してからだ。",
+            "載せている求人が何件あり、どの層の会社なのか。市場の需要は感覚ではなく、求人票の数と質で測るものだ。願望で需要を捏造してはいけない。"
+          ],
+          "en": [
+            "Open the postings you actually want. If the certification is never named in the requirements, it does not circulate as currency in that market. Passion comes after this check, not before.",
+            "Count how many postings name it, and what tier of company they are. Market demand is measured in postings, not in feelings. Do not manufacture demand out of hope."
+          ]
+        },
+        {
+          "ja": [
+            "「必須」の資格は門を開ける鍵だが、「歓迎」の資格は飾りに近い。歓迎資格のために半年を使うなら、その半年で作れる実績と天秤にかけて考えろ。",
+            "必須は応募の絶対条件、歓迎は同点のときの加点にすぎない。この読み違えをすると、努力の配分そのものを根本から間違えることになる。"
+          ],
+          "en": [
+            "A required certification is a key to the gate; a preferred one is closer to decoration. Before spending six months on a \"preferred\" line, weigh it against the track record those six months could build.",
+            "Required means absolute condition; preferred means a tiebreaker at best. Misread the two and your entire allocation of effort goes wrong from the start."
+          ]
+        },
+        {
+          "ja": [
+            "受験料は氷山の一角にすぎない。教材、講座、再受験の費用、更新料、会場までの移動。資格の値段は、合格して維持するまでの総額で初めて見えてくる。",
+            "更新制度のある資格は、買い切りではなく定期購読だ。毎年かかり続ける維持費まで含めて、投資として成立するかどうかを計算し直せ。"
+          ],
+          "en": [
+            "The exam fee is the tip of the iceberg: materials, courses, retakes, renewal fees, travel to the test center. The real price of a credential only appears as a total, through certification and beyond.",
+            "A credential with renewals is not a purchase; it is a subscription. Recalculate whether the investment works with the yearly maintenance cost included."
+          ]
+        },
+        {
+          "ja": [
+            "学習時間に、自分の時給を掛けてみろ。300時間の勉強は、額面をはるかに超える投資だ。その金額を現金で差し出す覚悟があるか、自分に聞いてみるといい。",
+            "時間は唯一、後から買い戻せない原資だ。資格の費用対効果を金の計算だけで済ませると、見積もりを必ず誤る。時間の側の請求書も見ることだ。"
+          ],
+          "en": [
+            "Multiply the study hours by your own hourly rate. Three hundred hours of study is an investment far larger than the fee. Ask yourself whether you would hand over that amount in cash.",
+            "Time is the one resource you cannot buy back later. Judge a certification on money alone and the estimate is guaranteed to be wrong. Read the invoice on the time side, too."
+          ]
+        },
+        {
+          "ja": [
+            "資格手当、昇格の要件、配置転換の条件。現職の制度の中で報われる資格なら、転職市場での価値が低くても、給与の中で回収できる場合がある。",
+            "逆に、社内で一切評価されない資格は、転職専用の投資になる。回収先がどこにあるかで、同じ資格でも投資としての性格はまるで変わる。"
+          ],
+          "en": [
+            "Certification allowances, promotion requirements, transfer conditions: a credential your current employer rewards can pay for itself in salary even if the outside market values it less.",
+            "The opposite also holds. A credential your company ignores entirely is an investment that only a job change can repay. Where the return comes from changes what the same certificate is worth."
+          ]
+        },
+        {
+          "ja": [
+            "技術系の資格は、対象となる技術の寿命とセットで見ろ。廃れていく技術の最上位資格は、取る頃には博物館の展示品になっていることがある。",
+            "制度に紐づく資格は、法改正で価値が上下する。賞味期限の長い土台の資格と、短いが大きく跳ねる資格。混ぜ方そのものに戦略が表れる。"
+          ],
+          "en": [
+            "For technical credentials, look at the lifespan of the underlying technology. The top-tier certificate of a fading stack can be a museum piece by the time you earn it.",
+            "Credentials tied to regulation move with legal revisions. A long-shelf-life foundation certificate and a short-lived one that pays off fast: how you mix them is the strategy."
+          ]
+        },
+        {
+          "ja": [
+            "同じ評価を、実務の実績で得られないかも考えろ。資格は「できるはず」の証明、実績は「やった」の証明だ。面接の場で重いのは、たいてい後者である。",
+            "ただし未経験の領域では、実績を作るための入口として資格が効く。代替できるかどうかは、今の自分の立ち位置によって答えが変わる話だ。"
+          ],
+          "en": [
+            "Ask whether the same evaluation is available through work itself. A certificate proves you probably can; a track record proves you did. In interviews, the second usually weighs more.",
+            "In an unfamiliar field, though, a credential can be the doorway to building that record. Whether experience substitutes depends on where you currently stand."
+          ]
+        },
+        {
+          "ja": [
+            "複数を狙うなら、取る順番を決めろ。門を開ける資格が先で、加点の資格は後だ。並行して受験すれば、どれも中途半端に終わるのが典型的な失敗だ。",
+            "やめる条件も先に書いておく。何回落ちたら撤退するか、予算の上限はいくらか。撤退条件のない投資は、いつの間にかただの浪費に変わっている。"
+          ],
+          "en": [
+            "If several credentials are on the list, set the order: gate-openers first, tiebreakers later. Studying for everything in parallel is the classic route to finishing none of them.",
+            "Write the stop rule in advance, too: how many failed attempts end it, and what the budget ceiling is. An investment without an exit condition quietly turns into waste."
+          ]
+        }
+      ]
+    },
+    "job-search-while-employed": {
+      "ja": "在職中に転職活動を進めるための時間と情報の管理法",
+      "en": "How to Run a Job Search While Still Employed",
+      "ja_intro": "在職中の転職活動は、時間と情報の管理で決まる。現職の成果を落とさず、面接の予定と情報の出し方を設計した人だけが、慌てずに次の職場へ移れる。",
+      "en_intro": "Job hunting while employed is won on time and information management. Protect your current performance, schedule interviews deliberately, and control what information goes where.",
+      "sections": [
+        [
+          "週の枠を先に固定する",
+          "Fix a weekly time budget first"
+        ],
+        [
+          "面接は一日の端に寄せる",
+          "Cluster interviews at the edges of the day"
+        ],
+        [
+          "私物デバイスと私物メールで統一する",
+          "Keep everything on personal devices"
+        ],
+        [
+          "現職の成果を落とさない",
+          "Do not let current performance slip"
+        ],
+        [
+          "社内への情報の出し方を管理する",
+          "Control information inside your own company"
+        ],
+        [
+          "応募先の数を絞る",
+          "Limit the number of applications"
+        ],
+        [
+          "エージェントとの連絡ルールを決める",
+          "Set contact rules with recruiters"
+        ],
+        [
+          "活動の終了条件を決めておく",
+          "Decide in advance when the search ends"
+        ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "転職活動の時間は、空いた時間にやるものではない。週に何時間、何曜日の何時と、先に枠を固定しなければ、現職の忙しさに全て流されて終わる。",
+            "枠があるからこそ、応募も準備も前に進む。枠のない活動は、求人を眺めるだけで終わる「検討中の人」を量産するだけだ。時間は確保するものだ。"
+          ],
+          "en": [
+            "Job hunting does not happen in leftover time. Fix the block first — how many hours a week, on which days — or your current job's busyness will wash the whole search away.",
+            "A fixed block is what moves applications and preparation forward. Without one, the search becomes browsing postings and calling it progress. Time for this is allocated, not found."
+          ]
+        },
+        {
+          "ja": [
+            "面接は始業前、昼休み、終業直後に寄せる。日中の離席が増えれば、活動そのものより先に周囲の不審が広がる。オンライン面接は特に組みやすい。",
+            "半休の連発も避けろ。有給の使い方の変化は、思っているよりずっと目立つ。予定の組み方そのものが、情報管理の一部なのだという意識が要る。"
+          ],
+          "en": [
+            "Cluster interviews before work, at lunch, and right after hours. Frequent midday absences spread suspicion faster than the search itself. Online interviews make this far easier to arrange.",
+            "Avoid chains of half-days off, too. Changes in how you use leave are more visible than you think. Scheduling is not logistics here; it is part of information control."
+          ]
+        },
+        {
+          "ja": [
+            "応募、連絡、資料の保管は、私物の端末と私物のメールで統一する。会社の機器には記録が残る。その前提で扱うのが、社会人の基本動作だ。",
+            "職務経歴書のファイルを社内PCに置くような初歩的な漏れが、実は一番多い。派手な情報漏洩より、足元の不注意で人は詰むものだ。"
+          ],
+          "en": [
+            "Applications, messages, and documents all live on personal devices and a personal email address. Company equipment keeps logs; treating it that way is basic professional hygiene.",
+            "The most common leak is not dramatic: it is a resume file left on a work PC. People rarely fall to elaborate breaches; they fall to carelessness at their own desk."
+          ]
+        },
+        {
+          "ja": [
+            "転職活動中に現職の成果が落ちると、皮肉なことに市場価値まで一緒に下がる。面接で語る実績は、今この瞬間も更新され続けているのだから。",
+            "現職をおろそかにする活動は本末転倒だ。辞めるまでの期間も給料をもらうプロの仕事である。その姿勢は、面接の場でも透けて見えるものだ。"
+          ],
+          "en": [
+            "Let your current performance slip during the search and, ironically, your market value slips with it. The record you describe in interviews is being written right now, this week.",
+            "Neglecting the current job defeats the purpose. The months until you leave are still paid professional work, and interviewers can see the attitude through your answers."
+          ]
+        },
+        {
+          "ja": [
+            "転職の相談は、社内の人間にしないことだ。善意でした相談が、巡り巡って上司の耳に入る経路は、規模の大小を問わずどの会社にも必ず存在する。",
+            "SNSでの匂わせ投稿も同じだ。転職を示唆する一文は、思ったより遠くまで届く。情報は出す場所ではなく、出た後の経路で管理するものだ。"
+          ],
+          "en": [
+            "Do not confide the search to anyone inside your company. Every organization, large or small, has a path by which a well-meant conversation reaches your manager's ears.",
+            "Hinting posts on social media are the same risk. A line suggesting a move travels further than expected. Information is managed by the route it takes after release, not the place you posted it."
+          ]
+        },
+        {
+          "ja": [
+            "在職中の活動は、応募数を絞った者の勝ちだ。真面目に時間を割けるのは数社まで。広く薄く応募すれば、準備不足の面接ばかりが量産される。",
+            "絞る基準は年収の額ではなく、「辞める理由が解消されるか」だ。理由と無関係な応募は、内定が出たとしても迷いを増やすだけに終わる。"
+          ],
+          "en": [
+            "While employed, the search rewards a short list. You can seriously prepare for only a handful of companies; spread wider and you manufacture underprepared interviews.",
+            "Filter by whether the move resolves your reason for leaving, not by the salary figure. An offer unrelated to that reason adds indecision, not options."
+          ]
+        },
+        {
+          "ja": [
+            "エージェントとは、連絡の手段と時間帯を最初に決めておく。勤務時間中の電話は避け、返信の目安も共有しておく。それだけで摩擦は大きく減る。",
+            "複数のエージェントを使うなら、同じ求人への重複応募を防ぐ管理も必要だ。窓口を増やすほど、情報の交通整理は自分の仕事になっていく。"
+          ],
+          "en": [
+            "Agree contact rules with recruiters at the start: which channel, which hours, no calls during work, and a shared expectation for reply timing. That alone removes most friction.",
+            "Using several recruiters also means preventing duplicate applications to the same posting. The more windows you open, the more the traffic control becomes your own job."
+          ]
+        },
+        {
+          "ja": [
+            "活動には終わりの条件が要る。いつまでに決まらなければ一度止めるのか。その線がない活動は、現職への不満だけを静かに育てて終わる。",
+            "止める判断は負けではない。条件を更新して再開すればいい。一方で惰性の活動は、集中力と現職での評価を、静かに両方とも削っていく。"
+          ],
+          "en": [
+            "A search needs an ending condition: if nothing is decided by this date, pause. Without that line, the search quietly cultivates dissatisfaction with the current job and nothing else.",
+            "Pausing is not losing. You can restart with updated conditions. Drifting on indefinitely, by contrast, erodes both your focus and your standing at the job you still have."
           ]
         }
       ]
