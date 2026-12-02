@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "skills-portfolio-concentration-risk",
-    "published_at": "2026-12-02",
+    "article_id": "recruiter-claim-verification",
+    "published_at": "2026-12-03",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -498,7 +498,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-03"
     },
     {
       "article_id": "career-decision-postmortem",
@@ -530,6 +531,15 @@
     {
       "article_id": "internal-transfer-vs-resignation",
       "due_at": "2026-12-09",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "remote-work-compensation-geography",
+      "due_at": "2026-12-10",
       "locales": [
         "ja",
         "en"
