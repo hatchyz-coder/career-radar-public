@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-01",
-    "end_date": "2026-11-28",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-29",
     "days": 28
   },
-  "source_generated_at": "2026-12-01T10:09:11+00:00",
+  "source_generated_at": "2026-12-02T16:59:33+00:00",
   "input_rows": 16,
   "scored_rows": 16,
   "summary": {
@@ -22,15 +22,15 @@
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 27,
       "ctr": 0.0,
-      "position": 84.2,
+      "position": 84.93,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.1,
       "category": "long_term",
       "recommended_action": "cluster_or_expand",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
-      "priority_score": 34.7
+      "priority_score": 35.3
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -59,20 +59,6 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 17.1
-    },
-    {
-      "query": "評価 年収",
-      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 24.5,
-      "expected_ctr": 0.008,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 16.0
     },
     {
       "query": "転職エージェント 副業",
@@ -115,6 +101,20 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 13.3
+    },
+    {
+      "query": "評価 年収",
+      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 26.0,
+      "expected_ctr": 0.008,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 11.8
     },
     {
       "query": "フリーランス 転向 タイミング",

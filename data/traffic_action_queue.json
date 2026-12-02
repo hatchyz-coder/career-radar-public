@@ -1,18 +1,18 @@
 {
   "schema_version": "traffic-action-queue.v1",
-  "generated_at": "2026-12-01T10:09:12.038912+00:00",
+  "generated_at": "2026-12-02T16:59:33.826590+00:00",
   "source_generated_at": null,
   "site": "https://career.hdnjapan.com/",
   "actionable_count": 1,
   "items": [
     {
       "rank": 1,
-      "priority": "P3",
+      "priority": "P2",
       "lane": "editorial",
       "action_type": "expand_topic_cluster",
       "query": "フリーランス 2年目",
       "target_page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
-      "priority_score": 34.7,
+      "priority_score": 35.3,
       "category": "long_term",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -49,19 +49,6 @@
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
-      "query": "評価 年収",
-      "target_page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "priority_score": 16.0,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 5,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
       "query": "転職エージェント 副業",
       "target_page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
       "priority_score": 15.5,
@@ -71,7 +58,7 @@
       "status": "observing"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -84,13 +71,26 @@
       "status": "observing"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
       "query": "フリーランス 年収ダウン",
       "target_page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "priority_score": 13.3,
+      "category": "observe",
+      "reason": "データ量がまだ小さいため継続観測",
+      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
+      "status": "observing"
+    },
+    {
+      "rank": 7,
+      "priority": "P3",
+      "lane": "monitoring",
+      "action_type": "observe",
+      "query": "評価 年収",
+      "target_page": "https://career.hdnjapan.com/articles/high-class-transition.html",
+      "priority_score": 11.8,
       "category": "observe",
       "reason": "データ量がまだ小さいため継続観測",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",

@@ -4,19 +4,19 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-01",
-    "end_date": "2026-11-28",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-29",
     "days": 28
   },
-  "generated_at": "2026-12-01T10:09:11+00:00",
+  "generated_at": "2026-12-02T16:59:33+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 27,
       "ctr": 0.0,
-      "position": 84.2
+      "position": 84.926
     },
     {
       "query": "転職エージェント 副業",
@@ -41,14 +41,6 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 4.5
-    },
-    {
-      "query": "評価 年収",
-      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 24.5
     },
     {
       "query": "40代転職 リスク",
@@ -81,6 +73,14 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 24.0
+    },
+    {
+      "query": "評価 年収",
+      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 26.0
     },
     {
       "query": "フリーランス 転向 タイミング",
