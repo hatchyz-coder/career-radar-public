@@ -1210,115 +1210,83 @@
       ],
       "section_copy": [
         {
-          "ja": [
-            "案件の依頼目的を「何を作るか」ではなく「なぜ今それが必要か」まで確認します。売上改善、監査対応、遅延解消など、顧客が解決したい問題が曖昧なままだと成果判定も曖昧になります。",
-            "目的が複数ある場合は優先順位を聞きます。納期最優先なのか、品質を落とせないのかで、必要な進め方と見積もりは変わります。",
-            "依頼目的の確認では、「この成果物が完成したら誰のどんな判断が変わるのか」まで聞きます。例えば市場調査なら、単なる情報収集なのか、役員会で投資判断に使うのかで必要精度が異なります。目的が曖昧な案件は、後半で「もっと深く」「別の観点も」と追加要求が増えやすいため、最初に利用場面を固定します。",
-            "目的確認では、成果指標も可能なら一つ決めます。資料の納品自体を成功にするのか、その資料を使った意思決定までを見るのかで責任範囲が変わります。自分が制御できない事業成果まで保証しないよう、顧客が求める結果と受託者が約束できる成果物を分けて定義します。"
-          ],
           "en": [
-            "Clarify why the client needs the work now, not only what they want produced. Revenue recovery, audit readiness, or delivery delay are different business purposes and imply different definitions of success.",
-            "If several goals exist, ask which one wins when trade-offs appear. A deadline-first project requires a different plan and price from one where quality or risk reduction cannot be compromised.",
-            "When clarifying business purpose, ask what decision the deliverable is supposed to change. A market study used for an executive investment decision requires a different level of validation from one intended only to orient a project team. Vague purpose often produces late requests for 'more depth' or 'another angle.' Fix the intended use case early so the scope can be evaluated against a real decision rather than an abstract desire for quality.",
-            "Define the success boundary along with the purpose. If the engagement delivers a report, decide whether success means delivery of a validated analysis or a business outcome that depends on the client's later implementation. Consultants should avoid implicitly guaranteeing results they cannot control. Separating client ambition from contractor commitment makes acceptance criteria clearer and reduces disputes about whether a high-quality deliverable 'worked.'"
+            "Do not accept a brief that only says what to build. Ask why it is needed now. A vague purpose makes success vague too, and vague success always expands later. Vagueness is scope creep in embryo.",
+            "Pin down whose decision the work will change, and how. Fix one measure of success, and never promise a business outcome you do not control. Hope is not a deliverable."
+          ],
+          "ja": [
+            "「何を作るか」だけで受けるな。「なぜ今要るのか」まで聞け。目的が曖昧だと、成果の判定まで曖昧になる。",
+            "完成で誰のどんな判断が変わるか、固定しろ。成功の物差しも一つ決め、制御できない事業成果は背負うな。"
           ]
         },
         {
-          "ja": [
-            "実務担当者と決裁者が同じとは限りません。提案内容、予算変更、納期変更を誰が承認できるかを受注前に確認します。",
-            "決裁者が不在の案件は、合意が進まず手戻りが増えやすくなります。連絡窓口だけでなく、最終判断に到達する経路を把握しておきます。",
-            "決裁者を確認する際は、契約締結者だけでなく、成果物の受入と変更承認を誰が行うかを把握します。経営者が契約しても現場責任者が実質的な承認者なら、両者の期待がずれていないか確認します。複数の承認者がいる場合は、意見が割れたときの最終決定者を明確にしておきます。",
-            "決裁者に直接会えない案件でも、承認プロセスを文書で確認できます。誰が予算、仕様、検収を承認するかを窓口に整理してもらい、重要変更の際はその承認者へエスカレーションする条件を決めます。意思決定経路が見えないまま着手するより、遅延リスクを早く検知できます。"
-          ],
           "en": [
-            "The day-to-day contact may not be the person who can approve scope, budget, or schedule changes. Identify the actual decision owner before work begins.",
-            "Projects without a clear approval path tend to accumulate rework and waiting time. Map how a recommendation becomes an authorized decision, not just who attends the weekly meeting.",
-            "Identify not just the person signing the contract but also who accepts deliverables and approves changes. An executive may sponsor the engagement while an operating manager controls day-to-day acceptance. If several people can block completion, understand how disagreements are resolved and who has final authority. This prevents the consultant from becoming the informal mediator between stakeholders whose expectations were never aligned.",
-            "If direct access to the approver is not possible, document the approval path through the primary contact. Identify who approves budget, scope, and acceptance, and specify when escalation is required. This does not eliminate organizational delay, but it makes the delay visible before it becomes a crisis. A project with a known decision path is easier to plan than one where authority is discovered only after disagreement."
+            "Your contact is rarely the person who can approve budget, scope, or schedule. Find the real decision owner before you start, or expect rework and waiting. Authority discovered late helps nobody.",
+            "If the signer and the acceptor differ, align them early. Name who decides when opinions split, and write down the approval path, including escalation. Silence is not approval, ever."
+          ],
+          "ja": [
+            "窓口と決裁者は別人だと思え。予算、仕様、納期の承認者を必ず掴め。決裁者不在の案件は、手戻りの山だ。",
+            "契約者と検収者が違うなら最初に期待を揃えろ。意見が割れたときの最終決定者と承認経路を文書で残せ。"
           ]
         },
         {
-          "ja": [
-            "予算は金額だけでなく、固定額か時間精算か、追加作業に予算枠があるかを確認します。価格だけ合意しても、前提が変わったときの扱いがなければ実質単価は下がります。",
-            "予算上限が厳しい場合は、削る範囲を先に決めます。品質を維持したまま無制限に作業量だけ増やす前提は避けます。",
-            "予算条件では、提示額が「全体予算」なのか「今回フェーズの予算」なのかを区別します。追加ヒアリングや現地訪問、ツール利用料など、見積外になりやすい項目も先に洗い出します。安価な案件でも範囲が明確なら成立しますが、高単価でも無制限の追加対応が含まれると実効単価は急速に下がります。",
-            "予算条件では、顧客側の調達手続きも確認します。見積承認後に発注書が必要、一定額以上は稟議が必要など、社内手続きが開始時期や追加発注に影響します。案件内容だけでなく購買プロセスを理解すると、契約上は合意済みなのに作業開始できない事態を減らせます。"
-          ],
           "en": [
-            "Clarify whether the budget is fixed, time-based, or expandable for approved changes. Agreeing on a headline fee is not enough if scope can grow without a matching commercial mechanism.",
-            "When the ceiling is firm, define what will be reduced if new work appears. Avoid a structure where quality expectations remain fixed while effort expands without limit.",
-            "Clarify whether the stated budget covers the entire initiative or only the current phase. Surface likely extras such as interviews, site visits, licensed tools, specialist review, or additional workshops. A low-fee project can still work when scope is precise; a high-fee project can become unattractive when every new request is assumed to be included. Effective rate depends on the operating model, not the headline number alone.",
-            "Ask about procurement mechanics as well as budget. Purchase orders, internal thresholds, vendor registration, or compliance review can delay start dates and make scope changes harder to approve. Understanding the buying process prevents a situation where the commercial terms appear agreed but the organization is not yet able to authorize work. It also reveals whether a small change could require a full new approval cycle."
+            "A fee is not a budget. Ask whether it is fixed or time-based, whether changes have a budget of their own, and whether it covers the whole job or one phase. Headline fees hide operating models.",
+            "If the ceiling is hard, decide now what gets cut when new work appears. Check procurement too: approvals and purchase orders can stall a supposedly agreed start. Paperwork delays are real delays."
+          ],
+          "ja": [
+            "予算は金額だけ見るな。固定か時間精算か、追加枠はあるか。全体予算か今回分だけか。前提が違えば単価は別物だ。",
+            "上限が固いなら削る範囲を先に決めろ。調達手続きも聞け。稟議待ちで着手できない案件は合意ではない。"
           ]
         },
         {
-          "ja": [
-            "成果物は「資料作成」ではなく、形式、件数、対象範囲、完了条件まで具体化します。レビュー回数や受入条件も含めると、完了の定義が揃います。",
-            "抽象的な成果物は、顧客と受託側の期待差を生みます。サンプルや目次を早い段階で合意すると、後半の全面作り直しを減らせます。",
-            "成果物を具体化するときは、ファイル形式やページ数だけでなく、何が書かれていれば受入完了かを確認します。分析レポートなら、データ収集だけなのか、示唆、推奨案、実行計画まで求めるのかを分けます。受入条件が言語化されていれば、完成直前に期待値が変わるリスクを抑えられます。",
-            "成果物の境界には「含まないもの」も書きます。例えば戦略案は作るが実装は含まない、分析はするが原データ整備は別、などです。除外項目があると冷たい印象を恐れる必要はなく、むしろ双方の期待差を減らし、追加支援が必要になった場合も適切に再提案できます。"
-          ],
           "en": [
-            "Define deliverables by format, quantity, scope, and acceptance criteria rather than saying only 'prepare a report.' Include expected review rounds and what counts as complete.",
-            "Ambiguous deliverables create different mental models on each side. Agreeing on an outline or sample early can prevent a full redesign near the end of the engagement.",
-            "Define acceptance in terms of content, not only file format or page count. For an analysis engagement, distinguish data collection, interpretation, recommendation, and implementation planning. These are different products with different effort. When both sides can describe what 'done' means before work begins, the risk of a last-minute redesign falls and review discussions become about agreed criteria rather than subjective completeness.",
-            "Define exclusions as carefully as inclusions. A strategy engagement may not include implementation; analysis may assume the client supplies clean data. Stating these boundaries is not unfriendly. It prevents the client from discovering late that an expected activity was never priced, and it creates a clean basis for proposing an additional phase when new needs emerge instead of arguing over whether they were implied."
+            "Never accept 'prepare a report' as a deliverable. Specify format, quantity, scope, review rounds, and what counts as accepted. If nobody can describe done, it is not done. Subjective completeness invites endless review rounds.",
+            "Agree on an outline or sample early. Write the exclusions down too. A boundary is not unfriendly; it is insurance against mismatched expectations. Boundaries protect the relationship, too."
+          ],
+          "ja": [
+            "「資料作成」で受けるな。形式、件数、範囲、受入条件を具体化しろ。何が揃えば完了か言えない成果物は危険だ。",
+            "目次やサンプルを早く見せ合意しろ。「含まないもの」も書け。境界は冷たさではない。期待違いへの保険だ。"
           ]
         },
         {
-          "ja": [
-            "変更依頼は必ず起こる前提で、軽微変更と追加契約が必要な変更を分けます。納期、工数、成果物のどれかが変わる場合は再見積もり対象とするなど基準を置きます。",
-            "変更を断ることが目的ではありません。影響を見える化し、追加作業が既存の約束を壊さない形で合意することが重要です。",
-            "変更依頼の扱いは、契約書に大げさな条項を増やすことではなく、影響確認の手順を合意することです。変更が来たら、追加工数、納期影響、既存成果物への影響を示し、続行か別フェーズ化かを選んでもらいます。小さな変更を無条件に受け続ける運用は、双方にとって優先順位を曖昧にします。",
-            "変更依頼が続く顧客では、変更履歴を簡単に残します。依頼日、内容、影響、承認結果を一覧にすると、どこで範囲が拡大したか双方が確認できます。記録があれば、受託側の感覚だけで「増えすぎた」と主張するのではなく、事実を基に再契約を相談できます。"
-          ],
           "en": [
-            "Assume change requests will occur and define which are minor versus commercial changes. A request that changes schedule, effort, or deliverables should trigger an explicit impact review.",
-            "The goal is not to resist change. It is to make the cost visible so new work does not silently break the original commitment.",
-            "Change control does not require a heavy contract process. Agree that any material request will be assessed for extra effort, schedule impact, and effect on existing deliverables, then decide whether to replace scope, extend timing, or create a new phase. Repeatedly absorbing small requests without this conversation hides the true cost and makes it difficult for the client to see which work has displaced previously agreed priorities.",
-            "Maintain a lightweight change log when requests accumulate. Record request date, description, estimated effect, and approval decision. This creates a shared factual record of scope movement. Without it, the consultant may feel that the project has expanded while the client remembers each individual change as minor. A visible history makes renegotiation easier because both sides can see the cumulative effect."
+            "Change requests will come. Plan for them. Separate minor tweaks from commercial changes, and send anything touching effort, schedule, or deliverables back for a fresh estimate. Unpriced change is a silent discount.",
+            "The point is not refusal. Show the impact and let the client choose: proceed, replace scope, or open a new phase. Keep a change log, so accumulation becomes fact, not feeling. Facts end arguments feelings cannot."
+          ],
+          "ja": [
+            "変更は必ず来る。前提にしろ。軽微なものと追加契約の変更を分け、工数、納期、成果物に触るものは再見積もりだ。",
+            "断るためではない。影響を見せ、続けるか別フェーズか選ばせろ。変更履歴も残せ。積み重なれば感覚でなく事実だ。"
           ]
         },
         {
-          "ja": [
-            "連絡手段、返信期待時間、定例会の頻度、緊急連絡の条件を決めます。即時返信が常態化すると、見積もりに含まれない待機コストが増えます。",
-            "複数の担当者から別々の指示が来る場合は、優先順位を決める窓口を一人置きます。情報経路を整理することも案件品質の一部です。",
-            "連絡条件では、SlackやLINEなどリアルタイム性の高い手段を使う場合でも、常時待機を前提にしないことが重要です。平日何時まで、緊急時は電話など、通常と例外を分けます。会議が多すぎる案件では、定例時間も実働コストとして見積もり、必要なら非同期報告へ置き換えます。",
-            "連絡条件は、顧客の意思決定速度にも影響します。返信が遅い顧客に即納を約束すると、受託側だけでは守れない納期になります。必要な回答期限や素材提供期限を計画に含め、顧客側の遅延が全体スケジュールへどう影響するかを事前に合意します。"
-          ],
           "en": [
-            "Agree on channels, expected response times, meeting cadence, and what qualifies as urgent. An expectation of constant availability creates hidden standby cost.",
-            "If several stakeholders can issue requests, designate one person to resolve priority conflicts. Communication design is part of delivery quality, not administrative overhead.",
-            "Even when using real-time tools such as Slack or LINE, separate normal communication from genuine urgency. Define expected response windows and the circumstances that justify a phone call. Meeting time should also be treated as delivery effort. If the engagement requires many status meetings, consider whether concise asynchronous updates would preserve decision quality while protecting time for actual analysis or implementation work.",
-            "Communication assumptions should account for client response time. A consultant cannot reliably promise a fast deadline when key decisions or source materials arrive slowly. Include required client inputs and response dates in the plan, and describe how delays affect the schedule. This makes delivery responsibility more balanced and prevents every missed milestone from being interpreted as contractor underperformance."
+            "Agree on channels, response times, meeting cadence, and what truly counts as urgent. Constant instant replies are unpaid standby, quietly eating your margin. Availability is a cost, always. Price it or refuse it.",
+            "Route instructions through one person who settles priorities. And agree in advance that slow client answers move the deadline. Delivery responsibility runs both ways. One voice beats five instructions."
+          ],
+          "ja": [
+            "連絡手段、返信の目安、定例の頻度、緊急の定義を決めろ。即時返信を当然にする案件は見積外の待機料を食う。",
+            "指示窓口は一人に絞れ。顧客の回答が遅れれば納期もずれる。その影響まで先に合意しろ。責任は双方向だ。"
           ]
         },
         {
-          "ja": [
-            "請求締め日、支払期日、検収条件、経費扱いを契約前に確認します。高単価でも入金サイトが長いと資金繰りへの影響は大きくなります。",
-            "新規顧客では、会社情報や支払実績を可能な範囲で確認します。曖昧な検収条件や口頭合意だけで着手しないことが重要です。",
-            "支払条件は請求書の発行可否だけでなく、検収が誰の承認で完了するかを確認します。検収基準が曖昧だと「まだ確認中」の状態が長引き、入金が遅れることがあります。前払いや着手金が難しい場合でも、フェーズ分割や中間検収を設定すれば、未回収リスクを下げられます。",
-            "支払条件の確認では、請求先情報や発注番号など事務要件も早めに受け取ります。納品後に書式不備で請求書が差し戻されると、実質的な入金日がさらに遅れます。小さな案件ほど経理対応の固定コストが効くため、開始前に必要書類を揃える運用が有効です。"
-          ],
           "en": [
-            "Verify invoicing date, payment due date, acceptance conditions, and expense treatment before starting. A high nominal rate can still create cash-flow pressure when payment terms are long.",
-            "For a new client, perform a reasonable check of the entity and payment process. Do not begin substantial work based only on verbal approval when acceptance and payment conditions remain unclear.",
-            "Payment risk often hides inside acceptance mechanics. Confirm who approves completion, when an invoice may be issued, and whether payment timing begins at delivery or at formal acceptance. If prepayment is not realistic, milestones or partial acceptance can reduce exposure. A project that looks profitable on paper can create cash-flow strain if one undefined approval step delays the entire invoice for weeks.",
-            "Collect invoicing requirements before delivery. Purchase-order references, billing entities, tax details, and required formats can cause invoices to be rejected even when the work is complete. For small engagements, administrative delay can consume a surprising amount of margin. A simple pre-start checklist reduces avoidable cash-flow friction and keeps the commercial process as disciplined as the delivery process."
+            "Verify invoicing dates, payment terms, acceptance conditions, and expenses before starting. A high rate with distant payment still squeezes your cash flow. Profit on paper is not cash. Terms are part of price.",
+            "Know exactly who signs off acceptance, and check a new client's basics. Collect purchase-order numbers and billing requirements early, so paperwork never delays money earned. Small jobs suffer most from friction."
+          ],
+          "ja": [
+            "請求の締め、支払期日、検収条件、経費を着手前に確認しろ。高単価でも入金が遠ければ資金繰りは痩せる。",
+            "検収は誰が下ろすか掴め。新規先なら会社情報も見ろ。発注番号など請求要件も先に揃え、差し戻しで損するな。"
           ]
         },
         {
-          "ja": [
-            "断る基準を事前に持つと、受注欲求に引っ張られにくくなります。決裁者不在、無制限の追加作業、極端に曖昧な成果物、支払条件不明などを欠格条件として決めます。",
-            "断る判断は売上を減らすだけではありません。消耗案件を避けることで、既存顧客や次の営業に使える時間を守れます。",
-            "断る基準には、案件内容だけでなく関係性の兆候も含めます。契約前から過度な無償作業を求める、回答期限を一方的に短縮する、責任者が頻繁に変わる場合は、受注後も同じ傾向が続く可能性があります。一方で単に要求水準が高いだけなら、範囲と報酬が合えば良い顧客になり得るため、感情ではなく条件で判断します。",
-            "断る基準は定期的に見直します。過去に問題なかった条件でも、事業の稼働状況や他案件との重なりで受けられないことがあります。受注可否を「良い顧客か悪い顧客か」だけで判断せず、自社の余力、戦略適合性、再現性まで含めて更新します。"
-          ],
           "en": [
-            "Predefine reasons to decline so urgency does not override judgment. Missing decision authority, unlimited changes, undefined deliverables, or unclear payment terms can be explicit disqualifiers.",
-            "Declining work is not only lost revenue. Avoiding a high-friction engagement protects time for existing clients and for finding better-fit work.",
-            "Decline criteria should include behavioral signals as well as scope. Repeated requests for free work before signature, unilateral deadline compression, or constantly changing ownership can indicate future delivery friction. At the same time, high standards alone are not a reason to reject a client if scope, authority, and compensation are aligned. Use explicit conditions rather than personal chemistry as the primary qualification method.",
-            "Review decline criteria over time. A condition that was acceptable when capacity was high may be unsuitable when several projects overlap. Qualification should therefore consider current workload, strategic fit, and repeatability as well as client behavior. The question is not whether the client is objectively good or bad, but whether the engagement can be delivered profitably and responsibly under the firm's current constraints."
+            "Set your decline criteria before the urge to win work sets them for you. No decision owner, unlimited changes, undefined deliverables, unclear payment: disqualifiers, all of them. Criteria beat mood every time.",
+            "Watch behaviour too. A client demanding free work before signing will demand it after. Review the criteria against your capacity and strategy. Declining protects time, not just pride. Good clients survive honest boundaries."
+          ],
+          "ja": [
+            "断る基準は受注欲に駆られる前に決めろ。決裁者不在、無制限の追加、曖昧な成果物、支払条件不明は欠格だ。",
+            "契約前から無償作業を迫る先は受注後も同じだ。余力と戦略で見直せ。断るのは放棄ではない。自分の時間防衛だ。"
           ]
         }
       ]
@@ -1365,115 +1333,82 @@
       "section_copy": [
         {
           "ja": [
-            "報酬差は基本給、賞与、株式、手当、退職金、福利厚生に分けます。額面年収だけでは、保証される金額と変動部分の違いが見えません。",
-            "転職時は初年度だけでなく、二年目以降の条件も確認します。一時金で見かけ上高くなっている場合は、継続報酬と分けて比較します。",
-            "報酬差を分解するときは税引前金額だけでなく、変動報酬の達成条件も確認します。賞与が「最大○％」でも実際の平均支給が低ければ、保証報酬とは別に扱うべきです。株式報酬も付与額ではなく権利確定条件と退職時の扱いを確認し、比較表では確定部分と不確定部分を分けます。",
-            "報酬を比較する際は、労働時間と出社条件も実質報酬に影響します。同じ年収でも、拘束時間や通勤負担が大きく増えれば学習、副業、家庭に使える時間は減ります。金額だけでなく時間単価と可処分時間の変化も確認すると、生活とキャリアの両面で判断しやすくなります。"
+            "額面で比べるな。基本給、賞与、株式、手当、退職金、福利厚生に分解しろ。保証と条件次第を混ぜるな。",
+            "初年度だけ見るな。二年目以降、一時金、賞与の達成条件、株式の権利確定まで並べろ。時間と通勤も実質報酬だ。"
           ],
           "en": [
-            "Break compensation into base pay, bonus, equity, allowances, retirement benefits, and other material benefits. Headline annual pay hides what is guaranteed versus conditional.",
-            "Compare the second year as well as the first. A signing payment can make an offer look richer without improving recurring compensation.",
-            "When breaking down compensation, examine the conditions attached to variable pay. A bonus advertised as 'up to 20 percent' should not be treated as guaranteed if historical attainment is much lower. Equity should be evaluated through vesting, exercise, and departure rules rather than grant value alone. In the comparison table, separate certain compensation from contingent value so the trade-off is not distorted by optimistic assumptions.",
-            "Time conditions affect the real value of compensation. Two roles with the same salary can differ materially in commute, meeting load, travel, and expected availability. Those differences change effective hourly value and the time left for learning, family, or side work. Include them in the comparison so a pay increase is not evaluated in isolation from the life and career capacity it consumes."
+            "Do not compare headline pay. Break it into base, bonus, equity, allowances, retirement, and benefits, then separate what is guaranteed from what only arrives if conditions happen to go your way.",
+            "Look past year one. Signing money fades, bonuses depend on attainment, equity depends on vesting and leaving rules. Hours and commute also cut real pay. Count time, not just money. That is the honest comparison."
           ]
         },
         {
           "ja": [
-            "判断権は、予算、人員、優先順位、仕様、顧客対応のどこを自分で決められるかで比較します。肩書きが上がっても、承認権が狭くなるケースはあります。",
-            "現職と候補先で具体例を並べると違いが見えます。「採用可否を決める」「ロードマップを決める」など、実際の権限単位で比較します。",
-            "判断権は面談で抽象的に聞くより、具体例を投げると実態が見えます。「重要顧客から仕様変更を求められた場合、誰が優先順位を変えられるか」「採用枠を増やしたい場合、どこまで自分で決められるか」と質問します。回答が毎回上位者承認なら、肩書きほど意思決定権がない可能性があります。",
-            "判断権の比較では、形式上の承認権だけでなく、実際に意見が採用される環境かも確認します。権限表では決められていても、常に上位者が覆す文化なら実質権限は弱いです。面談では過去の具体例を聞き、役割設計と日常運用の差を把握します。"
+            "判断権は肩書きで測るな。予算、人員、優先順位、仕様、顧客対応。自分で決められる範囲で比べろ。",
+            "具体例で聞け。重要顧客の要望、採用枠、予算の移動だ。毎回上位者承認なら権限は狭い。覆す文化も見ろ。"
           ],
           "en": [
-            "Compare decision rights by concrete levers such as budget, staffing, prioritization, product scope, and customer commitments. A more senior title can still come with narrower authority.",
-            "Use examples from both roles, such as who approves hires or owns the roadmap. Concrete decision units reveal differences that title comparisons miss.",
-            "Decision rights become clearer through scenarios than through abstract questions. Ask who can change priorities after a major customer request, approve an additional hire, or move budget between initiatives. If every meaningful decision requires escalation despite a senior title, the actual authority may be narrower than expected. Concrete examples also make it easier to compare the candidate role with the authority you exercise today.",
-            "Formal authority may differ from practical authority. An organization chart can say that a leader owns priorities while senior executives routinely override every material choice. Ask for recent examples during interviews: who changed the roadmap, who approved an exception, and how disagreement was resolved. Specific cases reveal whether the promised decision scope is part of daily operating culture or only a description on paper."
+            "Do not measure authority by title. Compare the real levers: budget, staffing, priorities, scope, and customer commitments. Ask who actually decides each one, in this role and in your current one, not the organisation chart.",
+            "Test it with scenarios. A major customer request, an extra hire, a budget shift. If everything escalates, authority is narrow. If senior voices routinely override, paper authority is theatre."
           ]
         },
         {
           "ja": [
-            "成果責任は、自分が何の結果に対して説明責任を負うかで見ます。売上、納期、品質、組織成果など、評価対象が広がるのか狭まるのかを確認します。",
-            "権限だけ大きく責任が曖昧な役割も、責任だけ重く権限がない役割も危険です。権限と責任が対応しているかをセットで見ます。",
-            "成果責任を比較する際は、失敗時に誰が説明責任を負うかも見ます。数字だけ持たされる一方で人員や予算を変えられない役割は、責任と権限が不均衡です。逆に、小さなチームでも目標設定から施策選択まで任されるなら、将来のマネジメント実績として持ち運びやすい場合があります。",
-            "成果責任が広がる役割では、評価期間も確認します。短期の数字だけで評価されるのか、半年から一年の改善を見てもらえるのかで、取れる施策が変わります。長期投資が必要な役割で短期評価しかない場合、責任設計に構造的な矛盾があるかもしれません。"
+            "何の結果に説明責任を負うかで見ろ。売上、納期、品質、組織成果だ。責任の範囲は肩書きとは別に動く。",
+            "権限なき責任は危険だ。逆も同じだ。失敗時に誰が説明し、何を変えられるか、評価期間まで確認しろ。"
           ],
           "en": [
-            "Compare what outcomes you are accountable for: revenue, delivery, quality, team performance, or another measurable result. Scope can expand or contract independently of title.",
-            "Authority without clear accountability is risky, but so is accountability without authority. Evaluate whether the two are reasonably aligned.",
-            "Compare accountability by asking who must explain a missed target and what levers that person can change. A role that owns a number but cannot alter staffing, budget, or scope has a different risk profile from one where outcome responsibility and authority move together. Even a smaller team can create strong management evidence if you own goal setting, intervention choice, and follow-through.",
-            "Outcome ownership should be evaluated together with the evaluation horizon. A role asked to improve a structural problem may need six to twelve months, while the company evaluates only quarterly output. That mismatch can force short-term behavior and make the responsibility unattractive even when authority appears broad. Understanding the time frame helps determine whether the role can realistically produce the evidence you hope to build."
+            "Judge the role by what you must answer for: revenue, delivery, quality, team results. That scope can shrink or grow independently of title, pay, or how senior the role sounds.",
+            "Accountability without authority is a trap, and authority without accountability is fog. Ask who explains a miss, what levers they control, and over what period results are judged. Alignment is the whole test here."
           ]
         },
         {
           "ja": [
-            "学習機会は、研修制度の有無より、難しい判断や新しい市場にどれだけ触れられるかで測ります。経験の反復だけでは将来の選択肢は増えません。",
-            "上司、顧客、扱う問題の質も学習資産です。報酬が少し下がっても、希少な経験が得られるなら長期価値は変わります。",
-            "学習機会は「新しい技術を使える」だけでなく、どのレベルの判断を経験できるかで比較します。難しい顧客交渉、経営会議への提案、採用や配置の判断などは、ツール知識とは別のキャリア資本です。毎年同じ仕事を高い精度で繰り返す役割は安定していても、選択肢の増加速度は低いかもしれません。",
-            "学習機会を評価するときは、誰からフィードバックを受けられるかも見ます。優秀な上司、専門家、顧客から定期的にレビューを受ける環境は、同じ案件数でも学習速度を高めます。逆に完全な一人担当は自由度が高い反面、誤りを修正する外部視点が乏しくなる可能性があります。"
+            "学習機会を研修カタログで測るな。難しい判断、新しい市場、強い相手に触れるかだ。反復は経験ではない。",
+            "上司、顧客、問題の質が資産になる。誰からどれだけ厳しいフィードバックを受けるか。それが学習速度を決める。"
           ],
           "en": [
-            "Measure learning opportunity by exposure to difficult decisions, new markets, and stronger peers rather than by training catalogs. Repeating familiar work may add tenure without adding optionality.",
-            "Managers, clients, and problem quality are learning assets. A role with slightly lower pay may still create long-term value if it produces scarce, portable experience.",
-            "Learning opportunity is not only access to new tools. Exposure to difficult customer negotiations, executive recommendations, hiring choices, or resource allocation can create more durable career capital than another year of operating a familiar process. A stable role that repeats known work may be attractive for other reasons, but its contribution to future optionality should be assessed separately rather than assumed.",
-            "Learning speed depends partly on feedback quality. Access to a strong manager, domain expert, or demanding customer can accelerate judgment development even when the tasks look familiar. A highly autonomous role may offer freedom but little correction if nobody can challenge your assumptions. Compare not only what you will do, but who will review the work and how frequently you will receive useful feedback."
+            "Do not measure learning by training catalogues. Measure exposure: hard decisions, new markets, strong peers, demanding customers. Repeating familiar work adds years, but it does not automatically add options.",
+            "Managers, clients, and problem quality are assets. So is feedback. A sharp reviewer can teach more than a new tool. Ask who will challenge your work, and how often. Silence teaches almost nothing at all."
           ]
         },
         {
           "ja": [
-            "外部市場に持ち出せる証拠が増えるかを確認します。公開可能な成果、数字、判断経験、第三者評価が残る役割は、次の転職や案件獲得で使いやすくなります。",
-            "社内だけで通用する肩書きや独自ルールに依存すると、年収が上がっても市場移転性は下がることがあります。役割固有価値と市場価値を分けます。",
-            "外部市場への証拠としては、成果の数字が公開できなくても、担当規模、意思決定範囲、関係者構成、改善前後の仕組みなどを説明できるかを見ます。社内固有の肩書きだけが評価根拠なら、転職時に翻訳が必要です。逆に業界を越えて理解される成果物や判断経験が増えるなら、報酬以外の価値があります。",
-            "外部市場への証拠は、在籍中から意識して作ります。守秘義務に触れない範囲で成果を数値化し、意思決定の背景や担当境界を記録しておけば、退職後に記憶だけで再構成する必要がありません。高い報酬の代わりに証拠が残らない仕事なら、その点もトレードオフとして評価します。"
+            "外に持ち出せる証拠が増えるかを見ろ。成果、数字、判断経験、第三者評価だ。次の転職で説明できるかが物差しだ。",
+            "社内だけで光る肩書きに頼るな。守秘の範囲で規模と境界を記録しろ。証拠が残らぬ高報酬は割高だ。"
           ],
           "en": [
-            "Ask whether the role will produce portable evidence: outcomes, metrics, decision ownership, or third-party validation that can be described externally.",
-            "A higher salary tied to an internal-only title or proprietary process may reduce transferability. Separate company-specific value from evidence the broader market can understand.",
-            "Portable evidence can exist even when confidential numbers cannot be disclosed. Scope, decision ownership, stakeholder complexity, and before-and-after process design may still be explainable. An internal title that carries prestige only inside one company needs translation when you re-enter the market. By contrast, evidence understood across employers or industries can justify accepting a role even when immediate pay improvement is modest.",
-            "Create portable evidence while you are still in the role. Within confidentiality limits, record scope, decision boundaries, measurable outcomes, and the conditions behind important choices. Waiting until departure forces reconstruction from memory. If a high-paying role makes it difficult to preserve any externally explainable evidence, treat that as a real cost in the compensation-versus-scope decision rather than an invisible inconvenience."
+            "Ask what evidence leaves with you. Outcomes, metrics, decisions you owned, third-party validation. If the next employer can understand it, it has value. If only this company can, discount it. That distinction decides the price.",
+            "Record scope and decision boundaries while you work, within confidentiality limits. Do not rebuild your story from memory later. High pay that leaves no portable evidence costs more than it shows."
           ]
         },
         {
           "ja": [
-            "短期では手取りや生活安定を、長期では権限、希少性、選択肢を見ます。一つの指標で両方を評価すると、どちらを優先した判断か分からなくなります。",
-            "例えば一年間の収入改善を優先する選択は合理的でも、それを三年後の市場価値向上と同じ意味にはしません。時間軸ごとに判断基準を分けます。",
-            "短期と長期を分けるため、1年目と3年後の二つの表を作る方法があります。1年目は手取り、生活負荷、勤務地などを置き、3年後は権限、希少性、実績の外部移転性、次の役割候補を置きます。目先の条件が優れていても、3年後の選択肢が減るなら、それを理解したうえで選ぶ必要があります。",
-            "短期と長期の価値が衝突した場合は、どちらを優先する期間かを決めます。例えば家計安定を最優先する一年と、次に希少経験を取りに行く二年を分ける設計も可能です。常に長期成長だけを優先する必要はなく、時間軸を明示すれば一時的な選択も戦略として管理できます。"
+            "短期と長期を同じ物差しで測るな。短期は手取りと生活の安定、長期は権限、希少性、選択肢だ。混ぜると判断が濁る。",
+            "一年目と三年後で表を分けろ。目先の収入改善は合理的でも、三年後の市場価値とは別物だ。時間軸を言い切れ。"
           ],
           "en": [
-            "Use different criteria for short-term and long-term value. Near-term cash flow and stability are not the same thing as future authority, scarcity, and optionality.",
-            "Prioritizing income for one year can be entirely rational, but it should not be mislabeled as a strategy for increasing three-year market value. Make the time horizon explicit.",
-            "Use separate one-year and three-year views. The one-year view can emphasize guaranteed cash, workload, commute, and personal stability, while the three-year view evaluates authority, scarcity, portable evidence, and credible next roles. This avoids pretending that a short-term financial improvement and a long-term market-value strategy are the same decision. Either can be rational when the time horizon is explicit.",
-            "When short- and long-term goals conflict, define the period during which each dominates. One year may reasonably prioritize household stability, followed by a period focused on scarce experience or broader authority. Career strategy does not require maximizing long-term growth every month. What matters is recognizing a temporary choice as temporary and setting a review point rather than allowing it to become the default indefinitely."
+            "Do not judge short and long term with one ruler. Short term is cash and stability. Long term is authority, scarcity, and options. Mixing them makes every offer look right.",
+            "Build two views, one year and three years. A pay rise can be rational for year one and still weaken year three. Name the horizon before you call it progress. Do not confuse the two horizons."
           ]
         },
         {
           "ja": [
-            "許容できるトレードオフを受諾前に決めます。例えば年収20％増なら権限縮小を一部許容する、逆に意思決定権が大きく増えるなら短期の年収横ばいを許容するなどです。",
-            "基準を後から作ると、魅力的な条件に合わせて理由を変えがちです。最低条件と譲れる条件を事前に書き出します。",
-            "許容条件は、絶対条件と交換可能条件に分けます。例えば「年収下限は維持する」は絶対条件、「勤務地が遠くなるならリモート日数で補う」は交換可能条件です。すべてを最大化しようとすると判断できないため、何を守り、何なら他の価値と交換できるかを先に決めておきます。",
-            "許容条件は交渉前にも役立ちます。年収、役職、リモート日数、チーム人数など、どの条件が改善すれば全体として受け入れられるかが分かります。すべてを一律に要求するより、相手が調整しやすい条件と自分が本当に重視する条件を交換する方が合意しやすくなります。"
+            "許容条件はオファーを見る前に決めろ。後から作る基準は、魅力的な条件に合わせて曲がる。先に書いた基準だけが効く。",
+            "守る条件と交換できる条件を分けろ。交渉でも同じだ。何を守り、何と交換できるか分かれば、要求は絞れる。"
           ],
           "en": [
-            "Define acceptable trade-offs before the offer decision. For example, a material pay increase may justify some reduction in scope, while a large gain in decision authority may justify flat short-term pay.",
-            "If criteria are invented after seeing the offer, they tend to rationalize the most attractive feature. Write minimum conditions and negotiable conditions in advance.",
-            "Divide criteria into non-negotiables and exchangeable conditions. A minimum income level might be fixed, while a longer commute could be acceptable if remote days increase. Without this distinction, every offer becomes an attempt to maximize all dimensions at once and decisions stall. Precommitting to what must be protected and what can be traded also makes negotiation more focused.",
-            "Predefined trade-offs improve negotiation. If remote days, team size, or decision authority can compensate for a lower salary increase, you know where flexibility exists. This is more effective than demanding maximum improvement in every dimension. It also makes it easier to explain why one concession is acceptable while another would undermine the reason for considering the role in the first place."
+            "Set your trade-offs before the offer arrives. Criteria invented afterwards bend toward the most attractive number. Write minimum conditions and tradable conditions down while your judgment is still cold and clear, before the money talks.",
+            "That split also sharpens negotiation. You stop demanding everything and start trading what matters less for what matters most. A clear exchange beats a long wish list every time."
           ]
         },
         {
           "ja": [
-            "入社後は、面談時の説明と実際の役割が一致しているかを30日・90日で確認します。権限、責任、評価指標が違っていた場合は早めに再合意します。",
-            "オファー受諾は評価の終点ではありません。実態を観測し、当初のトレードオフが崩れたなら、役割調整や次の選択肢を検討します。",
-            "入社後の検証では、採用時の説明を簡単なチェックリストにしておきます。上司、予算、チーム人数、意思決定範囲、評価指標が想定どおりかを確認し、違いがあれば記録します。早期のずれは必ずしも退職理由ではありませんが、放置すると当初期待したキャリア資本が積めないまま時間だけが経過します。",
-            "入社後の検証結果は、感情ではなく当初の比較表へ戻します。「思っていたより忙しい」ではなく、会議時間、意思決定待ち、担当人数など具体的に差を記録します。ずれが一時的か構造的かを区別し、構造的なら上司との再合意や次の市場テストを早めに始めます。"
+            "入社して終わりではない。30日と90日で、権限、責任、評価指標が説明通りか確かめろ。約束は検証して初めて条件になる。",
+            "ずれは感情で語るな。当初の比較表に戻し、一時的か構造的か分けろ。構造的なら早めに再合意か次の選択肢だ。"
           ],
           "en": [
-            "Recheck the promised trade-off after joining, for example at 30 and 90 days. Compare actual authority, accountability, and evaluation criteria with what was described during hiring.",
-            "Accepting the offer is not the end of the evaluation. If the real role differs materially, renegotiate scope or reconsider the option set early rather than waiting for annual review.",
-            "Turn hiring promises into a 30- and 90-day verification checklist. Review manager, budget, team size, decision scope, and evaluation metrics against what was described before joining. A mismatch does not automatically require leaving, but it should trigger a conversation while adjustment is still possible. Otherwise, months can pass without accumulating the career capital that justified the original trade-off.",
-            "Use the original comparison table after joining. Replace feelings such as 'busier than expected' with observed differences in meeting hours, approval delays, staffing, or decision scope. Then decide whether the gap is temporary or structural. Early evidence can support a conversation with your manager, while a persistent structural mismatch may justify restarting external market tests before too much time passes.",
-            "One final check is whether the post-join review has an owner and a date. Put the expected scope, authority, and compensation assumptions in a private note before starting, then revisit them with evidence rather than memory. This prevents normal onboarding turbulence from being confused with a structural mismatch and also prevents a genuine mismatch from being normalized simply because several months have passed."
+            "Accepting the offer ends nothing. At thirty and ninety days, compare real authority, accountability, and evaluation criteria with what was promised. Turn hiring talk into a checklist before you start, not memory.",
+            "Judge gaps against the original table, not feelings. Note approval delays, staffing, and decision scope. Temporary turbulence passes. A structural mismatch needs renegotiation, or an early return to the market."
           ]
         }
       ]
@@ -1520,117 +1455,82 @@
       "section_copy": [
         {
           "ja": [
-            "30日で検証する仮説は一つに絞ります。「年収を上げたい」ではなく、「PMO経験は業界を越えて評価される」のように、反応で確かめられる形にします。",
-            "複数の仮説を同時に動かすと、何が効いたのか分からなくなります。最優先の不確実性を一つ選びます。",
-            "仮説を一つに絞るときは、「この経験はどこで評価されるか」「この証拠で上位役割に届くか」のように、次の行動を変える問いを優先します。答えがどちらでも行動が変わらない仮説は、検証価値が低いです。30日後に継続、修正、中止の判断ができる形まで具体化します。",
-            "仮説は、現在の悩みではなく不確実性を表現します。「転職したい」ではなく「自分の決定権経験は管理職求人で評価されるか」のようにします。検証対象が明確なら、反応が良くても悪くても情報が増え、次の意思決定へつながります。"
+            "仮説は一つに絞れ。「年収アップ」は願望だ。「PMO経験は業界を越えて評価される」まで言い切れ。",
+            "複数を同時に回すと、何が効いたか分からない。答えで次の行動が変わる問いを選べ。継続・修正・中止を決めろ。"
           ],
           "en": [
-            "Choose one testable career hypothesis for the 30-day cycle. 'I want higher pay' is not testable, while 'my PMO evidence transfers to another industry' can be checked through market response.",
-            "Running several hypotheses at once makes the result hard to interpret. Pick the uncertainty that would most change your next decision.",
-            "Choose a hypothesis that would change your next action. Questions such as 'does this experience transfer to another industry?' or 'is this evidence strong enough for a more senior role?' are useful because either answer changes the plan. A hypothesis that produces the same action regardless of outcome has little experimental value. Define it tightly enough that after 30 days you can continue, revise, or stop.",
-            "Phrase the hypothesis as uncertainty rather than desire. 'I want to change jobs' does not tell you what to test; 'does my decision-ownership evidence qualify me for management roles?' does. A good hypothesis creates information whether the answer is positive or negative. It should be concrete enough that after one cycle you can identify what assumption became stronger, weaker, or remained unresolved."
+            "Test one hypothesis per 30 days, and make it testable. Wanting higher pay is a wish. Claiming your PMO experience transfers across industries is a claim the market can actually answer.",
+            "Run several at once and nothing can be credited. Pick the question whose answer changes your next move, so the cycle can end in continue, revise, or stop, not in vague hope."
           ]
         },
         {
           "ja": [
-            "検証指標は、応募数ではなく反応の質を含めて決めます。面談到達率、提示された役割水準、単価、スカウト内容などを観測対象にします。",
-            "自分で操作できる行動指標と、市場側から返る結果指標を分けます。応募20件は行動、面談5件は反応です。",
-            "検証指標には最低限、行動量、反応率、反応内容の三つを置きます。応募10件、面談3件、うち2件で意思決定経験を評価された、というように記録すれば、単なる応募件数より情報量が増えます。報酬帯や役割レベルも可能なら残し、反応の質を比較します。",
-            "指標は母数が小さいことを前提に解釈します。面談2件で100％通過しても市場全体を代表するとは限りません。数値を過信せず、定量結果と相手から得た具体的なコメントを併用し、同じ傾向が複数の経路で再現するかを確認します。"
+            "指標は応募数だけにするな。面談到達、役割の水準、単価、スカウト内容も見ろ。反応の質こそ市場の返事だ。",
+            "自分で動かす行動と、市場が返す結果を分けろ。応募は行動、面談は反応だ。数が少なくても相手の言葉と並べて読め。"
           ],
           "en": [
-            "Define observable signals that include response quality, not only activity volume. Interview conversion, role level, rate range, and the substance of inbound messages can all be useful.",
-            "Separate inputs you control from outcomes the market returns. Twenty applications are an action; five interviews are a response.",
-            "Track at least three dimensions: activity volume, response rate, and response quality. Ten applications, three interviews, and two interviewers explicitly valuing your decision ownership is more informative than application count alone. Where possible, record offered role level and compensation range as well. The goal is not to maximize metrics but to observe how the market responds to a specific proposition.",
-            "Interpret metrics with sample size in mind. Two successful interviews do not establish a universal market pattern, just as two rejections do not disprove your value. Combine quantitative response with qualitative comments from interviewers or clients. Repeated themes across different channels are more informative than one dramatic data point, especially when the career market is noisy and opportunities are unevenly distributed."
+            "Do not count applications and call it evidence. Watch interview conversion, role level, rate range, and what inbound messages actually say. Response quality is the market talking, so listen properly.",
+            "Separate what you control from what the market returns. Applications are input; interviews are response. With small samples, read the numbers beside the actual comments from counterparts, never alone. Patterns beat anecdotes, every single time."
           ]
         },
         {
           "ja": [
-            "実験は生活や本業を壊さない小ささにします。求人5件への応募、2人への相談、1件の副業提案など、30日で完了できる単位にします。",
-            "大きな転職決定そのものを実験にしないことが重要です。撤回可能な行動で仮説を先に試します。",
-            "小さな行動は、失敗しても戻せることが条件です。いきなり退職する代わりに社外面談を受ける、独立する代わりに小さな副業案件へ提案するなど、可逆的な実験を使います。実験コストが大きすぎると、結果が悪くても撤退しづらくなり、学習より自己正当化が優先されます。",
-            "小さな実験には終了条件も置きます。応募5件が終わったら振り返る、2週間返信がなければ対象を変えるなど、いつまでも継続しない仕組みにします。終了条件がないと、忙しさの中で実験が惰性化し、学びを回収しないまま次の行動だけ増えていきます。"
+            "実験は小さく、戻せるものにしろ。求人5件、相談2人、副業提案1件で足りる。30日で終われる大きさだ。",
+            "退職そのものを実験にするな。戻れる行動で試せ。終わる条件も先に決めろ。惰性で続く実験は実験ではない。"
           ],
           "en": [
-            "Keep the experiment small enough to complete without destabilizing work or life. Five targeted applications, two expert conversations, or one side-project proposal may be enough.",
-            "Do not make resignation or a full career switch the experiment itself. Test the assumption first with reversible actions.",
-            "Use reversible actions. Instead of resigning to test whether consulting suits you, propose one small side engagement; instead of moving industries immediately, take several targeted conversations or applications. Large irreversible experiments create pressure to defend the decision even when evidence is weak. Smaller tests make it easier to learn because stopping does not carry the same financial or identity cost.",
-            "Every experiment should have a stopping rule. Decide in advance when you will review results—after five applications, two weeks, or a fixed number of conversations. Without a stop point, experiments become ongoing activity with no learning checkpoint. A clear end condition also limits sunk-cost pressure and gives you permission to change direction when the evidence no longer justifies continued effort."
+            "Keep the experiment small and reversible. Five targeted applications, two conversations, or one side-project proposal is enough for one cycle. If it cannot finish in 30 days, shrink it.",
+            "Never make resignation itself the test. Try the assumption first with moves you can undo, and set the stopping rule before starting. An experiment without an end drifts into habit."
           ]
         },
         {
           "ja": [
-            "反応はそのまま記録し、都合の良い解釈を先に入れません。「返信なし」「経験不足と言われた」「年収帯が想定より低い」など事実を残します。",
-            "同じ反応でも経路によって意味が違います。直接応募、紹介会社、知人経由などチャネルも一緒に記録します。",
-            "反応記録には日付、チャネル、相手の役割、提示した材料も残します。同じ職務経歴書を使ったのか、Case Cardを添えたのかで結果は変わります。反応だけ記録して入力条件を残さないと、次の実験で何を変えるべきか判断できません。",
-            "反応を記録する際は、無反応もデータとして残します。ただし無反応の理由は分からないため、能力評価と直結させません。応募先の採用停止、募集終了、担当者都合など観測不能な要因もあるため、複数件を集めて傾向として扱います。"
+            "反応は解釈抜きで残せ。「返信なし」「経験不足と言われた」「提示額が低かった」。まず事実だけを書け。",
+            "日付、経路、相手の役割、見せた資料も残せ。無反応もデータだ。ただし理由は分からない。能力判定に直結させるな。"
           ],
           "en": [
-            "Capture market responses in plain terms before interpreting them: no reply, insufficient experience, lower compensation range, or an unexpected role suggestion.",
-            "Record the channel as well. The same response through direct application, recruiter, or referral may reflect different filters rather than the same underlying market view.",
-            "Record date, channel, counterpart role, and the material you presented. Results can differ depending on whether you used the same resume, added a case study, came through a recruiter, or approached directly. A response without the input conditions is difficult to interpret. Preserve enough context that the next test can change one variable deliberately rather than guessing.",
-            "Treat silence as an observation but not as a diagnosis. A non-response may result from a closed role, hiring pause, internal candidate, or recruiter workload. Record it in the dataset without assigning a cause you cannot observe. Only after several comparable attempts should silence influence the hypothesis, and even then the conclusion should remain about the tested approach rather than about your overall worth."
+            "Record responses plainly, before interpretation touches them. No reply. Experience judged insufficient. Offer below expectation. Facts first, feelings later, always in that order, however uncomfortable the facts feel. Write it the day it happens.",
+            "Log the date, channel, counterpart, and material you showed. Silence counts as data too, but it is not a diagnosis. A closed role, a paused search, is not a verdict on you."
           ]
         },
         {
           "ja": [
-            "事実と解釈を二列に分けます。「3社から返信なし」は事実、「自分に価値がない」は解釈です。解釈には別の説明可能性があるかを確認します。",
-            "求人在庫、時期、書類表現、対象職種のズレなど、能力以外の要因も候補に置きます。結論は複数の観測から出します。",
-            "事実と解釈を分けるには、まず観測事実だけを一行で書き、その下に仮説を複数並べます。「書類通過0/5」という事実に対し、対象職種のズレ、証拠不足、求人競争度など複数の説明を置きます。一つの説明に飛びつかず、次の実験でどれを切り分けるか決めます。",
-            "事実と解釈を分ける習慣は、感情的な落ち込みや過信を抑えます。良い反応が一件あっても「市場価値が高い」と即断せず、どの経験が評価されたのかを確認します。悪い反応も同様に、対象市場や表現の問題と本人の能力を切り分けます。"
+            "事実と解釈を二列に分けろ。「3社から返信なし」は事実、「自分に価値がない」は解釈だ。混ぜるな。",
+            "時期、求人在庫、書類の見せ方、職種のズレ。説明は複数置け。一つの物語に飛びつくな。結論は複数の観測から出せ。"
           ],
           "en": [
-            "Separate evidence from interpretation. 'No reply from three employers' is evidence; 'I have no market value' is an interpretation that may have several alternative explanations.",
-            "Inventory, timing, resume framing, and role selection can all affect the outcome. Draw conclusions only after comparing multiple observations.",
-            "Write the observation first and interpretations second. 'Zero screening passes from five applications' is a fact; role mismatch, weak evidence, or unusually competitive openings are competing explanations. Listing several interpretations protects against turning a small sample into a personal verdict. The next experiment should be chosen to distinguish among those explanations, not merely to produce more activity.",
-            "Separating fact from interpretation reduces both discouragement and overconfidence. A strong response from one employer does not prove broad market demand; a rejection does not prove lack of capability. Ask which specific evidence the counterpart reacted to, positively or negatively. This turns emotional outcomes into information about positioning, proof strength, and market fit that can actually guide the next cycle."
+            "Put fact and interpretation in separate columns. No reply from three employers is a fact. I have no market value is a story. Never let the two share a line.",
+            "Timing, thin inventory, weak framing, and wrong role targets can all explain the same result. List rival explanations side by side, then conclude only after several observations point the same way."
           ]
         },
         {
           "ja": [
-            "反応が支持しない仮説は捨てるか修正します。仮説を守るために例外説明を増やし続けると、実験の意味がなくなります。",
-            "捨てる対象は自分自身ではなく、前提です。「この業界なら評価される」「この肩書きなら通る」といった前提を更新します。",
-            "失敗仮説を捨てる基準も先に置きます。例えば10件以上の適合求人へ応募して面談0なら、職務経歴書か役割選択を見直す、と決めます。サンプルが少ない段階で捨てるのも、反対に永遠に続けるのも避け、判断に必要な最低観測数を仮に設定します。",
-            "仮説を捨てるときは、何が誤っていたかを一文にします。「IT業界なら評価される」ではなく「業界より意思決定経験の証拠が重視された」のように修正します。失敗を単なる中止で終わらせず、次の仮説へ変換することでレビューサイクルが蓄積されます。"
+            "支えない仮説は捨てろ。例外を足して守り続けるなら、実験の意味がない。捨てるのは自分ではなく前提だ。",
+            "捨てる基準も先に決めろ。証拠が薄いうちは捨てるな、永遠に守るな。外れたら、何が違ったかを一文で書き直せ。"
           ],
           "en": [
-            "Discard or revise hypotheses that the evidence does not support. Adding endless exceptions to protect the original belief defeats the purpose of experimentation.",
-            "The object being rejected is the assumption, not your identity. Update claims such as 'this industry values my background' or 'this title is enough to pass screening.'",
-            "Predefine when a hypothesis deserves revision. For example, after a minimum number of genuinely matched applications with no interviews, you may decide to change role targeting or evidence presentation. The threshold is not a universal truth; it is a discipline against abandoning an idea after two data points or protecting it indefinitely by explaining away every negative result.",
-            "When discarding a hypothesis, write the corrected assumption. Replace 'the IT industry values my background' with something more specific such as 'decision-rights evidence mattered more than industry experience in the interviews completed.' This converts a failed test into a reusable insight. Otherwise, stopping one tactic simply resets the process and the same untested belief may return a few months later."
+            "Kill the hypothesis the evidence refuses to support. Endless exceptions turn a test into self-defence. What dies is the assumption, never you. Keep that distinction sharp, or every result becomes personal.",
+            "Set the discard threshold in advance. Do not drop a claim on two data points, and do not protect it forever either. When it dies, rewrite what was wrong in one sentence. That sentence becomes the next hypothesis, sharper than the last one."
           ]
         },
         {
           "ja": [
-            "次の実験は、前回もっとも不明だった点を狙います。書類で落ちたなら役割の切り方を変え、面談で止まったなら証拠や判断経験の伝え方を変えます。",
-            "同じ行動を量だけ増やす前に、何を変える実験なのかを明示します。比較できるよう、一度に変える要素を絞ります。",
-            "次の実験では、一度に変える要素をできるだけ一つにします。職種、業界、職務経歴書、紹介経路を全部変えると、改善しても原因が分かりません。まず証拠の見せ方だけ変える、次に対象市場を変えるなど、比較可能性を残しながら進めます。",
-            "次の実験には、前回と比較できる共通部分を残します。新しい職務経歴書を試すなら対象求人は近いものにし、新しい業界を試すなら提示する証拠は同じにします。完全な統制は無理でも、比較軸を一つ残すだけで学習の質は大きく変わります。"
+            "次の実験は、一番分からない所を狙え。書類で落ちたなら見せ方、面談で止まったなら証拠の伝え方を変えろ。",
+            "量だけ増やすな。変える要素は一つに絞り、比較軸は残せ。全部変えたら、良くなっても理由が分からない。"
           ],
           "en": [
-            "Choose the next experiment to target the largest remaining uncertainty. If screening failed, change role targeting or evidence framing; if interviews stalled, test how you explain ownership and outcomes.",
-            "Do not simply increase volume. State what variable is changing and keep other elements stable enough that the comparison remains meaningful.",
-            "Change as few variables as practical in the next cycle. If role, industry, resume, and channel all change together, an improved result cannot tell you what worked. Test evidence framing first, then target market, or vice versa. Career experimentation will never be laboratory-perfect, but preserving some comparability makes each cycle more useful than simply trying random tactics.",
-            "Keep at least one element constant between experiments. If testing a new resume, target similar roles; if testing a new industry, present the same evidence set. Career testing cannot achieve laboratory control, but partial comparability still matters. Changing every variable at once may generate a better outcome without revealing why, which makes the result difficult to repeat intentionally."
+            "Aim the next experiment at the biggest remaining unknown. Screening failed, change the framing or the target. Interviews stalled, change how ownership and outcomes are presented to the room.",
+            "More volume is not a variable. Change one element, keep one element stable, and the comparison survives. Change everything at once and even success teaches you nothing you can repeat."
           ]
         },
         {
           "ja": [
-            "30日ごとに、仮説、実行、反応、判断を一枚にまとめます。継続、修正、中止のどれにするかを決め、次の期間へ持ち越します。",
-            "長期間の活動も、30日単位で区切ると学習速度を保てます。反応が少ない場合は「データ不足」という結論も正当です。",
-            "30日レビューでは、成果より学習を確認します。面談が増えなくても、どの経験が評価されないか、どの制約が障害になるかが分かれば次の判断材料になります。記録を四半期分並べると、市場反応の変化や自分の仮説修正履歴が見え、感覚だけでキャリアを動かすリスクを減らせます。",
-            "30日ごとの更新では、続ける理由も書きます。反応が良いから継続するのか、まだデータ不足だから継続するのかで意味は異なります。判断理由を残しておくと、数か月後に同じ迷いへ戻ったとき、過去の観測を再利用できます。",
-            "レビュー日は先にカレンダーへ置き、実験中に忙しくなっても振り返りを飛ばさないようにします。記録を残すところまでを一つの実験と考えます。"
+            "30日ごとに、仮説、実行、反応、判断を一枚にまとめろ。継続か、修正か、中止か。理由まで書け。",
+            "成果より学びを見ろ。データ不足も立派な結論だ。レビューの日は先にカレンダーへ入れろ。振り返りまでが実験だ。"
           ],
           "en": [
-            "At the end of each 30-day cycle, summarize hypothesis, actions, responses, and decision on one page. Choose to continue, modify, or stop the test.",
-            "Long searches become easier to learn from when divided into reviewable cycles. If the sample remains small, 'insufficient evidence' is a valid conclusion rather than a reason to overinterpret noise.",
-            "Use the 30-day review to measure learning as well as outcomes. Even without more interviews, discovering which experience is discounted or which constraint repeatedly blocks offers can improve the next decision. Lining up several monthly reviews also reveals whether market response is changing and how your assumptions evolved, reducing reliance on memory and mood when making larger career moves.",
-            "At the 30-day review, record why you are continuing. Continuing because the signal is positive is different from continuing because the sample is still too small. This distinction prevents vague momentum from replacing judgment. Over several cycles, the review notes become a history of how your assumptions changed and provide a more reliable basis for larger career decisions than memory alone.",
-            "Schedule the review date before the experiment starts. Otherwise ordinary work pressure can push reflection indefinitely into the future, leaving only activity and no learning. Treat the written review as part of the experiment itself: the test is not complete until the observations, interpretation, and next decision have been captured in a form you can compare with the following cycle.",
-            "Keep the review concise, but always record what changed, what remained uncertain, and the next decision you will test."
+            "Every 30 days, compress hypothesis, actions, responses, and decision onto one page. Continue, modify, or stop, and write down exactly why. Momentum is not a reason, and neither is embarrassment.",
+            "Judge learning, not only outcomes. Insufficient evidence is a legitimate result, not a failure of nerve. Book the review before the cycle starts, because reflection skipped is learning lost forever. The page, not your mood, decides."
           ]
         }
       ]
@@ -1677,115 +1577,82 @@
       "section_copy": [
         {
           "ja": [
-            "最初に、外部へ伝えたい実績主張を一文にします。「業務を改善した」ではなく、対象、変化、自分の役割が分かる文にします。",
-            "主張が曖昧だと、必要な証拠も決まりません。まず検証したい一文を固定してから資料を探します。",
-            "主張を一文にする際は、「誰に対して何を改善し、自分は何を担ったか」を含めます。例えば「業務効率を改善」ではなく、「月次締めの差戻し原因を分類し、部門共通チェックを設計した」のようにします。成果数値がまだなくても、何をしたかが検証可能なら主張の土台になります。",
-            "主張文には時期も入れると監査しやすくなります。「2026年上期に月次締めの差戻し原因を分類」のように期間を置けば、対応する資料やKPIを特定しやすくなります。複数年にまたがる成果は、どの時点の結果を使うかを明確にします。"
+            "「業務を改善した」で終わらせるな。対象、変化、役割を一文に固定しろ。検証はその一文から始まる。",
+            "時期も入れろ。「2026年上期に差戻し原因を分類し、共通チェックを設計した」。期間があれば探せる。"
           ],
           "en": [
-            "Start with the career claim you want another person to understand in one sentence. Replace 'improved operations' with a statement that names the scope, change, and your role.",
-            "If the claim is vague, the evidence requirement will also be vague. Fix the proposition first, then identify what records could support it.",
-            "When stating the claim, include who or what changed and the part you owned. 'Improved operational efficiency' is vague; 'classified month-end return causes and designed a common cross-team checklist' can be checked. Even before a final outcome metric exists, a claim about a documented intervention may be defensible. The audit trail becomes stronger when every word in the sentence can be linked to an observable action or record.",
-            "Add time boundaries to the claim. Saying that a process changed during the first half of 2026 makes it easier to locate the corresponding records and prevents several years of work from being blended into one achievement. For long-running initiatives, identify which milestone or reporting period supplies the metric used in the resume so the statement remains anchored to a specific evidence set."
+            "Do not stop at 'improved operations.' Lock the claim into one sentence naming the target, the change, and your role in it. Auditing starts with that sentence, not with a folder of files.",
+            "Add the period too. 'In the first half of 2026, I classified return causes and designed a shared checklist.' A dated claim points straight to its records. An undated claim points nowhere."
           ]
         },
         {
           "ja": [
-            "根拠資料は、KPI表、議事録、承認記録、成果物、顧客評価などから特定します。保存先や参照日も残すと、後から検証しやすくなります。",
-            "すべてを私物化する必要はありません。会社管理下の資料はその場所を記録し、持ち出し可否は規程に従います。",
-            "根拠資料を特定するときは、資料名だけでなく、その資料が何を証明するかを紐づけます。承認議事録は意思決定権、KPI表は結果、変更履歴は実行時期を支えるなど役割が違います。一つの資料ですべてを証明しようとせず、主張の各要素に対応する根拠を分けます。",
-            "根拠資料には信頼度の違いがあります。自己作成メモより承認済み議事録、口頭評価より正式な顧客フィードバックの方が第三者確認しやすい場合があります。証拠を一律に扱わず、どの程度独立して検証できるかを意識します。"
+            "根拠はKPI表、議事録、承認記録、成果物、顧客評価から特定しろ。保存先と参照日も残せ。証拠には住所が要る。",
+            "資料ごとに何を証明するか紐づけろ。議事録は判断、KPIは結果、変更履歴は時期だ。一枚では証明できない。"
           ],
           "en": [
-            "Identify supporting records such as KPI reports, minutes, approval logs, deliverables, or client feedback. Recording where and when the evidence existed improves traceability.",
-            "Do not copy employer-owned material into personal storage simply for career use. Note the existence of the record and follow organizational rules on retention and access.",
-            "Map each record to the part of the claim it supports. Approved minutes may support decision ownership, a KPI report may support outcome, and a change log may establish implementation timing. Do not expect one document to prove the whole story. Separating evidence roles also exposes gaps early—for example, a strong outcome number with no record showing that you were responsible for the intervention.",
-            "Not all supporting records carry the same verification strength. An approved steering record, system log, or external customer note may be more independently checkable than a personal memo. Classify evidence by what it can prove and how independently it was produced. This makes it easier to see where a strong claim currently depends on weak support and where additional corroboration would materially improve credibility."
+            "Find the evidence in KPI reports, minutes, approval logs, deliverables, and client feedback. Record where each item lives and when you saw it. Evidence without an address cannot be checked later.",
+            "Tie every record to what it proves. Minutes prove decisions, KPI tables prove results, change logs prove timing. No single document proves everything, so stop asking one document to carry the story."
           ]
         },
         {
           "ja": [
-            "チーム成果と自分の寄与を分けます。全社売上が伸びても、自分が担当したのが分析基盤なら、売上増全体を個人実績として扱わないようにします。",
-            "自分が担当した判断、作業、調整、測定を切り出し、他者の役割も記します。境界が明確なほど主張は信頼されやすくなります。",
-            "自分の寄与を分けるには、プロジェクト全体の成果と個人の行動を二段で書きます。チームが納期短縮を達成したなら、その中で自分がボトルネック分析、意思決定、調整のどこを担ったか明示します。個人寄与が小さい場合も誇張せず、チーム成果への具体的な接続を示します。",
-            "自分の寄与を切り出す際は、他者との共同成果も正しく書きます。「主導」と「共同」「支援」を使い分け、面談時の説明と一致させます。役割を過大に書くと、深掘り質問で整合性が崩れ、強い成果であっても信頼を失う可能性があります。"
+            "チームの成果を自分の成果にすり替えるな。売上が伸びても、担当が分析基盤なら、売上の主役は名乗れない。",
+            "自分が担った判断、作業、調整、測定を切り分けろ。「主導」「共同」「支援」を使い分けろ。境界が信頼を作る。"
           ],
           "en": [
-            "Separate team or company outcomes from your own contribution. If enterprise revenue improved while your role was building analytics, do not claim the full revenue increase as a personal result.",
-            "Identify the decisions, execution, coordination, and measurement you actually owned, and note where other people contributed. Clear boundaries make the claim more credible.",
-            "Separate project-level outcome from individual contribution in two layers. If the team reduced delivery time, state which part you owned: bottleneck analysis, option design, stakeholder alignment, or execution. A smaller contribution should not be inflated, but it can still be meaningful when the connection to the team result is specific. This boundary makes the claim easier for another person to verify and trust.",
-            "Use accurate collaboration verbs. 'Led,' 'co-led,' 'owned,' and 'supported' imply different contribution boundaries. Align those words with what other participants would say if asked. Inflating the role can undermine an otherwise strong achievement when detailed questions expose inconsistencies. Precise attribution is not modesty for its own sake; it is part of making the evidence trail internally coherent."
+            "Never rebrand a team result as a solo act. If company revenue rose while you built the analytics base, you do not own the revenue. Claim the base you built, not the headline.",
+            "Cut out the decisions, work, coordination, and measurement you actually owned, and name what others owned. Use 'led,' 'co-led,' and 'supported' precisely. The boundary is not modesty. It is credibility."
           ]
         },
         {
           "ja": [
-            "数字には期間、母数、比較対象、測定方法を付けます。「50％改善」だけでは何をどう測ったか確認できません。",
-            "実測と推計を分け、推計なら前提を残します。後から数字の意味が変わらないよう、定義も記録します。",
-            "測定条件では、開始値と終了値が同じ定義かを確認します。改善前は手作業集計、改善後は自動集計で母数が変わっている場合、単純比較できないことがあります。数字を強く見せるより、測定方法の変更を注記し、比較可能な範囲だけを主張します。",
-            "測定条件には除外ルールも含めます。休業日を除く、特定顧客群のみ対象にするなど、集計範囲が変わると数字も変わります。後から都合のよい範囲だけ選んだと見えないよう、対象条件を先に固定し、例外も記録します。"
+            "「50％改善」だけでは数字にならない。期間、母数、比較対象、測定方法を付けろ。条件なき数字は飾りだ。",
+            "実測と推計を分け、推計なら前提を残せ。集計方法が変わったら注記しろ。比較できない数字を比べるな。除外も記録だ。"
           ],
           "en": [
-            "Attach period, denominator, comparison baseline, and method to each metric. 'Improved by 50 percent' is not auditable without knowing what was measured.",
-            "Separate observed figures from estimates and preserve assumptions for estimates. Record definitions so the meaning of the metric does not shift over time.",
-            "Check whether baseline and end-state metrics use the same definition. If the process changed from manual to automated counting, the denominator or inclusion rule may also have changed. A large percentage improvement is not useful if the two periods are not comparable. Document methodology changes and narrow the claim to the portion that can be compared consistently rather than selecting the most impressive number.",
-            "Measurement conditions should include exclusions. If weekends, a customer segment, or exception cases were removed from the calculation, preserve that rule. Changing the inclusion criteria can create an apparent improvement without an operational change. Fixing the population before comparing periods protects against accidental cherry-picking and makes later updates possible using the same definition."
+            "'Improved by fifty percent' is not a number yet. Attach the period, the denominator, the baseline, and the method. A figure without conditions is decoration, not evidence anyone can audit.",
+            "Separate measured values from estimates, and keep the assumptions written down behind every estimate you keep. If the counting method changed midway, say so plainly. Never compare figures that were never truly comparable."
           ]
         },
         {
           "ja": [
-            "自分の主張に反する情報も確認します。改善後に別指標が悪化した、外部要因の影響が大きかったなど、都合の悪い事実を除外しません。",
-            "反証を含めて説明できると、過度な因果主張を避けられます。「自分の施策だけで達成した」と言い切れるかを慎重に確認します。",
-            "反証確認では、改善の裏で別の負担が増えていないかを見ます。処理速度が上がってもエラー率が悪化した、売上が増えても値引きが拡大したなど、主要な反対指標を確認します。完全な因果証明ができなくても、少なくとも都合の悪いデータを見たうえで主張している状態を作ります。",
-            "反証が見つかった場合は、主張を捨てるだけでなく範囲を狭める選択があります。全社で改善したとは言えなくても、特定部署では改善が確認できるかもしれません。証拠に合わせて主張を調整することが監査可能性の本質です。"
+            "自分に都合の悪いデータも見ろ。速度が上がってエラーが増えた、売上が伸びて値引きも膨らんだ。裏側を確認しろ。",
+            "反証が出たら主張を捨てるな、狭めろ。全社では無理でも一部署なら言える。証拠に合わせて範囲を決めろ。"
           ],
           "en": [
-            "Look for evidence that weakens the claim as well as evidence that supports it. Another metric may have worsened, or an external event may explain much of the improvement.",
-            "Including counterevidence helps avoid overstating causality. Be cautious before claiming that your intervention alone produced the result.",
-            "Search for counterevidence, including side effects. Faster processing may coincide with a higher error rate; revenue growth may rely on deeper discounting. Reviewing opposing indicators does not invalidate the achievement, but it prevents an overly simple causal claim. The goal is not courtroom-level proof; it is a career statement that remains credible after a knowledgeable interviewer asks what else changed at the same time.",
-            "When counterevidence appears, narrow the claim rather than choosing between total acceptance and total rejection. The intervention may have improved one department but not the whole company, or one metric but not another. A narrower verified statement is more valuable than a broad claim that collapses under questioning. Auditability means allowing the evidence to set the boundary of the story."
+            "Read the data that hurts your claim. Speed rose but errors climbed with it. Revenue grew but discounting grew faster. Check the other side yourself before a sharp interviewer does it for you.",
+            "Counterevidence does not kill a claim; it narrows it to its honest size. Not company-wide, perhaps, but proven in one department. Let the evidence set the size of what you say."
           ]
         },
         {
           "ja": [
-            "守秘境界は、社名、個人情報、非公開数値、戦略情報など項目別に決めます。匿名化しても組み合わせで特定される場合があるため注意します。",
-            "応募時に使える説明と、社内でしか見られない証拠を分けます。証拠が存在することと、それを外部へ持ち出せることは別です。",
-            "守秘境界は、勤務先や顧客ごとに異なります。過去に公開された情報だから安全と決めつけず、自分がその情報を職務経歴書で再利用できるかを確認します。特に患者情報、金融情報、個人情報などは、匿名化しても扱いに注意し、具体例より業務構造を説明する方が安全な場合があります。",
-            "守秘境界を設定したら、公開用の代替表現を決めます。実額が出せないなら「数十名規模」「複数拠点」など許可された抽象度を使い、推測で具体化しません。社外説明のテンプレートを持つと、面談ごとに不用意な開示をするリスクを減らせます。"
+            "守秘は項目別に決めろ。社名、個人情報、非公開数値、戦略。匿名化しても組み合わせで特定される。",
+            "証拠があることと持ち出せることは別だ。出せない数字は「複数拠点」「数十名規模」と抽象化しろ。推測で埋めるな。"
           ],
           "en": [
-            "Set confidentiality boundaries by category: company identity, personal data, restricted figures, strategic information, and other sensitive details. Even anonymized combinations can sometimes identify a client.",
-            "Separate the evidence that exists internally from the explanation you are permitted to use externally. Existence of proof does not imply permission to export it.",
-            "Confidentiality rules differ by employer and client. Public availability of a fact does not automatically mean you may reuse internal context around it. Sensitive domains such as health, finance, and personal data require particular care, and anonymization may still leave identifiable combinations. In many cases the safest portable evidence describes workflow structure, decision scope, and generalized outcome without exposing the underlying protected record.",
-            "After setting confidentiality boundaries, create safe substitute language. If exact revenue, customer count, or location cannot be disclosed, use only approved abstractions such as 'multiple sites' or 'a mid-sized operating team.' Do not invent precision to make the story sound stronger. A reusable external-safe description reduces the chance that repeated interviews gradually reveal more than policy permits."
+            "Set confidentiality by category: company names, personal data, unpublished figures, and strategy. Anonymised details can still identify a client when combined. Treat risky combinations as leaks waiting to happen.",
+            "Proof existing and proof being portable are two different things. Replace banned figures with approved abstractions like 'multiple sites' or 'a team of several dozen.' Never invent precision to sound stronger."
           ]
         },
         {
           "ja": [
-            "実績の説明を修正したら履歴を残します。新しい数字が出た、担当範囲の認識が変わったなど、変更理由も記録します。",
-            "古い版を消すだけでは、なぜ表現が変わったか追えません。更新日と根拠を残すと、長期のキャリア管理にも使えます。",
-            "更新履歴では、旧版の主張と変更理由を残します。後から正確な数値が確定した、チーム内の担当境界を再確認したなど、修正理由が分かれば信頼性が上がります。更新日を付けることで、何年も前の成果を現在の状態と混同せず、情報の鮮度も管理できます。",
-            "更新履歴には、誰が確認したかも残せると強くなります。上司や関係者が担当範囲を確認した場合、その事実を記録しておけば後の記憶違いを減らせます。ただし個人名の外部利用は避け、必要に応じて社内確認の有無だけを残します。"
+            "主張を直したら、旧版と変更理由を残せ。数字が確定した、担当を見直した。経緯が消えれば追えない。",
+            "更新日と、誰が確認したかも残せ。個人名は外に出すな、社内確認の有無でいい。履歴ある主張は崩れにくい。"
           ],
           "en": [
-            "Keep a revision history when a claim changes. Note whether the change came from new data, a corrected role boundary, or a better understanding of the outcome.",
-            "Deleting the old version hides why the statement changed. Dates and reasons create a durable audit trail for long-term career management.",
-            "Maintain the old wording and the reason for each revision. A later validated metric, corrected attribution, or clarified role boundary may justify changing the claim. Dating those revisions helps distinguish what was known at the time from what was learned later. It also prevents a years-old achievement from being presented as if the evidence were freshly verified when the underlying process or organization has since changed.",
-            "Where appropriate, record whether another person confirmed the contribution boundary. A manager or project owner may have validated who owned a decision or deliverable. You do not need to export names or private messages; simply noting that the scope was internally confirmed can reduce later memory disputes. The point is corroboration, not building a personal archive of employer communications."
+            "When a claim changes, keep the old wording and the reason for changing it. A metric was finalised, a role boundary was corrected. Delete that history and nobody can trace why the story moved.",
+            "Date every revision and note whether someone inside confirmed your scope. Keep names internal only; the fact of confirmation is enough for the trail. A claim with a visible history survives hard questions."
           ]
         },
         {
           "ja": [
-            "応募資料では監査証跡そのものではなく、確認済みの結論だけを簡潔に出します。詳細は面談で質問されたときに説明できるよう裏側に残します。",
-            "一つの実績につき、課題、担当範囲、判断、結果、証拠を短くまとめます。証拠が弱い主張は強く言い切らず、確認可能な範囲に留めます。",
-            "応募資料への圧縮では、証拠の強さに応じて言い切り方を変えます。直接測定できた成果は具体的に、因果が限定的なら「貢献した」「支援した」と表現します。面談で根拠を聞かれた際に同じ説明ができることを優先し、派手さより整合性を保ちます。",
-            "応募資料へ圧縮した後も、元の証拠との対応を見直します。強い言葉へ書き換えるうちに、元資料が支える範囲を超えていないか確認します。最終的には「この一文を第三者が読んだとき、根拠を聞かれて説明できるか」を公開前のチェックポイントにします。"
+            "応募資料に出すのは監査証跡そのものではない。確認済みの結論だけを、課題、担当、判断、結果、証拠で圧縮しろ。",
+            "証拠が弱ければ言葉も弱めろ。「貢献した」「支援した」で止める勇気だ。面談で説明できない一文は削れ。"
           ],
           "en": [
-            "Application materials should present the verified conclusion, not the full audit trail. Keep the supporting detail available so you can explain it consistently when questioned.",
-            "For each achievement, compress the problem, scope, decision, result, and evidence. If proof is weak, narrow the wording rather than making a stronger claim than the records support.",
-            "Compress the audit trail according to evidence strength. Use precise outcome language when the metric and attribution are well supported; use narrower verbs such as 'contributed to' or 'supported' when causality is shared or uncertain. Consistency matters more than dramatic wording. The resume, interview explanation, and underlying record should tell the same story at different levels of detail rather than becoming progressively more exaggerated.",
-            "After compressing evidence into an application bullet, trace it back to the source once more. Stronger wording often appears during editing, and that wording can drift beyond what the record supports. Before publishing, ask whether you could explain every number, action verb, and causal phrase to a skeptical interviewer. If not, narrow the statement until the resume and evidence trail are fully consistent.",
-            "A final application check should compare the published wording with the newest verified evidence, not with the strongest historical draft. If a metric has been corrected or a contribution boundary narrowed, the application material must follow the correction. This simple reconciliation step prevents old exaggerations from surviving after the underlying audit trail has already become more accurate."
+            "Applications need the verified conclusion, not the whole audit trail behind it. Compress each achievement into problem, scope, decision, result, and evidence, in that order. Keep the supporting detail behind it, ready for questions.",
+            "Match the verb to the strength of the proof. Weak evidence earns 'contributed' or 'supported,' never a victory lap. If you cannot explain a sentence calmly in interview, cut it before someone else does."
           ]
         }
       ]
@@ -2198,114 +2065,82 @@
       "section_copy": [
         {
           "ja": [
-            "「役割目的を聞く」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第1の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、役割目的を聞くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、役割目的を聞くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、役割目的を聞くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "「裁量があります」で満足するな。その役割が何のためにあり、どの成果に責任を持つか聞け。目的が曖昧な席は、ただの作業席だ。",
+            "前任者がいたなら、なぜ空いたのかも聞け。拡大の新設か、消耗して空いた穴かで、同じ肩書きの意味がまるで違う。"
           ],
           "en": [
-            "“Ask the role purpose” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 1, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn ask the role purpose into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about ask the role purpose. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the ask the role purpose review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Never settle for the phrase real autonomy in an interview, ever. Ask what this role exists to achieve, and which outcome it personally owns. A seat with a vague purpose is a seat for tasks, not decisions.",
+            "If someone held the role before you, ask why it is empty now. A newly created seat for growth and a hole left by exhaustion share a title, but they are entirely different jobs."
           ]
         },
         {
           "ja": [
-            "「最終決定者を聞く」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第2の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、最終決定者を聞くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、最終決定者を聞くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、最終決定者を聞くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "決める人の名前を出させろ。採用、予算、方針、品質。項目ごとに最終決定者を聞け。「みんなで決める」は、誰も決めないの同義語だ。",
+            "上司が決めるのか、その上か。承認の階段が長いほど、裁量は紙の上だけになる。段数を必ず数えろ。"
           ],
           "en": [
-            "“Identify final approvers” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 2, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn identify final approvers into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about identify final approvers. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the identify final approvers review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Make them name the actual decider, item by item. Hiring, budget, direction, quality: for each one, ask who has the final word. We decide together usually truly means nobody decides at all, ever.",
+            "Does your future manager decide, or someone above them? Every extra step on the approval ladder shrinks the authority written on paper. Count the steps carefully before you admire the title."
           ]
         },
         {
           "ja": [
-            "「予算権限を確認する」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第3の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、予算権限を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、予算権限を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、予算権限を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "いくらまで自分で使えるか聞け。上限が言えない裁量は裁量ではない。毎回お伺いを立てるだけの仕事だ。",
+            "外注、ツール、採用。どこから上が稟議になるか、線の位置を必ず確かめろ。財布を握らぬ権限は飾りだ。"
           ],
           "en": [
-            "“Check budget authority” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 3, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn check budget authority into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about check budget authority. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the check budget authority review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Ask how much money you can spend without asking anyone first. Authority with no number attached to it is not authority. It is a job of requesting permission, dressed in nicer words.",
+            "Contractors, tools, hiring choices: find exactly where your signature stops and formal approval begins. Authority that never touches the wallet is decoration for the job posting, not real power in the work."
           ]
         },
         {
           "ja": [
-            "「人員責任を確認する」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第4の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、人員責任を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、人員責任を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、人員責任を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "人を動かせるか聞け。採用、配置、評価に本当に関与できるか。責任だけあって人事権ゼロの席は普通にある。",
+            "部下の失敗まで背負う立場かも確かめろ。権限と責任の釣り合いが取れない席は、入った瞬間からすでに詰んでいる。"
           ],
           "en": [
-            "“Check people responsibility” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 4, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn check people responsibility into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about check people responsibility. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the check people responsibility review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Ask whether you can actually move people. Can you hire, assign the work, and have a real voice in performance evaluations? Seats exist that carry full responsibility and zero say over the team delivering it.",
+            "Also check whether you inherit the blame for the team's failures. A seat where responsibility clearly outweighs authority is rigged from day one. Spot the imbalance now, not after signing."
           ]
         },
         {
           "ja": [
-            "「優先順位の決め方を聞く」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第5の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、優先順位の決め方を聞くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、優先順位の決め方を聞くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、優先順位の決め方を聞くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "仕事が衝突したとき、誰が順番を決めるか聞け。全部が「最優先」なら、優先順位など最初から存在しない。",
+            "自分で並べ替えられるか、上に委ねるしかないか。締切を動かす権限の有無が、実務の自由度そのものを決める。"
           ],
           "en": [
-            "“Ask how priorities are set” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 5, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn ask how priorities are set into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about ask how priorities are set. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the ask how priorities are set review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Ask who sets the order when work collides head-on. Sales wants one thing, engineering another, leadership shouts a third. If everything is labelled top priority, then nothing is, and chaos quietly decides instead.",
+            "Can you reorder the queue yourself, or only escalate and wait for instructions? The power to move a deadline, even slightly, is what day-to-day freedom actually consists of in practice."
           ]
         },
         {
           "ja": [
-            "「失敗時の責任を聞く」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第6の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、失敗時の責任を聞くを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、失敗時の責任を聞くについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、失敗時の責任を聞くから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "成功談は誰でもする。失敗したとき誰が矢面に立つか聞け。直近の失敗事例と、その後どうなったかも出させろ。",
+            "権限を与えた側も責任を取るのか、決めた本人が全部被るのか。ここで裁量の本物度がはっきり分かる。"
           ],
           "en": [
-            "“Clarify failure accountability” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 6, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn clarify failure accountability into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about clarify failure accountability. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the clarify failure accountability review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Everyone tells success stories in interviews, unprompted and polished. Ask instead who stands in front when something fails. Demand a recent, concrete case, and ask what happened to that person afterwards.",
+            "Does the side that granted the authority share the blame fairly, or does the decider carry it alone? That single answer tells you whether the autonomy on offer here is genuinely real."
           ]
         },
         {
           "ja": [
-            "「評価指標を確認する」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第7の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、評価指標を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、評価指標を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、評価指標を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "何の数字で評価されるか聞け。売上か、品質か、速度か。指標が言えないなら、評価は上司の気分次第だ。",
+            "指標と権限が噛み合うかも見ろ。数字に責任を持ち、動かす手段を持たされぬ席は理不尽の塊だ。"
           ],
           "en": [
-            "“Verify success measures” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 7, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn verify success measures into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about verify success measures. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the verify success measures review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "Ask which numbers you will personally be judged on. Revenue, quality, speed, satisfaction: if nobody can name the measure, your evaluation will quietly run on your manager's shifting mood and memory instead.",
+            "Then check that the measures actually match the authority. Owning a number you have no levers to move is not a stretch challenge. It is a trap dressed up as responsibility."
           ]
         },
         {
           "ja": [
-            "「回答の矛盾を確認する」は、面談で役割の意思決定権を確かめる質問を実務で扱ううえで外せない確認点です。最初に、現状の手順・権限・関係者・制約を事実ベースで書き出し、何が既に確認済みで何が推測なのかを分けます。曖昧なまま進めると後から条件が変わったように見えるため、判断時点の前提を短いメモでも固定しておくことが重要です。第8の観点では、特に誰が何を決められるかと、結果をどの資料や行動で確認できるかをセットで残します。",
-            "実務では、回答の矛盾を確認するを抽象論で終わらせず、直近の案件や選択肢に当てはめます。例えば「問題なし」「裁量あり」「評価される」といった言葉だけではなく、具体的な場面を一つ選び、誰が依頼し、どの条件で判断し、何を変更し、どの結果を観測したかまで分解します。条件に例外がある場合は、その例外を先に書くことで、都合の良い事例だけを一般化することを防げます。",
-            "確認の精度を上げるには、回答の矛盾を確認するについて反対の証拠も探します。期待どおりに進んだ例だけでなく、承認が止まった、数字が再現しなかった、説明と実態が違った、といったケースも同じ基準で見ます。そこで共通して残る条件だけを次の判断材料にし、相手の説明や自分の記憶だけに依存しない形へ変えます。必要であれば日付、母数、担当境界、利用した資料を追記し、後から検証できる状態にします。",
-            "最終的には、回答の矛盾を確認するから「次に何をするか」まで落とし込みます。確認不足なら質問を一つ増やす、条件が弱ければ交渉する、証拠が足りなければ小さな実験を置く、といった具体的な行動に変換します。面談で役割の意思決定権を確かめる質問では、正解を一度で当てることより、前提を記録し、反応を観測し、必要なら修正できることが重要です。判断後も一定期間で見直し、当初の前提と実際の結果がずれていないかを確認します。"
+            "担当者で話がずれたら、それ自体が答えだ。「裁量大」と言う人と「上と相談」と言う人。現場に近い方を信じろ。",
+            "矛盾はその場で突け。曖昧な笑いで流されたら、その曖昧さを持ち帰れ。濁した部分に実態が隠れている。"
           ],
           "en": [
-            "“Test inconsistent answers” is a core control point when applying Interview Questions That Reveal Real Decision Authority in real work. Start by separating confirmed facts from assumptions: current process, decision owner, stakeholders, constraints, and the evidence available at the time. If those conditions remain implicit, later changes can look like failures of judgment when the underlying premise actually changed. For review point 8, record who could decide what, what information was available, and how the eventual result could be checked rather than relying on memory or a confident verbal summary.",
-            "Turn test inconsistent answers into a concrete case rather than an abstract principle. Choose one recent decision, assignment, offer, or client request and reconstruct who initiated it, what options existed, which constraints mattered, what was changed, and what outcome was observed. Replace labels such as “high autonomy,” “good fit,” or “successful delivery” with specific operating facts. If an exception materially changes the conclusion, write the exception explicitly so one favorable example is not mistaken for a general rule.",
-            "Improve confidence by looking for evidence that could contradict the conclusion about test inconsistent answers. Review cases where approval stalled, a metric failed to reproduce, actual authority differed from the description, or a stakeholder interpreted the same condition differently. Keep the conditions that survive those checks and downgrade claims that depend on one person's recollection. Dates, denominators, scope boundaries, and source records make the conclusion easier to audit later without requiring sensitive documents to leave the organization.",
-            "End the test inconsistent answers review with a next action. If a fact is unknown, ask one targeted question; if a condition is weak, negotiate it; if evidence is thin, run a small reversible test. Interview Questions That Reveal Real Decision Authority works best as a repeatable decision process, not a one-time attempt to be perfectly certain. Revisit the assumption after a defined interval and compare the original expectation with what actually happened. That feedback loop turns the section from advice into evidence that can improve the next career or business decision."
+            "When interviewers contradict each other, that contradiction is itself the answer. One promises wide latitude, another casually mentions checking with leadership. Judge which speaker sits closer to the real daily work.",
+            "Put the contradiction on the table, politely and directly, and watch. If it dissolves into a vague smile, take the vagueness home as evidence. The blurred spot is almost always hiding the truth."
           ]
         }
       ]
