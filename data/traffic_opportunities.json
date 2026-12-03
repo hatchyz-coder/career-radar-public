@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-02",
-    "end_date": "2026-11-29",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-30",
     "days": 28
   },
-  "source_generated_at": "2026-12-02T16:59:33+00:00",
-  "input_rows": 16,
-  "scored_rows": 16,
+  "source_generated_at": "2026-12-03T21:08:52+00:00",
+  "input_rows": 17,
+  "scored_rows": 17,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 1,
-    "observe": 15
+    "observe": 16
   },
   "top_opportunities": [
     {
@@ -47,6 +47,20 @@
       "priority_score": 31.8
     },
     {
+      "query": "キャリアレビューとは",
+      "page": "https://career.hdnjapan.com/review.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0,
+      "expected_ctr": 0.015,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 23.0
+    },
+    {
       "query": "人材 アフィリエイト",
       "page": "https://career.hdnjapan.com/disclosure.html",
       "clicks": 0,
@@ -61,20 +75,6 @@
       "priority_score": 17.1
     },
     {
-      "query": "転職エージェント 副業",
-      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0.0,
-      "position": 71.71,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 15.5
-    },
-    {
       "query": "0地点 転職",
       "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
@@ -87,6 +87,20 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 14.7
+    },
+    {
+      "query": "転職エージェント 副業",
+      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 72.67,
+      "expected_ctr": 0.004,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 14.5
     },
     {
       "query": "フリーランス 年収ダウン",

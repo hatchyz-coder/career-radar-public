@@ -4,11 +4,11 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-02",
-    "end_date": "2026-11-29",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-30",
     "days": 28
   },
-  "generated_at": "2026-12-02T16:59:33+00:00",
+  "generated_at": "2026-12-03T21:08:52+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
@@ -19,20 +19,20 @@
       "position": 84.926
     },
     {
-      "query": "転職エージェント 副業",
-      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0.0,
-      "position": 71.714
-    },
-    {
       "query": "0地点 転職",
       "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0.0,
       "position": 42.167
+    },
+    {
+      "query": "転職エージェント 副業",
+      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 72.667
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -57,6 +57,14 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 98.0
+    },
+    {
+      "query": "キャリアレビューとは",
+      "page": "https://career.hdnjapan.com/review.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0
     },
     {
       "query": "人材 アフィリエイト",
