@@ -1,12 +1,12 @@
-# CareerRadar Social Pack — 2026-12-03
+# CareerRadar Social Pack — 2026-12-04
 
-Article: `recruiter-claim-verification`
+Article: `career-decision-postmortem`
 
 ## LinkedIn
 
-【転職エージェントの説明を事実確認する実務手順 / How to Verify Recruiter Claims Before a Career Decision】
+【転職判断を責めずに検証するキャリア・ポストモーテム / A Blameless Postmortem for Career Decisions】
 
-求人の魅力を否定せず、報酬、役割、採用背景、選考状況を一次確認へつなげます。
+結果論で自分を評価せず、当時の情報、仮説、見落とした兆候、次回の判断ルールを整理します。
 
 CareerRadarでは今回、次の3点に分けて整理しました。
 ・市場の反応を一つの評価で決めない
@@ -16,14 +16,14 @@ CareerRadarでは今回、次の3点に分けて整理しました。
 このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
 
 記事はこちら
-https://career.hdnjapan.com/ja/articles/recruiter-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-claim-verification_ja
+https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-decision-postmortem_ja
 
 English follows below.
 
-Treat recruiter guidance as a useful lead, then verify compensation, role, hiring context, and process with primary evidence.
+Review a career decision without hindsight blame by reconstructing information, assumptions, missed signals, and future rules.
 
 Read the full article:
-https://career.hdnjapan.com/en/articles/recruiter-claim-verification.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-claim-verification_en
+https://career.hdnjapan.com/en/articles/career-decision-postmortem.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-decision-postmortem_en
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -31,9 +31,9 @@ https://career.hdnjapan.com/en/articles/recruiter-claim-verification.html?utm_so
 
 ## Facebook
 
-【転職エージェントの説明を事実確認する実務手順】
+【転職判断を責めずに検証するキャリア・ポストモーテム】
 
-求人の魅力を否定せず、報酬、役割、採用背景、選考状況を一次確認へつなげます。
+結果論で自分を評価せず、当時の情報、仮説、見落とした兆候、次回の判断ルールを整理します。
 
 キャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。
 
@@ -49,7 +49,7 @@ https://career.hdnjapan.com/en/articles/recruiter-claim-verification.html?utm_so
 
 転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。
 
-https://career.hdnjapan.com/ja/articles/recruiter-claim-verification.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=recruiter-claim-verification_ja
+https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=career-decision-postmortem_ja
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -57,7 +57,7 @@ https://career.hdnjapan.com/ja/articles/recruiter-claim-verification.html?utm_so
 
 ## X
 
-【転職エージェントの説明を事実確認する実務手順】
+【転職判断を責めずに検証するキャリア・ポストモーテム】
 一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。
-https://career.hdnjapan.com/ja/articles/recruiter-claim-verification.html?utm_source=x&utm_medium=social
+https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=x&utm_medium=social
 #CareerRadar

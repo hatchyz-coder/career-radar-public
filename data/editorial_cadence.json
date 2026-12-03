@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "recruiter-claim-verification",
-    "published_at": "2026-12-03",
+    "article_id": "career-decision-postmortem",
+    "published_at": "2026-12-04",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -508,7 +508,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-04"
     },
     {
       "article_id": "ai-review-capacity-budget",
@@ -540,6 +541,15 @@
     {
       "article_id": "remote-work-compensation-geography",
       "due_at": "2026-12-10",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "reference-check-preparation",
+      "due_at": "2026-12-11",
       "locales": [
         "ja",
         "en"
