@@ -5,7 +5,7 @@ import html
 from pathlib import Path
 import re
 
-from recover_editorial_queue import ROOT, TOPICS
+from recover_editorial_queue import CURATED_REWRITE_ARTICLE_IDS, ROOT, TOPICS
 
 
 def depth_text(locale: str, heading: str, idx: int) -> str:
@@ -64,6 +64,8 @@ def expand(path: Path, article_id: str, locale: str) -> bool:
 def main() -> int:
     changed = 0
     for article_id in TOPICS:
+        if article_id in CURATED_REWRITE_ARTICLE_IDS:
+            continue
         for locale in ("ja", "en"):
             if expand(ROOT / locale / "articles" / f"{article_id}.html", article_id, locale):
                 changed += 1
