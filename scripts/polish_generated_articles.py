@@ -5,7 +5,7 @@ import html
 from pathlib import Path
 import re
 
-from recover_editorial_queue import ROOT, TOPICS
+from recover_editorial_queue import CURATED_REWRITE_ARTICLE_IDS, ROOT, TOPICS
 
 JA_VARIANTS = [
     ("まず基準線を置きます。{heading}を考えるとき、現状・期待値・制約を分け、何が変われば前進とみなすかを先に決めます。評価基準が曖昧なままでは、結果が出ても説明できず、別の職場や案件へ持ち運べる実績になりません。",
@@ -69,6 +69,8 @@ def polish_page(path: Path, article_id: str, locale: str) -> bool:
 def main() -> int:
     changed = 0
     for article_id in TOPICS:
+        if article_id in CURATED_REWRITE_ARTICLE_IDS:
+            continue
         for locale in ("ja", "en"):
             path = ROOT / locale / "articles" / f"{article_id}.html"
             if polish_page(path, article_id, locale):

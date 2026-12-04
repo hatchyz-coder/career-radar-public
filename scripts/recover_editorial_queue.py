@@ -70,6 +70,33 @@ TOPICS = {
     "career-optionality-portfolio": {"ja":"転職・副業・業務委託を同時に持つCareer Optionalityの作り方","en":"Build Career Optionality Across Employment, Side Work, and Contracting","ja_intro":"キャリアの強さは一つの肩書きではなく、複数の収入・経験・接点へ移れる選択肢の数でも決まります。","en_intro":"Career strength is partly the number of credible options you can move between—not just the title you hold today.","sections":[("収入源を分ける","Diversify income sources"),("実績の用途を増やす","Make evidence reusable"),("ネットワークを分散する","Diversify network access"),("本業と副業の競合を避ける","Avoid conflicts between roles"),("時間の上限を決める","Set time limits"),("学習を案件に接続する","Connect learning to paid work"),("撤退可能性を保つ","Preserve reversibility"),("年1回ポートフォリオを組み替える","Rebalance the portfolio annually")]},
 }
 
+# Articles whose body copy is curated by hand for the short-form rewrite
+# rollout (classification B). The automated body generators
+# (polish_generated_articles.py, which replaces the first two paragraphs of
+# every section with template variants, and expand_generated_articles.py,
+# which inserts template depth paragraphs) must skip these article IDs in
+# both locales so the curated copy is never overwritten. Any TOPICS article
+# not listed here keeps the existing automated behaviour.
+CURATED_REWRITE_ARTICLE_IDS = frozenset(
+    {
+        "ai-assisted-career-research",
+        "career-agent-comparison-framework",
+        "career-optionality-portfolio",
+        "consulting-market-signal-matrix",
+        "decision-rights-career-capital",
+        "direct-client-acquisition-playbook",
+        "executive-communication-career-signal",
+        "freelance-to-employment-return-path",
+        "high-value-pmo-deliverables",
+        "midcareer-skill-obsolescence-audit",
+        "operations-improvement-case-study",
+        "portfolio-evidence-scorecard",
+        "project-rate-risk-adjustment",
+        "salary-vs-career-capital-tradeoff",
+        "self-directed-job-search-system",
+    }
+)
+
 PLANNED = [
     "consulting-market-signal-matrix",
     "portfolio-evidence-scorecard",
