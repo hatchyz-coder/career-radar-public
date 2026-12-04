@@ -1305,6 +1305,88 @@
           "総合点で比較する",
           "Compare offers by total optionality"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "年収の額だけで比べますと、その先の選択肢は見えてきません。報酬は、次に残る成果や経験と並べて採点します。",
+            "直近の案件は時系列に並べ、着手前と完了時の状態を分けてください。説明できる成果だけを残し、自己評価と客観的な記録は混ぜないでください。"
+          ],
+          "en": [
+            "Salary alone tells you what an offer pays now, not what it makes possible later. Score compensation alongside the evidence, experience, and credibility the role will leave behind for your next move.",
+            "Record a recent assignment in chronological order, separating its starting conditions from its final state. Keep only outcomes you can explain to others, and never mix self-assessment with objective records."
+          ]
+        },
+        {
+          "ja": [
+            "肩書きだけでは責任の重さは伝わりません。誰が方針を決め、どの判断を自分が引き受けたのかを分けて記録します。",
+            "会議に参加した事実と、対立する選択肢から方針を選んだ実績は別です。担当範囲と制約も添え、判断の所在を見える形にしてください。"
+          ],
+          "en": [
+            "A title alone does not show how much responsibility you actually carried. Record who set the direction, who executed it, and which decisions you personally owned under real constraints.",
+            "Attending a meeting is not the same as choosing a direction between competing options. Make that distinction explicit, because decision ownership is what outside employers can recognize and value."
+          ]
+        },
+        {
+          "ja": [
+            "希少さは、珍しい経験の名前だけでは決まりません。数字の読み方まで含めて、初めて他者と比べられる証拠になります。",
+            "売上や期間を示すときは、母数と比較対象、担当範囲を添えてください。変化が自分の行動にどこまで結び付くのかも説明できる形にします。"
+          ],
+          "en": [
+            "Scarce experience is not scarce because its label sounds unusual. It becomes comparable evidence only when the numbers around it can be read in proper context by others.",
+            "Attach a denominator, a comparison point, and your scope of responsibility to figures such as revenue or duration. Explain how far the change connects to your own actions, without overstating it. Numbers with context persuade; numbers without context invite doubt."
+          ]
+        },
+        {
+          "ja": [
+            "ある会社で出せた成果が、別の組織でも再現できるとは限りません。横断できるのは、条件を外しても残る部分です。",
+            "予算や権限、チーム規模、意思決定の速度を明示してください。そのうえで、どの範囲まで応用できるのかを落ち着いて見極めます。"
+          ],
+          "en": [
+            "A result achieved in one company may not repeat in another organization. What travels across markets is only the part that survives once the original supporting conditions are removed.",
+            "State the budget, authority, team size, and decision speed behind the result before judging transferability. Then assess calmly how far the same approach can reasonably apply somewhere else. Honest boundaries make the portable part of your experience easier to trust."
+          ]
+        },
+        {
+          "ja": [
+            "有名な会社にいた事実だけでは、個人の価値は伝わりません。ブランドの助けと、自分自身の実績は分けて考えます。",
+            "採用側が解きたい課題は、求人票や面談から読み取ってください。話したい経験の羅列ではなく、相手の課題に応える根拠を先に示します。"
+          ],
+          "en": [
+            "Having worked at a famous company does not by itself prove personal value. Separate the help the brand gave you from the results that were genuinely yours to claim.",
+            "Extract the problem employers are trying to solve from job descriptions and interviews. Present evidence that answers that problem first, rather than listing every experience you happen to want to discuss."
+          ]
+        },
+        {
+          "ja": [
+            "学びの密度は、忙しさでは測れません。新しい判断に触れる機会がどれだけあるかが、その後の伸びを左右します。",
+            "市場の反応は小さなテストで確かめてください。一度の不採用で結論を出さず、応募先や提案を変えながら反応の差を記録します。"
+          ],
+          "en": [
+            "Learning density is not measured by how busy a role keeps you. What matters is how often it exposes you to new decisions, problems, and standards of judgment.",
+            "Test the market in small steps rather than drawing conclusions from one rejection or silence. Vary the target and the proposal, record how responses differ, and examine the reasons carefully, in both conditions offered and wording used."
+          ]
+        },
+        {
+          "ja": [
+            "合わなかったときに離れられるかどうかも、大切な採点項目です。退路が細い転職は、選択肢を増やすどころか減らしかねません。",
+            "守秘義務は先に確認してください。顧客名や機密の数値は伏せても、課題の構造と自分の役割なら説明できますし、証拠として残せます。"
+          ],
+          "en": [
+            "How easily you can leave also belongs in the score, because a move that is hard to reverse can narrow your options instead of expanding them over time.",
+            "Check confidentiality duties before sharing any evidence with others. You can withhold client names and sensitive figures while still explaining the problem structure, your role, and the trade-offs involved, and select artifacts you are permitted to disclose."
+          ]
+        },
+        {
+          "ja": [
+            "最後は、各項目を並べて総合点で比べてください。一つの強さだけで決めますと、弱い部分が見えなくなります。",
+            "今週実行する改善を一つ決め、結果を確認する日も決めてください。一つの経路の反応だけで市場価値を決めず、複数の経路で確かめます。"
+          ],
+          "en": [
+            "Finally, place every score side by side and compare offers by their total. Deciding on one striking strength alone hides the weaknesses that will matter after you join.",
+            "Choose one improvement to act on this week and set a date to review the result. Test through multiple routes, and never let one channel define your whole market value or the value of the offer in front of you."
+          ]
+        }
       ]
     },
     "freelance-rate-increase-proof": {
@@ -1345,6 +1427,88 @@
           "値上げ条件を決める",
           "Set evidence-based increase triggers"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "単価の希望額だけでは、発注者は判断できません。直近の案件を時系列に並べ、着手前と完了時の状態を分けてください。",
+            "成果は数字と期間で残して初めて証拠になります。自己評価と客観的な記録は混ぜず、関係者に説明できる事実だけを残してください。"
+          ],
+          "en": [
+            "A desired rate alone gives a client nothing concrete to judge in a negotiation. List recent engagements in order and separate the starting conditions from the observable end state for each one you present.",
+            "Outcomes become credible evidence only when numbers and timeframes are attached to them consistently. Keep self-assessment apart from objective records, and retain only facts you can explain clearly to stakeholders without exaggeration."
+          ]
+        },
+        {
+          "ja": [
+            "再依頼は、顧客がリスクを低いと判断した証しです。いつ、どの範囲で、なぜ続けて頼まれたのかを記録してください。",
+            "その際は判断の所在も添えてください。誰が方針を決め、どの選択を自分が引き受けたのかで、再依頼の重みは変わります。"
+          ],
+          "en": [
+            "Repeat business shows that a client judged the risk of hiring you to be low. Record when it happened, what scope it covered, and why the client chose to continue working with you.",
+            "Add decision ownership to that record as well, because it strengthens the proof considerably. Who chose the direction and which trade-offs you personally owned will change how much weight the repeat order carries."
+          ]
+        },
+        {
+          "ja": [
+            "紹介は、自分で語る実績よりも強く伝わります。誰から、どの成果を見て紹介されたのかを、そのまま残してください。",
+            "数字を出すときは母数と比較対象、担当範囲も添えてください。変化が自分の行動にどこまで結び付くのかを説明できます。"
+          ],
+          "en": [
+            "A referral speaks more strongly than any claim you make about yourself in marketing. Preserve who introduced you, which result they had actually seen, and what problem they expected you to solve.",
+            "When you cite numbers, attach the denominator, the comparison point, and your scope of responsibility. That context lets you explain, without overstating it, how far the change genuinely connects to your own actions."
+          ]
+        },
+        {
+          "ja": [
+            "何でもできますという訴求は、単価を押し上げません。繰り返し成果が出た領域に絞るほど、代替しにくさが見えてきます。",
+            "ただし再現には条件があります。予算や権限、チーム規模を明示してから、別の現場でも応用できる範囲を示してください。"
+          ],
+          "en": [
+            "Claiming you can handle almost anything rarely supports a higher rate in serious negotiations. Narrowing to the specific area where your results repeat makes your scarcity and lack of easy substitutes much clearer.",
+            "Results still depend on conditions, so state them openly before claiming transferability to another setting. Budget, authority, team size, and decision speed shape outcomes, and honest boundaries make the evidence more credible."
+          ]
+        },
+        {
+          "ja": [
+            "難しい案件を担った事実は、単価の根拠になります。制約の強さや関係者の多さなど、難しさの中身を具体的に残してください。",
+            "相手の評価軸に合わせて提示することも大切です。発注者が解きたい課題に対応する証拠を、先に示してください。"
+          ],
+          "en": [
+            "Handling a difficult engagement is direct support for a higher rate in any negotiation. Record what made it hard, including tight constraints, many stakeholders, short deadlines, or conflicting requirements you navigated carefully.",
+            "Present that proof against the buyer's own evaluation criteria first, not your preferred story. Extract the real problem from the brief or conversation, and lead with evidence that answers that problem directly."
+          ]
+        },
+        {
+          "ja": [
+            "責任範囲が曖昧なままでは、高い単価は説明できません。担当した仕事と判断した内容を分け、引き受けた範囲を明示してください。",
+            "小さな市場テストで確かめる方法もあります。提案先や条件を少し変え、反応の差を記録しながら範囲の伝え方を磨いてください。"
+          ],
+          "en": [
+            "A vague scope cannot justify a premium rate, however strong your underlying skills may be. Separate the work you personally owned from the decisions you made, and state the ownership you accepted explicitly.",
+            "Test that wording through small market experiments before relying on it in larger negotiations. Vary the client and the terms slightly, record how responses differ, and refine how you describe ownership."
+          ]
+        },
+        {
+          "ja": [
+            "発注者は、他の候補や内製との比較で単価を見ます。自分を選ぶことで避けられる手戻りや遅れを、事実で示してください。",
+            "守秘義務がある場合は固有名詞や機密の数値を伏せてください。課題の構造と自分の役割なら、機密を守りながら比較できます。"
+          ],
+          "en": [
+            "Clients judge your rate against other freelancers, agencies, and in-house options available to them. Show, with verifiable facts, the rework, delay, or delivery risk they avoid by choosing you over those alternatives.",
+            "Where confidentiality applies, remove client names and sensitive figures before sharing any supporting material. The problem structure and your specific role still allow a fair comparison without breaching contractual duties or trust."
+          ]
+        },
+        {
+          "ja": [
+            "値上げは、気分ではなく条件で決めてください。再依頼や紹介、難易度の高い実績がそろった時点を、目安として先に定めてください。",
+            "今週実行する改善を一つ決め、結果を確認する日も決めてください。反応がなければ前提を見直し、次の商談に学びを反映してください。"
+          ],
+          "en": [
+            "Set the conditions for an increase in advance, not by mood or passing frustration. Define clear triggers such as repeat orders, documented referrals, and proven success on harder engagements before you negotiate.",
+            "Choose one improvement to test this week and set a firm date to review it. If the response does not improve, revise the underlying assumption and carry that lesson into negotiations."
+          ]
+        }
       ]
     },
     "career-narrative-role-transition": {
@@ -1385,6 +1549,88 @@
           "面談反応で更新する",
           "Refine the story from interview feedback"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "肩書きは、前職の社内での呼び名にすぎません。採用側が知りたいのは、その肩書きの下で何を担い、何をどう変えたのかです。",
+            "直近の案件を時系列に並べ、着手前の状態と完了時の状態を分けてください。自己評価と客観的な記録は決して混ぜないでください。"
+          ],
+          "en": [
+            "A title is only an internal label from your previous employer. Hiring managers want to know what you owned under that title, which decisions you made, and what visibly changed as a result.",
+            "List a recent assignment in chronological order, separating its starting conditions from its final state. Keep self-assessment apart from objective records, because mixing the two makes both accounts harder for outsiders to trust."
+          ]
+        },
+        {
+          "ja": [
+            "移転できる経験は、担当した仕事の量ではなく判断の中身に宿ります。誰が方針を決め、誰が実行したのかを分けてください。",
+            "会議に参加した事実と、対立する選択肢から方針を選んだ実績は別物です。自分が引き受けた判断と責任だけを残してください。"
+          ],
+          "en": [
+            "Transferable experience lives in the substance of your decisions, not in the volume of work you handled. Separate clearly who chose the direction, who executed it, and which part you personally owned.",
+            "Attending a meeting is not the same as choosing a course of action. Record the moments when you selected one option over competing alternatives, accepted the trade-offs involved, and carried the consequences through to completion."
+          ]
+        },
+        {
+          "ja": [
+            "判断の経験は、数字の読み方ひとつで説得力が変わります。売上や期間の数字だけを切り出しても、貢献の大きさは伝わりません。",
+            "数字には母数と比較対象、担当範囲を必ず添えてください。変化が自分の行動にどこまで結び付くのかも、誇張なく説明してください。"
+          ],
+          "en": [
+            "Decision experience becomes persuasive only when numbers are read with care and in context. A revenue figure or a timeframe on its own tells buyers almost nothing about the size of your contribution.",
+            "Attach a denominator, a comparison point, and your scope of responsibility to every number you cite. Then explain, without exaggeration, how far the observed change actually connects to your own actions and choices."
+          ]
+        },
+        {
+          "ja": [
+            "成果は、次の職種へそのまま持ち込めるとは限りません。別の組織でも再現できるかどうかが、翻訳の成否を分けます。",
+            "予算や権限、チーム規模、意思決定の速度など、結果を左右した条件を先に示してください。そのうえで応用できる範囲を語ってください。"
+          ],
+          "en": [
+            "An outcome does not automatically travel into a different role unchanged. What decides the translation is whether the same result could plausibly be repeated inside another organization, under different everyday conditions.",
+            "State the conditions that shaped the result before claiming transferability: budget, authority, team size, and decision speed. Once those dependencies are visible, you can describe the applicable range honestly and with greater credibility."
+          ]
+        },
+        {
+          "ja": [
+            "不足している経験は、隠しても面談の途中で表れてしまいます。先に自分から認める方が、残りの証拠への信頼は高まります。",
+            "採用側が解きたい課題を、求人票と面談から丁寧に読み取ってください。話したい経験の羅列より、相手の課題に合う根拠を優先してください。"
+          ],
+          "en": [
+            "A gap in experience will surface during interviews whether you name it or not. Acknowledging it early and plainly tends to raise, rather than lower, the credibility of the evidence you present elsewhere.",
+            "Read the hiring side's actual problem from the job description and the interview conversation. Prioritize evidence that answers that problem, instead of listing every experience you happen to want to talk about."
+          ]
+        },
+        {
+          "ja": [
+            "不足は、大きな挑戦ではなく小さな実験で補うことができます。一度の不採用や無回答を、能力そのものへの結論にしないでください。",
+            "応募先と提案内容を少しずつ変え、反応の差を記録してください。差が生まれた要因を、条件と表現の両面から検証してください。"
+          ],
+          "en": [
+            "Gaps are best closed through small experiments, not through one attempt to prove everything at once. Treat a single rejection or a silent response as one observation, never as a verdict on capability.",
+            "Vary the target role and the evidence you present in small steps, then record how responses differ. Examine whether each difference came from the conditions offered or from the way you framed your experience."
+          ]
+        },
+        {
+          "ja": [
+            "同じ経験でも、応募先ごとに最初に示すべき証拠は変わります。相手の課題に近い実績から順に、並べ替えてください。",
+            "顧客名や非公開の数値は伏せても構いません。課題の構造と自分の役割は残し、成果物を開示する前に守秘義務を確認してください。"
+          ],
+          "en": [
+            "The same experience should not be presented in the same order to every target. Reorder your evidence for each application, leading with the work that sits closest to the problem that particular buyer faces.",
+            "Client names and non-public figures can stay hidden without weakening your story at all. Keep the problem structure and your specific contribution visible, and check your contractual confidentiality duties before sharing any supporting artifacts."
+          ]
+        },
+        {
+          "ja": [
+            "ストーリーは、面談の反応を受けて磨かれていきます。どの説明で相手が反応したのかを、面談のたびに記録してください。",
+            "今週実行する改善を一つだけ決め、結果を確認する日も決めてください。反応が得られなければ前提を見直し、次の応募に反映してください。"
+          ],
+          "en": [
+            "Your story improves through interview feedback, not through private polishing alone. After each conversation, record which explanations drew interest, which questions exposed doubt, and which evidence the other side asked to see again.",
+            "Choose one improvement to test this week and set a date to review the result. If the response does not improve, revise the underlying assumption rather than repeating the same application unchanged."
+          ]
+        }
       ]
     },
     "consulting-renewal-evidence": {
@@ -1425,6 +1671,88 @@
           "更新後の評価方法を決める",
           "Define post-renewal measurement"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "前期の成果は、作業量の一覧では伝わりません。直近の案件を時系列に並べ、着手前の状態と完了時の状態を分けて示してください。",
+            "自己評価と客観的な記録は混ぜないでください。関係者に説明できる成果だけを残すことが、更新交渉の出発点になります。"
+          ],
+          "en": [
+            "Prior-term value is not proven by listing activity volume. Arrange recent work in order, and separate the starting conditions from the final state so the client can see what actually changed during the term, with care.",
+            "Keep self-assessment apart from objective records throughout. Retain only outcomes you can explain clearly to stakeholders, because that disciplined baseline becomes the starting point for a credible renewal discussion."
+          ]
+        },
+        {
+          "ja": [
+            "作った成果物ではなく、実際に使われた成果物が証拠になります。どの資料が、どの場面で使われたのかを確認してください。",
+            "あわせて判断の所在も整理してください。会議への参加と、対立する選択肢から方針を選んだ実績は、明確に分けて示してください。"
+          ],
+          "en": [
+            "A deliverable becomes evidence only when someone actually used it. Check which materials were adopted, in which situations, and for what decisions, rather than counting everything you produced during the engagement.",
+            "Clarify decision ownership alongside that review. Attending a meeting is different from choosing a direction among competing options, and separating the two makes your real contribution much easier to evaluate."
+          ]
+        },
+        {
+          "ja": [
+            "継続課題は、前期に残った未解決の問題から確認してください。数字を示す場合は、母数と比較対象、担当範囲を必ず添えてください。",
+            "成果を誇張せず、変化が自分の行動にどこまで結び付くのかを説明してください。残る課題こそ、継続する理由になります。"
+          ],
+          "en": [
+            "Confirm continuing needs from the business problems that remain unresolved. When you cite numbers, always attach the denominator, the comparison point, and your scope of responsibility so the figures stay properly grounded at renewal time.",
+            "Do not overstate the results in this process. Explain how far each change connects to your own actions, because the needs that remain are precisely what justify continuing the engagement further."
+          ]
+        },
+        {
+          "ja": [
+            "役割が前期の途中で広がった場合は、その変化自体を示してください。当初の担当と現在の担当を並べると、価値の伸びが見えてきます。",
+            "ただし再現には条件があります。予算や権限、チーム規模、意思決定の速度を明示し、次期にも活かせる範囲を伝えてください。"
+          ],
+          "en": [
+            "If your role expanded during the term, show that evolution directly. Placing the original assignment beside the current one makes the growth in responsibility and expected value immediately visible to the client.",
+            "Results still depend on conditions, so state them honestly. Budget, authority, team size, and decision speed all shaped the outcome, and naming them clarifies what can be repeated next term."
+          ]
+        },
+        {
+          "ja": [
+            "契約範囲外の無償対応は、棚卸しして可視化してください。善意で続けてきた対応ほど、範囲と負荷が見えにくくなります。",
+            "そのうえで、顧客が解きたい課題に照らして整理してください。話したい実績の羅列ではなく、相手の課題に対応する根拠が優先です。"
+          ],
+          "en": [
+            "List the extra work you handled without charge, outside the agreed scope. Support provided in good faith is especially easy to overlook, so its range and workload need to become visible.",
+            "Then organize that inventory around the problem the client wants solved. Evidence answering the buyer's actual need takes priority over a long list of everything you happen to want to mention in the renewal discussion."
+          ]
+        },
+        {
+          "ja": [
+            "次期は、誰が何を決めるのかを先に明確にしてください。判断権が曖昧なままでは、成果も責任もぼやけてしまいます。",
+            "小さく試す姿勢も有効です。一つの反応だけで結論を出さず、提案の条件と表現を変えながら、反応の差を記録してください。"
+          ],
+          "en": [
+            "For the next term, clarify in advance who decides what. When decision rights stay vague, both the expected outcomes and the responsibility for reaching them quickly become blurred for everyone involved.",
+            "Small tests also help refine the proposal. Do not treat one response as a verdict; vary the conditions and wording, record how reactions differ, and use that pattern to adjust."
+          ]
+        },
+        {
+          "ja": [
+            "契約範囲は、前期の実績をもとに再設計してください。続ける業務と外す業務を分け、成果物の境界をはっきりさせてください。",
+            "守秘にも配慮してください。顧客名や機密の数値は伏せても、課題の構造と自分の役割は、証拠として十分に伝えられます。"
+          ],
+          "en": [
+            "Redesign the scope using what the prior term actually proved. Separate work to continue from work to drop, and make the boundaries around deliverables and ownership explicit in the renewed agreement from the start.",
+            "Respect confidentiality while doing so carefully. Even with client names and sensitive figures removed, the problem structure and your specific role can still provide strong, credible evidence for renewal."
+          ]
+        },
+        {
+          "ja": [
+            "更新後の評価方法は、契約前に決めてください。何を、いつ、どの記録で確認するのかを合意しておくと、次回の更新も楽になります。",
+            "改善は一つずつ試してください。確認する日を決め、反応が得られなければ前提を見直すことが、再現性を高める近道です。"
+          ],
+          "en": [
+            "Define how success will be measured before the renewed term begins. Agreeing what to review, when, and from which records makes the next renewal conversation far easier to prepare and conduct.",
+            "Test improvements one at a time in practice. Set a review date, and if the response does not improve, revise the underlying assumption rather than repeating exactly the same approach again over the following term."
+          ]
+        }
       ]
     },
     "midcareer-risk-budget": {
@@ -1465,6 +1793,88 @@
           "定期的に前提を更新する",
           "Refresh assumptions regularly"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "転職では、失うものが見えないまま迷いが大きくなります。まず年収、肩書き、権限、安定といった失えるものを、一つの表に書き出してください。",
+            "直近の案件では、着手前の状態と完了時の状態を分けて残してください。自己評価と客観的な記録を混ぜないことが、損失を正しく数える出発点です。"
+          ],
+          "en": [
+            "Uncertainty grows when you cannot see what a move could cost you. List what can be lost, including income, title, authority, and stability, in a single table before you compare any offers at all.",
+            "For a recent assignment, record the starting conditions and the final state separately. Keeping self-assessment apart from objective records is the starting point for counting your losses honestly and clearly from the beginning."
+          ]
+        },
+        {
+          "ja": [
+            "収入のリスクは、まとめて不安にせず分けてください。基本給の変動、賞与の不確実さ、試用期間の条件は、それぞれ性質が違います。",
+            "あわせて、誰が方針を決め、どの判断を自分が引き受けたのかも整理してください。会議への参加と、選択肢から方針を選んだ実績は別物です。"
+          ],
+          "en": [
+            "Do not treat income risk as one vague worry. Separate base salary changes, uncertain bonuses, and probationary terms, because each risk behaves differently and needs a different response from you in practice.",
+            "Also clarify who chose the direction, who executed it, and which decisions you personally owned. Attending a meeting is not ownership; choosing between competing options and accepting the consequences is what counts."
+          ]
+        },
+        {
+          "ja": [
+            "役割の縮小は、肩書きだけでは測れません。裁量の幅、扱う金額や人数、意思決定への関与がどれだけ減るのかを見てください。",
+            "数字には母数と比較対象、担当範囲を添えてください。成果を盛らず、変化が自分の行動にどこまで結び付くのかを説明できる形が理想です。"
+          ],
+          "en": [
+            "A narrower role cannot be judged by title alone. Look at how much discretion, budget, headcount, and involvement in decisions you would actually give up in the new position you are considering.",
+            "Attach a denominator, a comparison point, and your scope of responsibility to every number. Explain how far each change connects to your own actions, without overstating your personal contribution to the result."
+          ]
+        },
+        {
+          "ja": [
+            "空白期間は、起きてから慌てるものではありません。活動期間と無収入の期間を、あらかじめ複数パターンで置いてください。",
+            "成果の再現にも条件があります。予算や権限、チーム規模、意思決定の速度が違えば結果も変わります。その前提を先に明示してください。"
+          ],
+          "en": [
+            "Downtime should be planned, not discovered in panic. Model several patterns for your search period and the months without income before you decide to move at all in the first place.",
+            "Results also depend on conditions that may not travel with you. Budget, authority, team size, and decision speed all shape outcomes, so state those dependencies before claiming transferability to a new setting."
+          ]
+        },
+        {
+          "ja": [
+            "新しい仕事には、必ず学習コストがかかります。業務知識、道具、人間関係を覚え直す時間と費用を、予算に入れてください。",
+            "相手が解きたい課題は、求人票や面談から読み取ってください。話したい経験の羅列より、相手の課題に応える根拠が先です。"
+          ],
+          "en": [
+            "Every new role carries a learning cost that belongs in the budget. Include the time and expense of rebuilding domain knowledge, tools, and working relationships from the start of the move.",
+            "Read the buyer's actual problem from job descriptions and interviews first. Evidence that answers that problem matters far more than a long list of experiences you simply want to discuss with them."
+          ]
+        },
+        {
+          "ja": [
+            "撤退条件は、動き出す前に決めてください。期限や反応の基準がないと、消耗しても引き返せなくなります。",
+            "一度の不採用や無回答は、結論ではありません。応募先と提案を変えて反応を記録し、差が生まれた要因を確かめてください。"
+          ],
+          "en": [
+            "Set your exit conditions before you start moving. Without a deadline and clear response criteria, you can keep spending energy long after the search has stopped working for you at all.",
+            "Treat one rejection or one silence as a single observation, not a verdict. Vary the target and the evidence you present, record the responses, and examine what actually changed between the attempts."
+          ]
+        },
+        {
+          "ja": [
+            "候補先は、一つずつではなく並べて比べてください。収入、役割、空白期間、学習コストを同じ表で見ると、違いがはっきりします。",
+            "共有する実績は守秘に配慮してください。顧客名や機密の数値は伏せても、課題の構造と自分の役割なら説明できます。"
+          ],
+          "en": [
+            "Compare your options side by side, not one at a time. The differences become clear when income, role scope, downtime, and learning costs sit in the same table for every option.",
+            "Handle evidence with confidentiality in mind at all times. Remove client names and sensitive figures, while still explaining the problem structure, your role, and the decisions you owned in the work."
+          ]
+        },
+        {
+          "ja": [
+            "前提は、置いたままでは古くなります。求人の反応や市場の動きに合わせて、予算の数字を定期的に更新してください。",
+            "今週実行する改善を一つ決め、確認する日も決めてください。一つの経路の反応だけで、市場価値の全体を決めないことが大切です。"
+          ],
+          "en": [
+            "Assumptions go stale if you leave them untouched. Refresh the numbers in your budget regularly as market responses, role inventory, and your own situation continue to change over the coming months.",
+            "Choose one improvement to test this week and set a date to review it. Never let one channel define your total market value; test through several routes instead of relying on one."
+          ]
+        }
       ]
     },
     "ai-delegation-accountability": {
@@ -1505,6 +1915,88 @@
           "役割記述を更新する",
           "Update the role description"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "AIに任せる前に、作業を工程ごとに分解します。担当した仕事、判断した内容、関係者、制約、結果を並べると、任せてよい部分が見えてきます。",
+            "直近の案件を時系列に並べ、着手前の状態と完了時の状態を分けてください。自己評価と客観的な記録は混ぜないことが出発点です。"
+          ],
+          "en": [
+            "Before delegating to AI, break the work into its separate steps. List what you owned, what decisions you made, which stakeholders were involved, what constraints applied, and what ultimately changed in the process.",
+            "Take a recent assignment and record its starting conditions and observable end state in chronological order. Keep personal impressions separate from records, because a reviewer can only judge evidence that stands independently. That separation is the starting point."
+          ]
+        },
+        {
+          "ja": [
+            "失敗の影響は、作業ごとに大きく異なります。誰が方針を決め、誰が実行し、どの判断を自分が引き受けたのかを先に整理します。",
+            "会議への参加と、対立する選択肢から方針を選んだ実績は分けてください。影響の大きさが、承認の重さを決める材料になります。"
+          ],
+          "en": [
+            "Failure does not carry the same weight in every task. Clarify in advance who chose the direction, who executed it, and which trade-offs a named person personally accepted and owned.",
+            "Separate attending a meeting from resolving competing options and choosing a direction. The size of the possible impact becomes the practical basis for deciding how heavy the approval should be. That distinction matters in every review."
+          ]
+        },
+        {
+          "ja": [
+            "承認点は、流れの中に意図的に残します。数字だけを切り出さず、母数と比較対象、担当範囲を添えて判断できる形にします。",
+            "成果を誇張せず、変化が自分の行動にどこまで結び付くのかを説明できるようにします。それが承認する側の迷いを減らします。"
+          ],
+          "en": [
+            "Keep approval points deliberately inside the workflow, rather than adding them afterward. Present numbers with a denominator, a comparison point, and your scope of responsibility, so reviewers can judge them properly.",
+            "Do not overstate a result, and be ready to explain how far the change connects to your own actions. That clarity reduces hesitation for the person who has to approve. Approval then becomes a real checkpoint."
+          ]
+        },
+        {
+          "ja": [
+            "例外は、起きてから考えるものではありません。同じ成果が別の条件でも出るとは限らない前提で、対応の手順を先に定義します。",
+            "予算や権限、チーム規模、意思決定の速度など、結果を左右した条件を明示してください。条件が見えれば、例外の境界も引けます。"
+          ],
+          "en": [
+            "Exceptions are not something to invent after they happen. Define the handling procedure in advance, on the assumption that the same result may not appear under different conditions at all.",
+            "State the conditions that shaped the outcome, including budget, authority, team size, and decision speed. Once those conditions are visible, you can draw a clear boundary for exceptions too. Planning ahead saves improvisation later on."
+          ]
+        },
+        {
+          "ja": [
+            "根拠確認は、相手の評価軸に合わせて設計します。採用側や発注側が解きたい課題を読み取り、対応する根拠を優先して示します。",
+            "話したい経験の羅列は後回しで構いません。課題に合う証拠を先に置くことで、確認する側の判断は速く、正確になります。"
+          ],
+          "en": [
+            "Design evidence verification around the reviewer's criteria, not your own preferences. Extract the actual problem a hiring manager or client wants solved, and present the evidence that answers it first.",
+            "Listing every experience you want to discuss can wait. Putting problem-matched evidence first helps the reviewer reach a faster, more accurate judgment, and keeps the check focused on what matters. Focus beats volume in verification."
+          ]
+        },
+        {
+          "ja": [
+            "止める条件は、運用を始める前に決めておきます。小さなテストで反応を見て、どの状態になったら止めるのかを先に言語化します。",
+            "一度の結果だけで結論は出しません。条件を変えて記録を重ね、差が生まれた要因を検証してから、停止の基準を更新します。"
+          ],
+          "en": [
+            "Decide stop conditions before the work begins, not after trouble appears. Use small tests to observe responses, and state in advance which state of affairs means the work stops.",
+            "Do not turn one result into a final conclusion. Vary the conditions, keep records, and examine what caused the differences before you revise the threshold for stopping the work. Clear thresholds prevent delayed, disputed decisions."
+          ]
+        },
+        {
+          "ja": [
+            "責任者は、名前で明確にします。顧客名や非公開の数値は伏せても、課題の構造と自分の役割は説明できる形で残します。",
+            "第三者に開示できる成果物を選び、契約上の守秘義務を先に確認してください。責任の所在と守秘の境界はセットで示します。"
+          ],
+          "en": [
+            "Name the accountable owner explicitly, rather than leaving ownership with the team in general. Remove client names and sensitive figures, but preserve the problem structure and your specific role.",
+            "Choose artifacts that can be shared with third parties, and check contractual confidentiality duties before sharing anything. Ownership and the confidentiality boundary should always be presented together as one set. Ambiguity here helps no one involved."
+          ]
+        },
+        {
+          "ja": [
+            "役割記述は、検討だけで終わらせずに更新します。今週実行する改善を一つ決め、結果を確認する日もあわせて決めます。",
+            "反応が得られなければ前提を見直してください。学びを次の応募や商談に反映させることで、記述は生きた記録になります。"
+          ],
+          "en": [
+            "Update the role description instead of leaving it as a plan on paper. Choose one improvement to carry out this week, and set the date for reviewing its result too.",
+            "If the response does not improve, revise the underlying assumption rather than repeating the same approach. Feeding what you learned into the next application keeps the description alive. A living record guides the next step."
+          ]
+        }
       ]
     },
     "resume-decision-log": {
