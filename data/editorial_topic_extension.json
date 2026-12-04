@@ -169,82 +169,82 @@
       "section_copy": [
         {
           "ja": [
-            "「要件定義を担当」「システム導入を支援」のような業務名だけでは、どの範囲を任されたのかが伝わりません。案件を、着手前の問題、選択肢の比較、自分が決めた事項、実施内容、確認できた結果に分けてください。例えば受発注業務の改善なら、入力担当だったのか、例外処理のルールを決めたのか、部門間の合意を取り付けたのかで示す能力が違います。",
-            "実際の書き換えでは、まず職務経歴書の箇条書き一件に対して「自分がいなければ誰が何を判断したか」と問い直します。会議への参加を決裁権と混同せず、提案・承認・実行のどこを担ったかを動詞で記録します。人名や社名を伏せても、対象業務、関係部署、依頼された範囲は記述できます。採用側が確認したくなる担当境界を一文目に置くのが出発点です。"
+            "「要件定義を担当」だけでは範囲は伝わりません。着手前の問題、選択肢、自分の決定、実施、確認できた結果に分けます。",
+            "箇条書きごとに「自分がいなければ誰が判断したか」を問い、提案・承認・実行のどこを担ったかを示します。会議参加と決裁権は混同しません。"
           ],
           "en": [
-            "A responsibility label such as ‘supported implementation’ hides the work a hiring manager needs to evaluate. Separate the assignment into its initial problem, competing options, decisions you owned, execution, and observable outcome. In an order-processing improvement project, entering data, choosing how exceptions are handled, and negotiating a rule across departments are different contributions. Treat them as different claims rather than folding them into one impressive-sounding project name. The purpose is to make the actual boundary of your role visible to someone who did not attend the project meetings.",
-            "Take one existing resume bullet and ask what another person would have had to decide if you had been absent. Mark each action as proposed, approved, executed, or measured. Attendance at a steering meeting does not establish decision authority; approval records or a documented recommendation may establish your part more clearly. You can omit company names while retaining the workflow, number of participating teams where disclosable, and scope of the assignment. Put the role boundary before the list of tools: a reader should know what you personally did before learning which software was used."
+            "A label such as 'supported implementation' hides the scope you were trusted with. Break the assignment into the initial problem, the options compared, the decisions you owned, the execution, and the observable outcome for the reader.",
+            "For each bullet, ask who would have decided what if you had been absent. Mark whether you proposed, approved, or executed, and do not confuse attending a meeting with holding decision authority."
           ]
         },
         {
           "ja": [
-            "「効率化した」を「何が、いつから、どの条件で変わったか」に直します。たとえば月末処理の遅延が常態化していた部署で、例外の受付時刻を決め、引継ぎ表を統一した結果、締め後の差戻しが減ったのであれば、対策と観測結果を一文でつなぎます。改善前後の実測がなければ「削減率」を創作せず、処理手順の統一や責任者の明確化という検証可能な変化を書くべきです。",
-            "書き換えの型は「対象の問題→自分の対応→確認した変化→測定条件」です。「遅延を改善」は結果が不明、「納期を50％短縮」は測定根拠が不明なら避けます。例えば「月次決算の差戻し原因を分類し、部門横断のチェック表を導入。導入後3回の締めで差戻し件数を記録」とすると、効果がまだ確定していない場合も調査設計まで含めて説明できます。"
+            "「効率化しました」は、何がいつどう変わったかに直します。実測がなければ数字は創作せず、手順の統一や責任者の明確化など検証できる変化を書きます。",
+            "型は「問題→対応→確認した変化→測定条件」です。根拠のない数字は避け、記録した期間まで含めます。"
           ],
           "en": [
-            "Replace ‘improved efficiency’ with a statement of what changed, when, and under which conditions. Suppose month-end processing was repeatedly delayed and you introduced a cut-off time for exceptions and a common handover sheet. The defensible claim is the specific intervention and what was observed afterwards, not an invented percentage of time saved. If before-and-after measurements do not exist, describe the verified process change, such as one agreed exception route or an assigned owner, and state that the impact was not quantified.",
-            "Draft a bullet in four parts: initial problem, your intervention, observed change, and measurement boundary. ‘Reduced delays’ leaves the comparison unclear; ‘cut processing time by 50 percent’ is worse if no reliable baseline was captured. A more careful example is: ‘Classified return causes in month-end close, introduced a cross-functional checklist, and tracked returns for three subsequent closing cycles.’ You can later add the measured result if the underlying log survives review. Keep a separate note showing the dates and source of every number you choose to publish."
+            "Replace 'improved efficiency' with what changed, when, and under which conditions. Without before-and-after measurements, do not invent a saving rate; describe a verifiable change, such as unified procedures or a named owner.",
+            "Use four parts: the problem, your intervention, the observed change, and the measurement boundary. Avoid figures with no baseline, and include how long the result was tracked so the claim remains checkable by a skeptical reader."
           ]
         },
         {
           "ja": [
-            "大きなプロジェクトの成果を、そのまま個人の成果として書かないことが重要です。全社売上が伸びた案件で自分が担当したのが顧客データの統合作業なら、売上増を「自分が達成」とは記さず、どの判断材料を整備し、誰の意思決定を可能にしたかに分解します。チームの成果と自分の寄与を二段階で書けば、過小評価を避けながら誇張も防げます。",
-            "面談で「それはあなた以外でもできたのでは」と聞かれたら、担当範囲の説明だけでなく、代替案を比較した根拠を示します。たとえばデータ移行の順序を決めたなら、停止許容時間、現場の入力負荷、欠損値の扱いをどう比べたかを話します。成功した結果だけでなく、他部署が決めた事項と自身が関与しなかった事項も明確にすると証言の信頼性が増します。"
+            "大きな成果を個人の成果にはしません。売上が伸びた案件でも、自分が整えた判断材料と、誰の意思決定を可能にしたかを分けて書きます。",
+            "代替可能性を聞かれたら、代替案を比べた根拠を示します。関与しなかった事項も明示しますと信頼性は高まります。"
           ],
           "en": [
-            "Do not attribute the outcome of a large team or entire company to yourself. If revenue rose during an enterprise transformation but your contribution was consolidating customer records, name the records you reconciled, the decisions they supported, and who made the commercial decisions. A two-level description works better: first state the team-level outcome with a clear attribution, then identify your own contribution. This avoids both inflating your role and hiding meaningful work because the ultimate financial result belonged to another function.",
-            "Prepare for the question, ‘What did you do that would not otherwise have happened?’ If you chose a data-migration sequence, explain the trade-off among acceptable downtime, field-level missing data, and the workload imposed on frontline staff. Point to a design note, issue log, or signed-off option analysis where available. Say which decisions were made by the sponsor or another team and which you influenced but did not own. That boundary makes the story more credible than a generic claim that you led the whole transformation."
+            "Do not claim a large project's outcome as your own. Even if company revenue rose, separate the decision material you prepared from the commercial decisions that other people made with it.",
+            "If asked whether anyone else could have done it, show how you compared alternatives. Naming what other teams decided, and what you did not touch, makes your account more credible."
           ]
         },
         {
           "ja": [
-            "売上や削減時間を公表できない案件でも、成果の検証を諦める必要はありません。承認待ちの案件数、手戻りの発生箇所、問い合わせの分類数、月次締めに必要な確認工程など、業務の仕組みを示す代替指標を探します。ただし「資料を10本作成」は活動量であり、「差戻し理由が特定できるようになった」は業務上の変化です。活動量を成果と呼ばない区別が必要です。",
-            "代替指標は対象期間と測定方法を添えて使います。例えば「問い合わせを減らした」ではなく、「受付票の分類欄を統一し、翌月から問い合わせ内容を部署別に集計可能にした」と書けば、まだ問い合わせ件数が減っていなくても成果を正確に表せます。面談で数字の公開可否を聞かれた場合は、守秘義務に抵触しない範囲の割合や仕組みの改善を選び、未測定の効果は推測として分けてください。"
+            "売上を公表できない案件でも検証は諦めません。承認待ち件数、手戻りの箇所、問い合わせ分類など、仕組みを示す代替指標を探します。",
+            "資料の作成数は活動量で、成果ではありません。分類を統一し集計可能にした変化として書き、期間と方法を添えます。"
           ],
           "en": [
-            "When revenue and savings are confidential, look for a proxy that describes a verifiable operational change. Candidate measures include unresolved approval requests, categories of customer queries, places where work was returned for correction, or checkpoints required for closing. The number of slides produced is an activity count, not evidence that the work improved. A better claim describes a new capability, such as making return reasons traceable by department, and explains who used the information.",
-            "Give each proxy a time window, denominator, and collection method. Instead of claiming that you reduced incoming queries without an actual count, write that you standardized intake categories and enabled a monthly breakdown by service team. You can then separate the implementation result from a later outcome that someone may measure. If asked to disclose restricted figures in an interview, provide an approved range or describe the mechanism without revealing client data. An unmeasured improvement should remain a hypothesis, even when the proposed process looks sensible."
+            "Confidential revenue or time savings do not end verification. Look for proxies that show the mechanism: pending approvals, points where work returned for correction, or categories used to classify incoming queries from users.",
+            "Producing documents is activity, not an outcome. Write the operational change instead, such as standardized categories that made monthly breakdowns possible, and attach the period and method behind every proxy."
           ]
         },
         {
           "ja": [
-            "難しい案件を「大規模だった」とだけ書いても、評価軸にはなりません。複雑性を生んだ条件を分解します。例えば拠点ごとに業務ルールが異なり、停止できない基幹システムを切り替えた案件なら、例外ルールの数、承認者の多さ、移行可能な時間帯、利用者への影響といった制約が重要です。同じ予算規模でも、調整対象と失敗時の影響が違えば必要な能力は変わります。",
-            "職務経歴書には、複雑性を二つか三つに絞って示します。「複数部署を調整」より「物流・営業・経理で異なる締め時刻を確認し、どの部門の運用も止めない共通期限を合意」と書く方が、具体的な判断が伝わります。誇張された人数や予算を足すより、制約下で選んだ代替案と、採用しなかった案の理由を一つ残してください。"
+            "「大規模でした」だけでは評価軸になりません。ルールの違い、止められない基幹システム、承認者の多さなど複雑さの条件を分解します。",
+            "複雑性は二つか三つに絞ります。誇張はせず、制約下で選んだ案と採用しなかった案の理由を残します。"
           ],
           "en": [
-            "‘Large and complex project’ is too vague to be assessed. Describe the conditions that made delivery difficult: different processes across sites, a core system that could not be taken offline, many approval owners, a narrow migration window, or a failure that would affect customer service. Projects with the same budget can require very different judgment if their operational constraints and the consequences of error differ. Complexity is evidence only when the reader understands what you had to reconcile.",
-            "Choose two or three constraints for the resume rather than supplying an inflated list of stakeholders. ‘Coordinated multiple departments’ becomes more informative when you explain that sales, logistics, and finance used different closing cut-offs and you negotiated one deadline that avoided interruption to each process. In the interview, describe one alternative that was rejected and the criterion used to reject it. The point is not to imply that difficult conditions guarantee excellence; it is to show how you reasoned within them."
+            "'Large and complex' gives a reader nothing to assess. Break down the conditions instead: differing rules across sites, a core system that could not stop, or many owners whose approval was required.",
+            "Keep complexity to two or three constraints. Rather than inflating headcounts or budgets, record one alternative you chose under constraint and one you rejected, together with the reason for rejecting it."
           ]
         },
         {
           "ja": [
-            "「方針を決めた」という一文は、誰から委任され、何を決められたのかが分からないと曖昧です。優先順位の提案と最終決裁は分け、予算・人員・納期・品質基準のうち自分が変更できた範囲を書きます。例えば新機能の導入順を判断した場合、顧客影響と技術負債を比較したのは自分でも、予算承認は経営会議だったかもしれません。この違いを正確に残します。",
-            "決定の証拠には、会議録の結論欄、承認済みの選択肢表、変更履歴、ステークホルダーへの合意メールなどを使えます。社外開示できない場合は、証拠そのものを持ち出さず、公開可能な抽象度で決定構造を説明します。「案を提出した」「判断基準を設計した」「最終承認を得た」のどこに責任があったかを職務経歴書と面談で一致させてください。"
+            "「方針を決めました」だけでは委任範囲は不明です。提案と最終決裁を分け、自分が変更できた範囲を書きます。",
+            "証拠は会議録や承認済みの選択肢表です。開示できない場合は持ち出さず、責任の所在を面談と一致させます。"
           ],
           "en": [
-            "A claim that you ‘set the direction’ needs a decision boundary. Separate recommending priorities from authorizing the final plan, and state which levers you could change: budget, staffing, schedule, service level, or acceptance criteria. You may have evaluated customer impact and technical debt when sequencing a release while the investment committee retained budget authority. This distinction does not diminish your contribution; it allows the reader to understand the judgment you actually exercised.",
-            "Look for a decision record, approved options table, change log, or meeting minutes identifying the recommendation and the approver. If those records cannot leave the employer, do not remove or forward them for an interview. Instead, describe the decision structure at an approved level of abstraction and explain what you would do differently with another set of constraints. Keep the verbs in the resume consistent with the evidence: ‘proposed,’ ‘defined criteria,’ ‘recommended,’ and ‘approved’ are not interchangeable."
+            "'I set the direction' is vague without a decision boundary. Separate recommending priorities from final approval, and state which levers you could actually change: budget, staffing, schedule, or quality criteria.",
+            "Decision records, approved option tables, and change logs can evidence that boundary. If they cannot be disclosed, describe the structure abstractly and keep your verbs consistent with your actual responsibility in that decision."
           ]
         },
         {
           "ja": [
-            "実績の証拠を残すことと、顧客の機密を持ち出すことは違います。社外秘の成果報告書や個人情報入りの画面を私物端末へ保存するのではなく、就業規則・契約上の守秘義務・公開可能範囲を確認してください。そのうえで、顧客が特定されない業務構造、課題の種類、自分の担当境界、一般化した対策を書きます。匿名化しても案件の組み合わせから特定される場合があります。",
-            "たとえば「大手A社の売上を何％改善」と書けない場合、「複数拠点の受注照合ルールを統一するプロジェクトで、例外処理手順の設計を担当」とする方法があります。公開可能な資格・登壇・一般公開資料は別途リンクを添えます。機密に当たるか判断できない情報は、本人の推測で公開せず、必要に応じて組織の所定の承認手続きで確認してください。"
+            "証拠を残すことと機密を持ち出すことは違います。私物端末への保存はせず、守秘義務と公開範囲を確認します。",
+            "特定されない業務構造、課題、担当境界、一般化した対策を書きます。不明な情報は承認手続きで確認します。"
           ],
           "en": [
-            "Evidence of work is not permission to remove confidential work products. Do not copy internal dashboards, customer files, sensitive screenshots, or protected presentation decks to a personal device merely to strengthen a portfolio. Review the confidentiality obligations in your contract and employer policies. Then describe the type of business problem, your role boundary, and an appropriately generalized intervention. Even a case with names removed can be identifiable through its combination of dates, industry, and project characteristics.",
-            "If you cannot disclose a customer or a commercial result, a careful alternative is: ‘Designed exception-handling rules for the reconciliation process in a multi-site order management project.’ Publicly released credentials, talks, or genuinely open-source artifacts can be linked separately. Do not claim that a percentage is safe simply because the company name is hidden. When the disclosure boundary is uncertain, use the organization’s approval process rather than deciding privately that anonymization is sufficient. The resume should show judgment without creating a new information-security risk."
+            "Keeping evidence is not permission to remove client secrets. Do not save internal reports or screens containing personal data on personal devices; check your confidentiality duties and the approved disclosure scope first.",
+            "Write the business structure, problem type, your role boundary, and a generalized intervention without identifying the client. Anonymized cases can still be identifiable, so use the approval process when unsure."
           ]
         },
         {
           "ja": [
-            "同じ職歴でも、応募先によって先頭に置く証拠は変わります。業務改善職なら改善前後の業務構造と再発防止、PM職なら意思決定とリスク管理、事業企画職なら選択肢比較と経営判断への貢献を先に示します。求人票にある職務名だけをなぞるのではなく、その職務で最初の90日に解くと期待される問題を読み取り、関連する実績を対応づけてください。",
-            "職務経歴書の原本は一つ保ち、応募先ごとに冒頭3件を並べ替えます。例えば同じ業務移行案件でも「部門別の差戻し削減に向けた手順設計」と「切替日の判断基準と停止条件の管理」は異なる訴求です。順序を変えても、数字・担当範囲・日付・承認者を改変してはいけません。応募後は、どの証拠に質問が集まったかを記録し、次の版の順序を検証してください。"
+            "応募先ごとに先頭の証拠は変えます。改善職は再発防止、PM職は意思決定とリスク、企画職は選択肢比較を、期待される問題に合わせて前に置きます。",
+            "原本は一つ保ち冒頭だけ並べ替えます。数字・範囲・日付・承認者は変えず、質問が集まった証拠を次版に生かします。"
           ],
           "en": [
-            "The same work history should not lead with the same evidence for every role. An operations-improvement vacancy may value the before-and-after workflow and recurrence controls; a project-management vacancy may prioritize decision gates and risk ownership; a strategy role may want evidence of option analysis and recommendations to executives. Read the role description for the problem the successful candidate will be expected to solve in the first ninety days, then select evidence that matches that problem.",
-            "Keep a single factual master resume and reorder the first three examples for each application. An order-system migration can support a process-design story about reducing returns or a program-delivery story about cutover criteria and stop conditions. Changing emphasis must not change the underlying dates, measurement boundaries, decision owners, or actual authority. After an interview, note which evidence prompted detailed questions and which was ignored. Use that feedback to improve the order of future versions, not to invent a different contribution."
+            "The same history should lead with different evidence for each target role. Match improvement work to recurrence prevention, project roles to decisions and risk, and planning roles to comparing options.",
+            "Keep one factual master and reorder the opening examples per application. Never alter figures, scope, dates, or approvers, and record which evidence drew questions to test the ordering in the next version."
           ]
         }
       ]
@@ -291,82 +291,82 @@
       "section_copy": [
         {
           "ja": [
-            "副業の目的を「月いくら増やすか」だけにすると、時間を切り売りする案件を選びやすくなります。先に、収入、取得したい意思決定経験、顧客接点、公開できる実績の四つを分けて優先順位を決めます。高報酬でも本業の延長作業だけなら、次の職種へ移るための証拠が増えない場合があります。一方、小規模でも要件整理から納品評価まで一貫して担える案件は、役割を広げる材料になります。",
-            "案件を受ける前に「終了後に、どの成果を誰へ示せるか」を具体的に書いてください。例えば月2回の分析支援なら、売上への貢献を約束する代わりに、毎回の問い、改善提案、採否の理由を合意済みの範囲で残せるか確認します。収入と学習のどちらを優先するかは生活条件で変わりますが、どちらの場合も作業時間と引き換えに残るものを事前に把握できます。"
+            "目的を月収だけにすると、時間を切り売りする案件を選びやすくなります。収入、意思決定経験、顧客接点、示せる実績に分け優先順位を決めます。",
+            "高報酬でも本業の延長では次の職種への証拠は増えません。受ける前にどの成果を誰へ示せるか確認します。"
           ],
           "en": [
-            "Side work is easy to evaluate only by monthly income, yet the highest immediate rate may purchase exactly the routine execution you already perform in your main job. Define separate goals for cash income, decision-making experience, direct exposure to customers, and evidence you can legitimately show to future employers or clients. A small assignment that gives you responsibility from scoping through acceptance may build an option that repetitive subcontracting does not. The useful comparison is what remains after the hours have been worked, not merely the invoice total.",
-            "Before accepting a project, write down what you will be able to demonstrate after delivery and who may verify it. For a twice-monthly analytics assignment, ask whether you can retain an approved description of the initial business question, your recommendation, the customer’s decision, and subsequent evaluation. Do not guarantee revenue growth that you cannot control. Income versus learning is a personal trade-off that changes with household needs, but you can still make the time cost, confidentiality boundary, and evidence value explicit before signing."
+            "If you judge side work only by monthly income, you will tend to choose work that merely sells your time by the hour. Separate your goals for income, decision-making experience, direct client contact, and evidence you can show, then rank them clearly.",
+            "A well-paid repeat of your main job adds no proof for a different role. Before accepting, check what outcome you can show afterwards, and to whom you may show it."
           ]
         },
         {
           "ja": [
-            "本業で不足している経験を、まず役割として特定します。たとえば社内のPMOで進捗集計を担当しているなら、社外では顧客への課題ヒアリングや契約範囲の設定を経験したいのかもしれません。「マーケティングを学ぶ」のように分野だけを選ぶと、結局は同じ集計作業を引き受ける可能性があります。どの判断を自分で行うかが、副業を学習機会に変える要点です。",
-            "不足している経験を三つ挙げ、それぞれを小さな成果物に変えます。顧客発見ならインタビュー記録と仮説の変更、価格設定なら提案した料金体系と採否、運用設計なら例外時の対応表です。最初の案件で全部を得ようとせず、一案件一つの経験を選びます。契約上の裁量を持てない仕事なら、その制約を把握したうえで次の案件候補を探します。"
+            "不足する経験は分野ではなく役割で特定します。本業が進捗集計なら副業ではヒアリングや範囲設定を担います。",
+            "不足する経験を三つ挙げ小さな成果物に変えます。全部は狙わず一つ選び、裁量のない仕事では制約を記録します。"
           ],
           "en": [
-            "Identify the missing experience as a responsibility rather than a fashionable skill category. If your day job in a PMO consists mainly of collecting status updates, you might seek a side engagement where you interview a customer, define scope, or negotiate the acceptance criteria. An assignment labelled ‘marketing’ could still be routine reporting with no new decision rights. What matters is which choice you are authorized to make and whether another person will evaluate its result.",
-            "List three experience gaps and turn each into a small deliverable. Customer discovery could produce a hypothesis log showing how an interview changed your proposed solution. Pricing practice could produce a documented price option and the client’s acceptance or rejection. Operations design could produce an exception-handling table accepted by the user team. Choose one gap for the first engagement instead of promising to acquire all three. If the contract grants no relevant discretion, record that fact rather than pretending that performing tasks under supervision created ownership."
+            "Identify missing experience as a responsibility, not a fashionable field. If your main job is collecting status updates, seek side work where you interview clients, define scope, or set acceptance criteria yourself.",
+            "List three gaps and turn each into a small deliverable. Choose one per engagement, not all three at once. If a contract gives you no discretion, record that limit honestly instead."
           ]
         },
         {
           "ja": [
-            "小さな副業でも、責任範囲を「作業を終える」から「合意した状態を実現する」へ一段広げられます。例えばWebサイトの更新担当なら、ページ公開だけでなく、更新ミスのチェック手順を作り、担当者が再現できる形で引き渡す範囲を提案できます。ただし、顧客の売上や流入数など自分が制御できない指標を無条件で請け負わないことが前提です。",
-            "着手前に、納品物、検収者、検収方法、変更依頼の窓口を短い文書で確定します。「問い合わせが増えたら成功」だけでなく、計測設定が正常か、フォームが動作するか、保守担当が手順を理解したかなどを分けます。成功と失敗の境界が明確なら、小さい案件からでも説明可能な実績を残せます。小さく責任を持つことは、無制限の責任を引き受けることではありません。"
+            "小さな案件でも責任は「作業を終える」から「合意した状態の実現」へ広がります。売上など制御できない指標は請け負いません。",
+            "着手前に納品物、検収者、検収方法、変更の窓口を文書で確定します。境界が明確なら小さな案件でも説明できる実績が残ります。"
           ],
           "en": [
-            "A small assignment can build ownership when the obligation moves from ‘complete a task’ to ‘deliver an agreed operating state.’ A website update contractor might propose not only publishing new pages but also creating a repeatable release checklist and handing it to the client’s administrator. Do not, however, accept open-ended responsibility for sales or traffic that depend on advertising budgets, customer demand, and decisions outside your control. Ownership needs a defined boundary, not heroic promises.",
-            "Agree in writing on the deliverable, acceptance owner, test method, and channel for changes before work starts. Separate technical acceptance, such as a functioning form and a working analytics event, from commercial performance, such as the number of inquiries. Record whether the client could repeat the process after handover. This makes a modest engagement a useful case study without pretending it was an executive transformation. Learning to say where your responsibility ends is itself part of the experience."
+            "Even a small engagement can move responsibility from finishing tasks to delivering an agreed operating state. But never promise results you cannot control, such as a client's sales or traffic numbers.",
+            "Before starting, agree in writing on the deliverable, who accepts it, how it is tested, and where change requests go. Clear boundaries make even small work into explainable, credible evidence afterwards."
           ]
         },
         {
           "ja": [
-            "顧客の「よかった」という感想だけでは、どの価値を提供したのかを他者が判断しにくくなります。納品後に、期待していたこと、実際に役立った箇所、使いにくかった点、次回も依頼する条件を短く確認します。好意的なコメントだけを抜き出すと、改善の材料を失います。顧客が一度も成果物を使っていない場合は、満足度より利用開始の障害を調べる方が重要です。",
-            "フィードバックは、顧客が書いた言葉と自分の解釈を分けて保存します。公開の推薦文として使う際は事前に掲載許可を取り、匿名でも特定可能性がないか確認します。たとえば「報告書が分かりやすい」は印象ですが、「意思決定会議で比較表を使った」は利用事実です。両者を混同せず、次の提案書には確認できた使われ方と改善点を反映します。"
+            "顧客の「よかった」だけでは価値は伝わりません。期待、役立った箇所、使いにくい点、再依頼条件を確認します。",
+            "言葉は解釈と分けて保存し、公開時は許可を取ります。「分かりやすい」という印象と会議で使われた利用事実は混同しません。"
           ],
           "en": [
-            "A glowing comment from a client is useful but does not explain what was valuable. After delivery, ask what the client expected, which part was used, where the work was confusing, and under what conditions they would commission a similar task again. Include negative and ambiguous responses in the private learning log. If a client has not adopted the deliverable at all, investigating the adoption barrier is more useful than collecting a satisfaction score.",
-            "Store the client’s actual words separately from your interpretation. Get permission before turning a comment into a public testimonial, and consider whether an anonymous quotation could still identify the customer. ‘The report was clear’ is an impression; ‘the team used the options table at its planning meeting’ is a specific usage observation. Neither proves that revenue increased. Use the difference between what the client liked and what they actually used to improve the next deliverable and to describe your contribution accurately."
+            "A client's simple praise does not show what value you actually provided. Ask what they expected, what helped, what was hard to use, and under what conditions they would hire you again.",
+            "Save their words separately from your interpretation, and get permission before publishing any of them. An impression like 'clear' differs from actual use in a meeting; do not confuse the two."
           ]
         },
         {
           "ja": [
-            "副業で毎回同じ説明資料をゼロから作ると、収益性も学習速度も上がりません。繰り返し現れる課題だけを一般化して、質問票、意思決定表、チェックリストなどに変換します。一方、顧客の固有データ、社内資料、契約上帰属が決まっている成果物を無断でテンプレート化してはいけません。再利用できるのは自分が権利を持ち、機密を含まない方法論です。",
-            "例えば小規模事業者の予約改善支援なら、共通化するのは「予約経路→離脱地点→改善仮説→確認方法」の検討手順であって、前の顧客の利用者名簿ではありません。案件終了時に、顧客へ引き渡す成果物と自分が持ち帰れる汎用ノウハウを分けて確認します。再利用した結果、次の案件で準備時間がどれほど減ったかも記録すれば、方法論の価値を測れます。"
+            "毎回ゼロから資料を作ると収益性も学習速度も上がりません。繰り返す課題は質問票やチェックリストにして再利用します。",
+            "ただし顧客の固有データや帰属の決まった成果物は持ち出せません。再利用できるのは権利を持ち機密を含まない方法論だけです。"
           ],
           "en": [
-            "Starting every side engagement from a blank page makes it harder to improve either quality or effective earnings. Turn recurring problems into methods you have the right to reuse: an intake questionnaire, options matrix, quality checklist, or project closeout guide. Never copy a customer’s data, internal documents, or contracted intellectual property into your own template library. What can travel across clients is your independently developed, nonconfidential way of approaching a problem.",
-            "For example, a booking-process improvement project might yield a reusable sequence: map booking channels, locate abandonment points, draft a testable intervention, and agree how to measure its effect. It must not yield a personal copy of the previous client’s patient or customer list. At closeout, clarify which artifacts belong to the client and which generic techniques you retain. On the next engagement, record whether the reusable method shortened preparation time without reducing the care required for the new client’s circumstances."
+            "Starting every engagement from a blank page slows both your earnings and your learning. Turn recurring problems into reusable methods such as intake forms, decision tables, checklists, and closeout guides you own.",
+            "Never reuse a client's own data or work whose ownership is already assigned to someone else. Only methods you own, free of confidential material, can travel safely to the next engagement."
           ]
         },
         {
           "ja": [
-            "本業と副業の稼働時間を足して予定を埋め切ると、学習や営業の余力が消えます。まず本業の繁忙期、家族の予定、休息を固定し、その後に副業の実稼働と連絡対応の上限を決めます。請求できる制作時間だけでなく、見積もり、打ち合わせ、修正、請求処理に使う時間も含めて考えます。月額報酬を想定稼働時間で割るだけでは、持続可能性を見誤ります。",
-            "例えば週6時間を上限とする場合、作業4時間、顧客連絡1時間、見積もり・振り返り1時間と仮置きし、実績を二週間記録します。上限を超えたら顧客に納期・範囲・報酬の再調整を相談する基準を契約前に用意します。深夜の無償対応を繰り返して売上を維持するモデルは、得たい経験より疲労の方が増えている可能性を点検してください。"
+            "本業と副業で予定を埋め切ると学習や休息の余力が消えます。繁忙期や休息を先に固定し、見積もり・請求処理も含め上限を決めます。",
+            "上限超過時の納期・範囲・報酬の再調整は契約前に決めてください。深夜の無償対応で保つ形は持続できません。"
           ],
           "en": [
-            "Side work can undermine career capital if it consumes every hour available for learning, relationships, and recovery. Reserve time for your primary job’s peak periods, personal obligations, and rest before allocating hours to a contract. Count unpaid sales calls, scoping, invoicing, and revision rounds as well as billable production. Dividing the headline fee by only the planned delivery hours can make an unsustainable engagement appear attractive.",
-            "If six hours per week is your tentative limit, you might allocate four to delivery, one to customer communication, and one to planning and review, then record actual time for two weeks. Agree what happens when the limit is exceeded: a later deadline, narrower scope, or revised fee. Set a response-time expectation instead of making midnight messages the normal service level. The right limit depends on your circumstances, but the decision should be made from actual work patterns rather than guilt about declining an additional request."
+            "Filling every hour with main and side jobs leaves nothing for learning, relationships, or rest. Fix peak periods and rest first, then cap side-work hours, including estimates, meetings, revisions, and invoicing time.",
+            "Agree beforehand what happens past the cap: a later deadline, a narrower scope, or a revised fee. A model kept alive by unpaid midnight replies is not sustainable for long."
           ]
         },
         {
           "ja": [
-            "副業案件を探す前に、本業の就業規則、競業・秘密保持条項、顧客との契約関係を確認します。同業の企業を支援すること自体が常に禁止とは限りませんが、競合サービスの価格情報や未公開の顧客データへ接するなら、利益相反が生じる可能性があります。勤務時間や会社の機器を副業へ転用しないのは基本です。曖昧なまま契約してから説明すると、双方の信用を損ないかねません。",
-            "検討中の案件を、顧客の業界、担当業務、利用する情報、勤務時間との重なりで整理します。外部の仕事を受ける前に必要な届出・承認がある場合は、定められた経路で確認してください。成果物の再利用も、本業と副業のそれぞれで権利の所在が異なります。「匿名にすれば問題ない」と自分だけで判断せず、守秘範囲を守れる案件だけを受ける設計が先です。"
+            "案件の前に就業規則、競業・秘密保持条項、顧客との関係を確認します。同業支援が常に禁止とは限りませんが利益相反はありえます。",
+            "業界、業務、使う情報、時間の重なりで整理し、届出や承認は正規の経路で済ませます。勤務時間・会社機器の転用はしません。"
           ],
           "en": [
-            "Review your employment rules, confidentiality obligations, non-compete terms, and existing customer relationships before taking a side assignment. Work in the same industry is not automatically prohibited everywhere, but access to a competitor’s pricing, unpublished product plans, or customer data may create a conflict. Company equipment and paid work hours should not be quietly redirected to an outside client. A conflict that is disclosed only after a contract has started can damage both relationships.",
-            "Map the proposed engagement against four questions: who is the customer, what tasks will you perform, what information will you use, and when will the work happen? Follow any applicable notification or approval process rather than relying on an informal assumption that permission is unnecessary. Ownership of reusable work products may differ between your employment and the outside contract. Avoid bringing protected methods, data, or files from one role into the other, even when you believe removing the names makes them harmless."
+            "Before seeking work, check your employment rules, non-compete and confidentiality terms, and existing client relationships carefully. Same-industry work is not always banned, but access to sensitive information can create real conflicts.",
+            "Organise each proposal by client industry, tasks, information used, and overlap with work hours. Complete any required notification or approval through the proper channel, never by informal assumption alone."
           ]
         },
         {
           "ja": [
-            "副業を続けても、次の仕事にどう接続するかが曖昧なら、単なる別収入で終わりかねません。案件開始時に「次に狙う役割で示したい能力」を一つ選び、終了時にその証拠が得られたか確認します。例えば事業企画職を目指すなら、制作件数よりも選択肢比較と顧客の採否判断の記録が有効な場合があります。ただし、顧客の非公開資料を応募先へ提出するのは避けます。",
-            "四半期ごとに、案件から得た事実を職務経歴書の一文に落とします。「月2件の資料を作った」だけでなく、「顧客の選択肢を比較する評価表を設計し、採用案の判断根拠を整理した」のように、意思決定への寄与を明確にします。反応が薄い場合は案件数を増やす前に、その証拠が狙う役割の採用基準に合っているかを求人票や面談で確かめます。"
+            "副業は次の仕事へつなぐかが曖昧だと別収入で終わります。開始時に次に狙う役割で示したい能力を一つ選びます。",
+            "四半期ごとに得た事実を職務経歴書の一文にします。件数でなく意思決定への寄与を書き、反応が薄ければ採用基準と照らします。"
           ],
           "en": [
-            "Side work does not automatically translate into a stronger candidacy for a different role. Before starting an engagement, choose one capability you want to demonstrate in the next position, and check at closeout whether there is legitimate evidence of that capability. Someone targeting business planning may benefit more from a documented option analysis and the client’s adoption decision than from a long list of documents produced. The evidence should be portable without exposing the client’s restricted material.",
-            "Once a quarter, convert one verified side-project outcome into a factual resume bullet. ‘Produced two reports per month’ can become ‘Designed a comparison framework for the client’s operating options and documented the basis for the selected approach,’ but only if that is what actually happened. If the new evidence receives little response, compare it against the target role’s published requirements or the questions raised in interviews. Do not increase the number of engagements simply to create a larger list when the underlying experience remains unchanged."
+            "If the link to your next role stays vague, side work ends as nothing more than separate income. At the start, choose one capability you want to prove for that role.",
+            "Each quarter, turn one verified outcome into a factual resume line. Show your contribution to decisions, not just output counts, and test that evidence against the target role's hiring criteria."
           ]
         }
       ]
@@ -413,82 +413,82 @@
       "section_copy": [
         {
           "ja": [
-            "スコープ膨張は「追加の仕事が多い」だけではなく、契約上の責任と現場の期待が少しずつ食い違う状態です。最初に役割を、判断すること、実行すること、承認を得ること、対象外のことに分けて書きます。例えばPMO支援であれば、課題の可視化と会議運営を請け負うのか、業務部門の実装と品質保証まで引き受けるのかで必要な稼働もリスクも変わります。担当者の善意だけで境界を埋めないことが大切です。",
-            "開始時の合意文書には「週次の課題一覧更新と意思決定会議の運営を提供する。仕様決定と業務部門への指示は発注者が行う」のように、作業と最終判断を分けて記します。契約本文にすべてを書けない場合でも、提案書・議事録・役割分担表との整合性を確認します。曖昧な依頼にはすぐ「できません」と返す必要はありませんが、既存範囲に含むかを判断する前に期待される成果を尋ねます。"
+            "スコープ膨張は仕事量の増加ではなく、契約上の責任と現場の期待が食い違う状態です。判断、実行、承認、対象外を分けて書きます。",
+            "合意文書には、提供する作業と最終判断を分けて記します。曖昧な依頼では、範囲に含むかを決める前に期待される成果を尋ねます。"
           ],
           "en": [
-            "Scope creep starts when the responsibility agreed in a contract and the work expected on the ground diverge one request at a time. Define the engagement in four columns: decisions you own, execution you provide, approvals the client retains, and work that is excluded. For a PMO assignment, maintaining a risk register and facilitating a decision meeting is a different service from implementing operational changes and guaranteeing their business outcomes. The hours, expertise, and exposure to failure are different even if both activities are called ‘project support.’",
-            "Write an operating boundary that can be used in a real conversation: ‘The consultant will maintain the weekly issue log and facilitate the decision forum; the client owns business policy decisions and directs department staff.’ Reconcile that statement with the proposal, contract, and responsibility matrix. You do not have to reject every ambiguous request at once. First ask which result is needed and who is responsible for approval. Then decide whether it is an interpretation of the agreed deliverable or a change requiring separate acceptance."
+            "Scope creep is not simply more work; it is a gradual gap between contractual responsibility and on-the-ground expectations. Write the role in four parts: decisions, execution, approvals, and excluded work. Facilitating a decision meeting and guaranteeing business outcomes are different services, however similar their labels sound.",
+            "In the agreement, separate the work you provide from the final decisions the client owns. For an ambiguous request, ask what result is expected before deciding whether it sits inside the scope. Check consistency across the proposal, minutes, and responsibility matrix."
           ]
         },
         {
           "ja": [
-            "「資料作成」「運用支援」などの成果物名だけでは、いつ納品が終わるのかを判定できません。資料なら目的・対象者・版数・レビュー回数、運用支援なら対象システム・対応時間帯・問い合わせの種類を限定します。週次会議の資料がいつの間にか部門別の個別報告へ増える場合、見た目が同じスライドでも必要なヒアリングと整合確認の時間は大幅に変わります。",
-            "成果物一覧には「月次サマリー1本、週次進捗表4回、各レビュー1回」のような目安を記載し、細かすぎる固定にしない場合も追加の判断基準を用意します。契約上の検収条件と、クライアントが実際に利用するための品質基準を分けておくと、修正依頼が未完成の是正なのか新規要望なのかを話し合えます。受領者と検収期限を明記して、無期限の修正待ちを防ぎます。"
+            "「資料作成」「運用支援」という名前だけでは、納品の終わりは判定できません。目的、対象者、版数、レビュー回数まで限定します。",
+            "成果物一覧には本数や回数の目安と検収条件を記し、受領者と期限も明記します。修正が是正か新規要望かも切り分けます。"
           ],
           "en": [
-            "A deliverable named ‘project documentation’ or ‘operational support’ is not yet a clear unit of work. For a report, specify its audience, question, level of detail, version count, and review window. For operational support, specify the systems, service hours, types of requests, and escalation path. A weekly deck that gradually becomes a separate presentation for every department may look like the same deliverable while requiring many new interviews and reconciliation rounds.",
-            "Create a deliverables table with a practical baseline, such as one monthly steering summary and four weekly issue updates, each with one consolidated review. Add acceptance criteria showing what makes the original work complete. A correction required because an agreed requirement was missed is not necessarily a chargeable change; a request for a new audience, dataset, or decision purpose often is. Agree who accepts the work and by when, rather than allowing a document to stay open to indefinite revisions."
+            "A label such as documentation or operational support never shows when delivery ends. Bound each item by purpose, audience, versions, review rounds, and service hours. Separate departmental versions multiply interviews and reconciliation, even when slides look alike.",
+            "Give quantities, acceptance criteria, an acceptor, and a deadline in the deliverables list. That list also separates corrections of unfinished work from genuinely new requests. Do not leave revisions open indefinitely."
           ]
         },
         {
           "ja": [
-            "追加依頼の問題は、受けるか断るかの二択ではなく、何が増えたかを記録できないことから大きくなります。「ついでにこの部門の資料も」という依頼を受けた時点で、依頼日、依頼者、背景、見込工数、既存成果物への影響を記録します。議事録に残さない口頭依頼ほど、後から契約範囲の解釈が食い違いやすくなります。少額の変更も累積すると週次の稼働配分を変えるため、記録だけは省略しません。",
-            "変更ログは、依頼を非難するためではなく意思決定を早くする道具です。たとえば新たなデータ抽出を2時間と見積もったら、「既存の分析を翌週へずらす／対象を縮小する／追加工数を承認する」という選択肢を同時に提示します。承認者を記録し、未承認のまま作業だけが先行しないようにします。細かな善意の対応も、例外として扱った理由を残すと次回の契約更新時に実態を説明できます。"
+            "追加依頼の怖さは、何が増えたかを記録できない点にあります。依頼日、依頼者、背景、見込工数、既存成果物への影響を残します。",
+            "変更ログは非難の道具ではなく、判断を早くする道具です。先送り、縮小、追加工数承認の選択肢を示し、承認者も記録します。"
           ],
           "en": [
-            "The practical problem with additional requests is often not whether to say yes or no; it is that the extra work is never recorded in a form that supports a decision. When a stakeholder asks for ‘one more departmental slide,’ log the date, requester, business purpose, estimated effort, and impact on an existing deliverable. Verbal requests that never reach a change log are especially likely to be interpreted differently during billing or renewal.",
-            "Use the log to present choices rather than to criticize a customer. If a new data extract takes an estimated two hours, offer to postpone the original analysis, reduce the scope of another output, or approve extra effort. Record who selected the option and when. Small favors may sometimes be sensible, but make them explicit exceptions instead of silently redefining the standard service. During renewal, the log shows which additions were isolated and which became a recurring part of the client’s needs."
+            "The danger of extra requests is not saying yes or no; it is failing to record what increased. Log the date, requester, background, estimated effort, and impact on existing deliverables. Verbal requests are especially easy to reinterpret later.",
+            "A change log is not a tool for blame, but for faster decisions. Show options to postpone, reduce, or approve extra effort, and record who approved the choice. Record small favors as explicit exceptions, not silent redefinitions."
           ]
         },
         {
           "ja": [
-            "スコープ変更の合意が取れない案件では、依頼者と費用・優先順位の決裁者が異なる場合があります。現場担当者が便利だからと依頼を増やしても、契約責任者が追加予算を認めるとは限りません。最初に、日々の作業指示を出す人、成果物を検収する人、優先順位を変える人、追加費用を承認する人を特定します。同じ人が複数を兼ねる場合も、権限を確認します。",
-            "たとえば部門長から緊急資料を依頼された時は、その部門長が契約全体の納期変更を承認できるとは限りません。「この作業を優先すると当初の成果物は翌週になります。どなたに変更を確認すべきでしょうか」と影響を具体的に伝えます。決裁者が不在なら、緊急対応に限定した暫定判断と期限を記録し、追加作業が正式な契約変更として扱われたと早合点しないことが必要です。"
+            "依頼者と決裁者が違う案件では、現場の「便利です」は追加予算の承認になりません。指示、検収、優先順位、費用の権限者を特定します。",
+            "緊急依頼には、既存成果物への影響を具体的に伝えます。決裁者が不在なら、暫定対応の範囲と期限を記録します。"
           ],
           "en": [
-            "Scope negotiations fail when the person requesting work cannot approve a change in price, timing, or priorities. Identify at the start who directs daily tasks, who accepts deliverables, who can reorder work, and who approves additional spending. These roles may be held by one person, but that should be confirmed rather than assumed. A helpful department manager can ask for a new report without having authority to change the consulting agreement.",
-            "When an urgent request arrives, describe its consequence rather than hiding behind a contractual phrase: ‘If I prepare this analysis today, the agreed deliverable will move to next week. Who should approve that trade-off?’ If the decision owner is unavailable, record what minimal response can be provided temporarily and by when formal confirmation is needed. Avoid treating a verbal ‘please handle it’ from a busy stakeholder as evidence that the client approved new commercial terms."
+            "When requester and decision owner differ, a helpful comment that something would be useful is not approval for extra budget. Identify who directs work, accepts deliverables, sets priorities, and approves added cost. Confirm the authority even when one person holds several roles.",
+            "For an urgent request, state its concrete impact on existing deliverables. If the decision owner is absent, record the limited interim response and its deadline."
           ]
         },
         {
           "ja": [
-            "契約変更の条件は、問題が起きてから作ると交渉になりがちです。成果物の対象追加、分析対象期間の延長、関係部署の増加、常駐時間の変更など、何が起きたら変更協議を始めるかを着手前に定めます。変更が必要になったときは追加費用だけでなく、納期・優先順位・人員・既存成果物への影響を一つの文書で示します。相手の承認がないまま無条件で作業を増やす運用を標準にしません。",
-            "変更提案は「現行の範囲／新しい要望／増分の成果物／見込工数／既存計画への影響／判断期限」の六欄で十分です。例えば新部署の現状分析が増えたなら、単に日額を請求するのではなく、既存の納品日を守る案と追加期間を取る案を並べます。合意が成立しなければ、契約に従って現行業務を継続するのか、正式な変更まで追加部分を保留するのかを確認します。"
+            "変更条件は、問題が起きてから作ると交渉になります。対象追加、期間延長、関係部署の増加など、協議を始める出来事を先に決めます。",
+            "変更提案は、現行範囲、新しい要望、増分、見込工数、計画への影響、判断期限の六欄で示します。承認なく作業だけを増やしません。"
           ],
           "en": [
-            "A change rule is most useful when it exists before anyone is under deadline pressure. Define which events trigger a scope conversation: a new business unit, an additional reporting period, an expanded user population, a change in on-site availability, or a new acceptance owner. A proposed change should include its effect on delivery dates and existing commitments, not only a revised price. Without that shared view, the customer may think an extra service has already become part of the original promise.",
-            "A concise change note can have six fields: existing scope, new request, incremental output, estimated effort, impact on the current plan, and decision deadline. For a request to assess a new department, compare a plan that keeps the original delivery date by removing another task with a plan that adds time or capacity. If agreement is not reached, use the contract’s actual terms to determine whether to continue only the original work or hold the additional portion. Do not silently perform work and negotiate its status afterwards."
+            "Change rules made after a problem starts become negotiation. Decide in advance which events trigger discussion: added scope, longer periods, more departments, or changed availability.",
+            "Present each change in six fields: current scope, new request, increment, estimated effort, impact on the plan, and decision deadline. Never add work without approval. The proposal should also show effects on timing and existing commitments, not price alone."
           ]
         },
         {
           "ja": [
-            "会議は成果物として見えにくい一方、案件の実質単価を大きく変えます。1時間の定例会でも、事前資料、個別調整、議事録、持ち帰り課題が加われば、拘束時間は数倍になることがあります。毎週の会議を「当然のサービス」とみなさず、会議の目的、必要な参加者、自分に期待される役割、会議後の成果物を整理します。参加だけで意思決定が進まない会議は、運用の見直し対象です。",
-            "最初の二週間だけ、会議そのものと準備・後処理の時間を別々に記録します。例えば30分の進捗共有に毎回90分の資料更新が必要なら、事前の非同期更新へ切り替えられないか提案します。議事録は全発言の再現ではなく、決定事項、担当者、期限、未決論点を残す形式にします。会議の回数を減らすことが目的ではなく、合意した成果に対する時間配分を改善することが目的です。"
+            "会議は成果物に見えにくい分、実質単価を静かに削ります。目的、参加者、役割、会議後の成果物を整理し、決まらない会議は見直します。",
+            "最初の二週間は、会議と準備・後処理を分けて記録します。資料更新が重ければ非同期化を提案し、議事録は決定事項と期限に絞ります。"
           ],
           "en": [
-            "Meetings often disappear from the rate calculation even though they can dominate the engagement. A one-hour steering meeting may require another hour of preparation, stakeholder alignment, notes, and follow-up. Define why each recurring meeting exists, who needs to attend, what the consultant is expected to decide or produce, and which action should result. A meeting that generates no decisions or clearer responsibilities deserves review before it becomes a permanent part of the weekly service.",
-            "For the first two weeks, record live meeting time separately from preparation and follow-up. If a thirty-minute status meeting requires ninety minutes of slide updates, propose an asynchronous update and reserve synchronous time for unresolved decisions. Replace transcript-style minutes with a compact record of decisions, owners, deadlines, and open issues. The goal is not simply fewer meetings; it is to spend more of the contracted effort on the outcomes that both parties actually chose to prioritize."
+            "Meetings are hard to see as deliverables, yet they quietly cut the effective rate. Clarify purpose, participants, your role, and the output after each meeting, and review meetings that decide nothing.",
+            "For the first two weeks, record meetings separately from preparation and follow-up. If document updates are heavy, propose asynchronous updates, and limit minutes to decisions and deadlines."
           ]
         },
         {
           "ja": [
-            "再契約時に役割が増えているなら、契約開始時と同じ条件で自動延長しない方がよい場合があります。前期の稼働実績、増えた成果物、顧客が本当に使った支援、不要になった定例会を棚卸しして、次期の役割を作り直します。単価だけを上げても、追加依頼に上限がなければ同じ問題が繰り返されます。一方、すべての付随作業を削ると顧客の目的達成を妨げることもあります。",
-            "更新提案には、継続する仕事、終了する仕事、新たに必要な仕事の三つを分けて書きます。例えば初期の業務可視化が終わっているなら、次期は例外監視と改善施策の効果測定に絞れるかもしれません。価格や稼働率の変更は、実際に必要な能力と対応時間を根拠に協議します。過去の無償対応を相手の落ち度として並べるより、次期の成果と判断権を具体化する方が建設的です。"
+            "役割が増えた案件を自動延長すると、膨張まで更新されます。前期の実績と増えた成果物を棚卸しし、次期の役割を作り直します。",
+            "更新提案では、継続する仕事、終了する仕事、新しい仕事を分けます。価格は、必要な能力と対応時間を根拠に協議します。"
           ],
           "en": [
-            "A renewal should not automatically copy the initial statement of work when the assignment has changed. Review actual hours, added outputs, services the client relied on, and ceremonies that no longer serve a purpose. Raising the nominal rate without limiting recurring additions can leave the same scope problem intact. Conversely, deleting every supporting task may make the intended service impossible. Renewal is the point at which both sides can redesign the agreement around present needs rather than historical habits.",
-            "Present three categories: work to continue, work to stop, and genuinely new work. If the initial process-mapping phase has ended, the next term might focus on exception monitoring and measurement of improvement initiatives instead of repeating the original discovery workshops. Discuss price, utilization, response times, and decision authority together. Base the proposed change on recorded activities and the client’s next deliverable. The objective is an agreement that either side can explain and manage, not a retrospective argument about every small favor."
+            "Automatically renewing an expanded assignment on the same terms renews the creep itself. Inventory actual work and added deliverables, then rebuild the role for the next term.",
+            "In the renewal proposal, separate work to continue, work to stop, and new work. Discuss price using the capability and response time actually required."
           ]
         },
         {
           "ja": [
-            "案件の表示単価だけでは、追加依頼の影響が見えません。実質時給を「対象期間に実際に受け取る報酬÷その案件に使った総時間」で計算します。分母には納品作業だけでなく、顧客連絡、会議準備、修正、契約事務、必要な移動を含めます。税・社会保険や案件の空白期間を無視した比較は、会社員の給与との単純な優劣判断には使えません。まず同じ範囲の数字を並べることが必要です。",
-            "例えば月額90万円の契約で160時間を想定していても、追加会議や調整で190時間かかれば、税や経費を引く前の単純時給は約5,625円から約4,737円へ変わります。これは実例や標準相場ではなく、工数増の影響を示す計算例です。毎月、見積工数、実績工数、未承認の増分を並べ、単価交渉だけでなく範囲変更や会議削減という選択肢を検討してください。"
+            "表示単価だけでは追加依頼の影響は見えません。報酬を、会議準備や修正、連絡を含む総時間で割り、実質時給を計算します。",
+            "毎月、見積工数、実績工数、未承認の増分を並べます。単価交渉だけでなく、範囲変更や会議削減も選択肢に入れてください。"
           ],
           "en": [
-            "The headline monthly fee does not reveal the effect of extra work. Calculate an effective hourly figure as actual compensation received for the period divided by every hour attributable to the engagement: delivery, client communication, meeting preparation, revisions, contract administration, and necessary travel. Keep tax, expenses, downtime between assignments, and employment benefits visible as separate comparison items. Comparing a consulting invoice directly with an employee salary without aligning those boundaries can create a misleading impression.",
-            "Consider an illustrative monthly contract of ¥900,000 with 160 planned hours. The simple pre-tax, pre-expense rate is ¥5,625 an hour. If added meetings and coordination raise the actual time to 190 hours without changing the fee, the same calculation yields about ¥4,737 an hour. These figures illustrate arithmetic, not a market rate or an individual earnings promise. Review estimated hours, recorded hours, and unapproved additions each month. The next conversation may be about reducing meetings or redefining scope, not necessarily raising the advertised fee."
+            "The headline rate alone hides the impact of extra requests. Divide compensation by total hours, including meeting preparation, revisions, and communication, to calculate the effective hourly rate.",
+            "Each month, compare estimated hours, actual hours, and unapproved increments. Put scope changes and fewer meetings on the table alongside any rate negotiation."
           ]
         }
       ]
@@ -535,82 +535,82 @@
       "section_copy": [
         {
           "ja": [
-            "自動化の対象を「職種」だけで判断すると、残すべき役割を見誤ります。同じ営業職でも、資料の下書き、見積情報の転記、顧客の利害調整、価格例外の承認は異なる作業です。まず一週間の仕事を、入力、検索・要約、判断、例外処理、対人交渉、最終承認に分け、必要な情報と失敗時の影響を記録します。AIに向くかどうかは部署名ではなく、個々の作業の条件から確認します。",
-            "棚卸し表には頻度、所要時間、情報の機密性、誤りを見つける方法を加えます。例えばFAQの一次案は試験しやすくても、個別の医療・人事判断の確定を同じ仕組みで自動化してよいとは限りません。最初の対象はルールが明確で取り消しや確認が容易な作業に限定し、誰が結果を確認するのかを決めてください。削減時間だけでなく、誤答訂正に必要な時間も記録します。"
+            "職種で自動化を判断すると、残すべき仕事を見誤ります。同じ営業でも転記と価格例外の承認は別物です。",
+            "一週間分を入力、要約、判断、例外、交渉、承認に分け、頻度、時間、機密性、誤りの検出法を記録します。"
           ],
           "en": [
-            "Do not treat a job title as a single unit of automation. A sales role includes drafting materials, transferring quotation data, resolving conflicting customer demands, and approving price exceptions; these tasks have different information needs and consequences when they go wrong. Map one week of work into input, retrieval and summarization, judgment, exception handling, negotiation, and final authorization. Evaluate each activity against its actual conditions rather than assuming a department can or cannot be automated as a whole.",
-            "Add frequency, time spent, confidentiality, and a practical method for detecting error to the inventory. Drafting an internal FAQ may be a reversible experiment; deciding an individualized medical or employment outcome requires a different level of accountability. Start with bounded tasks that have clear rules and a reliable review path. Assign a named person to accept or reject the output. Record time spent verifying and correcting responses alongside any time apparently saved by generating them."
+            "Judging automation by job title hides the work worth keeping. Even within sales, transcribing quotation data and approving price exceptions are entirely different tasks, with different risks when something goes wrong.",
+            "Map one week of work into input, retrieval and summary, judgment, exception handling, negotiation, and final approval. Record frequency, time spent, confidentiality, and a practical method for detecting errors in each task."
           ]
         },
         {
           "ja": [
-            "AIが情報を要約できても、相反する目的のどれを優先するかは組織の責任を伴う判断です。例えば納期を守るために品質確認を短縮する案と、延期して不具合リスクを下げる案がある場合、選択の基準、承認者、顧客への説明方法を決める必要があります。自分の役割を「資料を作る人」から「比較する論点と停止条件を設計する人」へ移すなら、判断権の委任範囲も同時に確認します。",
-            "実際の案件で、AIの提案を採用しなかった例を一つ記録します。どの情報が不足し、どのリスクが許容できず、誰に判断を求めたかを整理すると、単なるプロンプト操作ではない能力を示せます。もっとも、AIを使わなかったから高付加価値というわけではありません。選択肢の質を上げ、決裁者が説明可能な形で判断できるようにしたかが重要です。"
+            "AIは要約できても、相反する目的の優先順位は決められません。納期か品質かは、基準と承認者を決める人の仕事です。",
+            "AIの提案を退けた例を一つ残します。不足した情報、許容できないリスク、相談先を記録すれば、判断の質が伝わります。"
           ],
           "en": [
-            "An AI system may summarize evidence without being authorized to decide which competing objective an organization should prioritize. Choosing between a faster launch with less testing and a delayed launch with a lower defect risk requires a decision criterion, an accountable approver, and a communication plan. A role built around designing those trade-offs is different from a role built around preparing the slides that describe them. Verify the scope of authority before representing yourself as the decision owner.",
-            "Keep one example in which an AI-generated recommendation was rejected or materially changed. Record what evidence was missing, which risk could not be accepted, who was consulted, and the basis of the eventual decision. This makes the contribution more specific than ‘used an AI tool to speed up analysis.’ Refusing automation is not automatically valuable either. The test is whether your work improved the quality of alternatives and allowed an authorized person to make a reasoned, reviewable decision."
+            "AI can summarize evidence, but it cannot decide which competing goal your organization should prioritize. Choosing speed over quality, or delay over defect risk, requires clear criteria and an accountable approver behind the decision.",
+            "Keep one concrete case where you rejected or materially changed an AI proposal. Record the missing evidence, the unacceptable risk, and who was consulted; that record proves judgment far better than prompt skill alone."
           ]
         },
         {
           "ja": [
-            "通常ケースの処理速度が上がるほど、残った例外が少数でも難しい問題として集中することがあります。請求書の読取を自動化しても、取引先名称の不一致、二重請求の疑い、契約外の費用、承認者不在は別の判断が必要です。例外を単に「AIで処理できないもの」とまとめず、頻度、損失リスク、解決に必要な権限、エスカレーション先で分類します。例外の構造が見えれば、業務設計を改善する余地が生まれます。",
-            "例外ログには「発生日、検出理由、暫定処理、最終判断者、再発防止策」を残します。例えば請求先情報の不一致が同じ入力工程から繰り返されるなら、オペレーターへ毎回転送するより登録時の入力項目を改める方が有効かもしれません。ただし判断履歴には機密が含まれ得るため、利用者がアクセスできる範囲を設計してください。例外件数が減ったかは導入前後で同じ分類で比較します。"
+            "処理が速くなるほど、残った例外に難しい問題が集中します。不一致、二重請求、契約外費用は、まとめて片づけられません。",
+            "例外は頻度、損失リスク、必要な権限、相談先で分類します。発生理由、暫定処理、最終判断者、再発防止まで記録します。"
           ],
           "en": [
-            "As routine cases become faster, the remaining exceptions can concentrate the most difficult work. Automating invoice extraction does not resolve an inconsistent supplier name, a suspected duplicate payment, a charge outside the contract, or an unavailable approver. Classify exceptions by frequency, potential impact, required authority, and escalation owner. ‘AI could not handle it’ is not an operational diagnosis. Understanding why a case failed is what makes the human role more valuable to process improvement.",
-            "Build an exception log containing the detection reason, temporary handling, final decision owner, and preventive action, with appropriate access controls for sensitive records. If the same supplier-matching problem keeps arising at intake, redesigning a registration field may be better than routing every occurrence to a senior operator. Compare exception rates using the same definitions before and after the change. An increase may reflect better detection rather than worse performance, so review both the count and the severity of the cases recorded."
+            "As routine processing speeds up, hard problems concentrate in the remaining exceptions. Supplier mismatches, suspected duplicate bills, off-contract charges, and missing approvers cannot be swept together as things AI simply failed to handle.",
+            "Classify exceptions by frequency, potential loss, required authority, and escalation route, not by difficulty alone. Log the detection reason, interim handling, final decision maker, and preventive action, with access limits for sensitive records."
           ]
         },
         {
           "ja": [
-            "AI導入で空いた時間を他の単純作業で埋めるだけでは、責任範囲は変わりません。成果物の受入基準、例外時の承認ルート、導入後の効果測定など、自分が継続して担える判断を明確にします。ただし責任だけが増え、予算・人員・運用ルールを変える権限がなければ、問題発生時の負担を一方的に背負う可能性があります。新しい役割は権限と責任を対で設計すべきです。",
-            "上長との役割整理では「AI出力の品質監査を担う場合、どの基準で差し戻せるか」「重大な例外を誰にエスカレーションするか」「改善提案をどの会議で承認するか」を確認します。新しい責任を職務経歴書へ書く際も、担当を始めた事実と成果が出た事実を混同しません。まず担当境界と測定方法を合意し、その後に実績として説明できるものを増やします。"
+            "空いた時間を別の単純作業で埋めても、責任は広がりません。受入基準、例外の承認ルート、効果測定を担うことが条件です。",
+            "責任だけ増え、権限がなければ負担を背負うだけです。差し戻せる基準と相談先を上長と合意してから引き受けます。"
           ],
           "en": [
-            "Time released by automation is not automatically converted into greater responsibility. Identify a new outcome that the role can own: acceptance criteria for generated work, the route for escalating exceptional cases, or measurement of the process after deployment. Responsibility without authority to change budgets, staffing, or operating rules can instead leave a worker accountable for risks they cannot manage. Redesign both the decision rights and the accountability boundary.",
-            "In a role discussion, ask what gives you permission to reject an AI-generated output, who handles a high-impact exception, and which forum approves a process change. Set the acceptance standard before making an individual responsible for meeting it. On the resume, distinguish being assigned quality monitoring from showing that monitoring reduced a measured risk. New accountability is worth recording, but an unmeasured result should not be presented as a proven improvement."
+            "Refilling time saved by automation with more simple tasks expands no responsibility at all. Owning acceptance criteria, the approval route for exceptions, and post-deployment measurement is what actually changes the shape of a role.",
+            "Responsibility without authority to change rules, budgets, or staffing is only a burden shifted onto one person. Agree rejection criteria, escalation routes, and approval forums with your manager before accepting the new accountability."
           ]
         },
         {
           "ja": [
-            "「AIを導入した」だけでは成果の説明になりません。導入前の処理手順、対象件数、手作業時間、誤りの発見方法を記録し、試験範囲と停止条件を決めます。例えばFAQの初稿作成を支援したなら、作成時間の減少だけでなく、レビュー後の修正率や根拠リンクの正確性を確認します。試験対象の条件が異なるまま導入前後を比較すると、ツールの効果を過大評価する可能性があります。",
-            "説明できる実績は「どの課題に、どのような制限付きの方法を使い、どんな指標で、どの期間確認したか」です。初稿作成を10分から4分に短縮できても、確認に追加で8分かかれば総工数は増えています。効果がない場合はモデルの精度だけを疑わず、入力情報、レビュー工程、対象業務の選択を見直します。導入をやめる判断も、根拠とともに残せば再利用できる実務知識です。"
+            "「AIを導入しました」は成果ではありません。導入前の手順、件数、手作業時間、誤りの見つけ方を先に記録します。",
+            "初稿が10分から4分になっても、確認に8分増えれば総工数は増えます。修正率と根拠の正確さまで含めて測ります。"
           ],
           "en": [
-            "‘Implemented AI’ is a tool description, not an outcome. Record the previous workflow, sample size, manual processing time, error-detection method, pilot boundary, and stop condition. For an internal FAQ drafting assistant, measure the time to create a first draft together with corrections after review and accuracy of source links. A before-and-after comparison made on different question types can misstate the benefit even if the output appears faster.",
-            "A portable case study explains the problem, bounded intervention, measurement method, review period, and result. If drafting falls from ten minutes to four but verification adds eight minutes, total work has increased. When a pilot does not deliver the expected benefit, investigate the input data, review design, and choice of task instead of asserting that the model alone was defective. Record a decision not to deploy and its evidence when appropriate. A disciplined negative result can improve the next automation project."
+            "Saying you introduced AI is a tool description, not a result worth reporting. First record the prior workflow, case volume, manual processing time, error detection method, pilot boundary, and the condition for stopping.",
+            "If drafting drops from ten minutes to four but verification adds eight minutes, total work has grown, not shrunk. Measure correction rates after review and the accuracy of source links alongside the headline saving."
           ]
         },
         {
           "ja": [
-            "生成物の品質を「もっともらしい文章か」で評価しないことが基本です。必要な情報が欠けていないか、引用元が実在するか、顧客へ出してよい表現か、誤りを誰が訂正するかを業務別に定めます。社内メモの要約と、外部に出す医療・法務・人事関連の判断では、必要な確認水準が違います。品質確認を担当するなら、チェック結果を記録して問題の種類を分析できる仕組みが必要です。",
-            "具体的には、サンプルから入力例を集め、正解条件と不合格条件をあらかじめ定義します。数字の転記誤り、情報の欠落、誤った参照、機密漏えいの可能性などを別々に数え、同じ原因の再発を追います。自動チェックが通っても、人の判断が必要なケースは残ります。どの基準で運用を停止できるか、復旧後に誰が承認するかも品質管理者の役割に含めて設計します。"
+            "品質は「もっともらしさ」では測れません。必要情報、引用元の実在、開示の可否、訂正の担当を業務ごとに決めます。",
+            "転記ミス、欠落、誤った参照、機密漏えいを別々に数えます。重大な失敗時に誰が止め、誰が再開を承認するかも決めます。"
           ],
           "en": [
-            "Output quality should not be judged by whether a paragraph sounds confident. For each workflow, define required information, valid evidence sources, prohibited disclosures, and the person responsible for corrections. An internal meeting summary and a customer-facing decision about health, employment, or legal rights require different review procedures. If your new role is quality owner, make the results of those reviews observable so that errors can be classified and corrected systematically.",
-            "Collect representative input examples and define passing and failing outcomes before rollout. Track transcription mistakes, omitted facts, incorrect references, and possible data disclosure as separate error types. Monitor whether the same root cause recurs, not just the total number of generated responses. Automated checks can reduce routine review work but do not remove the need for qualified human judgment in sensitive cases. State who can suspend the workflow after a serious failure and who approves restarting it; a quality title without that operational authority is incomplete."
+            "Quality is not whether a paragraph sounds plausible and confident on first reading. For each workflow, define required information, whether cited sources actually exist, disclosure limits, and the person responsible for correcting mistakes.",
+            "Count transcription errors, omitted facts, incorrect references, and possible disclosure of confidential information as separate error types. Decide in advance who can suspend the workflow after serious failure and who approves restarting it."
           ]
         },
         {
           "ja": [
-            "既存の作業をAIへ渡して終わりにせず、入力から最終確認までの流れを再設計します。例えば社内問い合わせ対応では、質問を分類し、参照する正本を指定し、低リスクな回答案だけを生成し、権限が必要なケースは担当部署へ送ります。単に回答文章を速く作っても、承認待ちや誤った問い合わせ先が残れば、顧客や社員が感じる遅さは改善しません。処理全体のボトルネックを測る視点が必要です。",
-            "新しい業務図には「人が判断する節点」「誤りを検出する節点」「データが外部へ出る節点」を明示します。ツールの速度だけでなく、問い合わせから解決までの総時間、差戻しの割合、担当部署への誤送を導入前後で比較します。改善案が実行されなければ理由を記録し、部署横断で必要な合意を整理します。プロンプト作成の経験を、運用を変えた実績へつなげるための工程です。"
+            "作業をAIに渡して終わりではありません。入力から最終確認まで、流れ全体を組み替えることが設計です。",
+            "人が判断する点、誤りを見つける点、情報が外に出る点を業務図に示します。解決までの総時間と差し戻し率で比べます。"
           ],
           "en": [
-            "Automation should trigger redesign of the whole workflow, not merely replace a person who used to type the first draft. In an internal help desk, classify requests, identify an authoritative knowledge source, generate drafts only for low-risk categories, and route requests requiring permissions to the responsible team. Faster drafting does not improve the employee’s experience if approval queues and misrouted tickets remain unchanged. Measure the time from request to resolution rather than celebrating the speed of one intermediate activity.",
-            "In a redesigned process map, identify where a person exercises judgment, where errors are detected, and where information may leave the organization. Compare end-to-end resolution time, rework, and incorrect routing before and after the change. When a proposed improvement is rejected, record the constraints and decisions that prevented adoption. Cross-functional alignment can be as important as writing a prompt. The valuable evidence is that the operating system changed in a controlled way, not simply that an AI feature was installed."
+            "Handing one task to AI and stopping there is not redesign of anything meaningful. Rebuilding the entire flow, from initial input to final confirmation, is where genuine process design and durable value begin.",
+            "Mark clearly where people exercise judgment, where errors are detected, and where information may leave the organization. Compare total time from request to resolution, rework rates, and misrouting before and after the change."
           ]
         },
         {
           "ja": [
-            "将来の役割を「AIを使える人」とだけ定義すると、道具が普及するたびに説明が弱くなります。担当する業務成果、扱う例外、守る品質基準、判断できる範囲を中心に職務を再記述してください。たとえば「月次報告を作成する担当」から「報告データの品質を管理し、経営判断に必要な例外を抽出する担当」へ変えるなら、成果物も責任者も異なります。自分が実際に引き受けていない権限を加えないことが前提です。",
-            "30日間の役割再定義では、最初の週に業務を棚卸しし、次に低リスクな一工程を試し、第三週に品質と総工数を比較し、最後に上長と役割境界を合意します。転職活動ではツール名よりも「何を自動化し、どの例外と品質を自分が管理し、結果をどう測定したか」を話せるようにします。市場価値が必ず上がると保証せず、狙う求人や顧客が実際に求める責任との適合を検証します。"
+            "「AIを使える人」という肩書きは、普及とともに色あせます。成果、扱う例外、守る品質、判断できる範囲で職務を書き直します。",
+            "30日で棚卸し、試験、比較、上長との合意まで進めます。転職ではツール名より、何を自動化し何を管理したかを語ります。"
           ],
           "en": [
-            "Defining yourself only as ‘someone who can use AI’ becomes less informative as tools become widely available. Rewrite the role around the business outcome you support, the exceptions you manage, the quality standard you enforce, and the decisions you are actually authorized to make. Moving from ‘prepare the monthly report’ to ‘own reporting-data quality and surface exceptions requiring executive action’ changes both the output and the accountability. Do not add decision rights you have not been granted.",
-            "A practical thirty-day redesign starts by inventorying work in week one, piloting a low-risk step in week two, comparing end-to-end time and quality in week three, and agreeing a revised role boundary with the responsible manager in week four. In a job interview, describe what was automated, which risks and exceptions remained yours, and how the result was evaluated. Do not assume that learning a particular tool guarantees greater pay. Check whether the new responsibility matches what actual target roles and clients request."
+            "Calling yourself someone who can use AI fades quickly as the tools become commonplace everywhere. Rewrite your role around outcomes supported, exceptions managed, quality standards guarded, and decisions you are actually authorized to make.",
+            "In thirty days, inventory the work, pilot one low-risk step, compare total time and quality, then agree the revised boundary. In interviews, describe what you automated and managed, never tool names alone."
           ]
         }
       ]
@@ -1057,114 +1057,82 @@
       "section_copy": [
         {
           "ja": [
-            "判断ログに残す価値があるのは、単に作業した案件ではなく、複数の選択肢から何かを選んだ場面です。優先順位、仕様、予算、進め方、撤退判断など、自分またはチームの方針が変わった瞬間を対象にします。",
-            "すべてを記録しようとすると続きません。月に数件でも、後から「なぜその判断をしたか」を説明できる案件を選び、職務経歴書に転用できる粒度で残します。",
-            "例えばシステム移行で切替日を判断した案件なら、障害率、繁忙期、戻し手順、関係部署の準備状況まで残します。単に「移行日を決定」と書くより、何を比較してその日を選んだのかが分かれば、面談でも判断能力として説明できます。ログに残す対象は、後から成果だけ見ても判断の難しさが消えてしまう案件ほど価値があります。",
-            "記録対象を選ぶ補助基準として、「他の人が同じ情報を持っても同じ判断をしたか」を考える方法があります。答えが分かれそうな案件ほど、自分の判断基準を残す価値があります。定型処理は省き、解釈や優先順位付けが必要だった場面を優先すると、ログがキャリア資本として機能します。"
+            "残すのは作業した案件ではなく、選択肢から何かを選んだ場面です。優先順位、仕様、予算、撤退判断など、方針が変わった瞬間を対象にします。",
+            "すべてを記録すると続きません。月に数件、「なぜその判断か」を説明できる案件で十分です。他の人なら違う判断をしそうな案件ほど価値があります。"
           ],
           "en": [
-            "A useful decision log captures moments when a choice changed direction, not every task completed. Priorities, scope, budget, sequencing, escalation, and stop decisions are stronger entries because they reveal judgment under alternatives.",
-            "Do not log everything. A few decisions each month are enough if they preserve what was at stake, what options existed, and why the choice mattered to the role you may later describe on a resume.",
-            "For example, if the decision concerned a system cutover date, preserve the failure-rate history, peak-business calendar, rollback readiness, and status of dependent teams. A resume line saying only that you 'decided the migration date' hides the reasoning. The log should make it possible to explain why that date was selected, what evidence was available, and which risks remained unresolved. Decisions whose difficulty disappears after a successful outcome are especially worth preserving.",
-            "A useful filter is to ask whether another competent person with the same information might reasonably have chosen differently. If so, the decision probably contains real judgment worth preserving. Routine execution can be omitted. Prioritize moments that required interpretation, prioritization, or balancing competing risks, because those entries are more likely to become evidence of decision quality rather than a diary of completed work."
+            "Log decisions where you chose between real alternatives, not tasks you merely completed. Priorities, scope, budget, sequencing, and stop decisions reveal judgment because the direction of the work changed then.",
+            "Do not try to log everything, because that habit will not last. A few entries a month are enough if they explain why the choice mattered. Decisions another competent person might reasonably have made differently are especially worth preserving."
           ]
         },
         {
           "ja": [
-            "選択肢は「採用案」だけでなく、捨てた案も残します。案A・案B・現状維持のように並べると、判断が単なる思いつきではなく比較の結果だったことを示せます。",
-            "後から成果だけを見ると、最初から正解が分かっていたように見えます。却下した案とその理由を残すことで、当時の不確実性と判断品質を復元できます。",
-            "選択肢の記録では、実行コストだけでなく「選ばなかった場合のリスク」も書きます。外注、内製、延期の三案なら、費用、立ち上がり速度、品質責任、将来の保守負担を並べます。採用案の長所だけを残すと結論ありきに見えるため、弱点も同じ行に置いて比較可能にします。",
-            "選択肢ごとに前提条件を一行で添えると、後から比較しやすくなります。外注案は専門人材が確保できること、内製案は社内工数を確保できること、延期案は顧客影響を許容できることなど、成立条件を明記します。結果だけでなく、どの前提が外れたかも振り返れます。"
+            "採用案だけでなく、捨てた案も残します。案A、案B、現状維持を並べれば、判断が思いつきではなく比較の結果だと示せます。",
+            "各案にはコスト、選ばなかった場合のリスク、前提条件を添えます。採用案の弱点も並べることで、結論ありきの記録に見えなくなります。"
           ],
           "en": [
-            "Record rejected options as well as the selected one. Listing option A, option B, and no-change can show that the decision resulted from comparison rather than hindsight.",
-            "Outcomes can make the winning option look obvious after the fact. Preserving rejected alternatives and their reasons reconstructs the uncertainty that existed when the decision was actually made.",
-            "When recording alternatives, include the risk of not selecting each option, not only implementation cost. If the choice was outsource, build internally, or delay, compare price, ramp-up speed, quality ownership, and future maintenance. A log that records only the benefits of the selected path looks like retrospective justification. Put disadvantages and rejected assumptions beside the winning option so a future reader can reconstruct the actual comparison.",
-            "Add the assumptions that made each alternative viable. Outsourcing may depend on supplier capacity, internal build may depend on available engineering time, and delay may depend on customers tolerating the wait. When an outcome later disappoints, you can then see whether the reasoning was poor or an assumption simply failed. That distinction is useful both for learning and for explaining the decision accurately in an interview."
+            "Record rejected options alongside the winner. Listing option A, option B, and the option of making no change shows that the decision came from comparison, not from hindsight or impulse.",
+            "For each option, note implementation cost, the risk of not choosing it, and the assumption that made it viable. Include the winner's weaknesses too, so the log does not read like retrospective justification."
           ]
         },
         {
           "ja": [
-            "制約は、予算、納期、人員、法規制、既存システム、顧客影響などに分けて書きます。同じ判断でも、自由に選べたのか、厳しい条件下で選んだのかで意味が変わります。",
-            "制約を書かないログは、後から読むと判断の難しさを誇張したり逆に過小評価したりします。条件を明記しておけば、別の環境で再現できるかも検討しやすくなります。",
-            "制約条件は判断の前提なので、後から書き足すのではなく決定時点で固定します。人員不足、顧客への停止告知期限、法令上の締切など、変更できない条件と交渉可能な条件を分けます。これにより、別案件で似た判断をする際に「同じ方法が使える条件」と「使えない条件」を見分けられます。",
-            "制約には優先順位を付けます。すべてを同じ重みで扱うと判断根拠がぼやけるため、「法令期限は絶対」「予算は交渉可能」「機能範囲は調整可能」のように分類します。将来似た案件を説明するときも、何を動かせず何を動かしたかが明確になります。"
+            "予算、納期、人員、法規制、既存システム、顧客影響を分けて書きます。自由に選んだ判断と厳しい条件下の判断では、意味が違います。",
+            "制約は決定時点で固定し、動かせない条件と交渉できる条件を分けます。優先順位まで残すと難しさが正確に伝わります。"
           ],
           "en": [
-            "Capture constraints such as budget, deadline, staffing, regulation, legacy systems, and customer impact. The same choice has different significance when it was made freely versus under severe operating limits.",
-            "Without constraints, a later reader may overstate or understate the difficulty of the decision. Recording them also helps assess whether the same approach could transfer to another organization.",
-            "Constraints should be frozen at the time of the decision rather than reconstructed from memory later. Separate non-negotiable conditions, such as a regulatory deadline or customer blackout period, from constraints that could have been changed through negotiation. This distinction helps you later judge whether the decision method transfers to a new context or depended on conditions that no longer apply.",
-            "Rank constraints instead of listing them as equally important. A regulatory deadline may be fixed, budget may be negotiable, and feature scope may be flexible. This shows what could and could not move when the choice was made. Later, when comparing a similar project, you can identify whether the same method still applies or whether a different constraint hierarchy would produce a different decision."
+            "Separate the constraints: budget, deadline, staffing, regulation, legacy systems, and customer impact. Exactly the same choice means something very different when it was made freely rather than under severe operating limits.",
+            "Freeze constraints at decision time, and separate non-negotiable conditions from negotiable ones. Rank them: a regulatory deadline may be fixed, budget negotiable, and scope flexible."
           ]
         },
         {
           "ja": [
-            "自分の権限は、提案、推薦、最終決定、実行承認のどこまでだったかを分けて書きます。「決めた」と書いていても、実際には上司が最終承認したなら、その境界を正確に残します。",
-            "権限の明記は実績を弱くするためではありません。むしろ、どの範囲で責任を引き受けたかが分かるため、採用側や発注側が次の役割で任せられる範囲を判断しやすくなります。",
-            "自分の権限を残す際は、RACIのような形式を使う必要はありませんが、少なくとも提案者、承認者、実行責任者を区別します。上司の決裁を受けて実行した案件でも、選択肢設計やリスク評価を自分が担ったなら、それは十分に説明可能な判断実績です。権限を盛らず、実際に担った判断部分を強く書きます。",
-            "権限の境界は案件ごとに変わるため、役職だけで推測しません。同じマネージャーでも採用は決められるが予算は決められないことがあります。判断ログでは、実際に委任された範囲を案件単位で記録し、肩書きより具体的な意思決定権を証拠として残します。"
+            "提案、推薦、最終決定、実行承認のどこまでを担ったかを書きます。上司が最終承認したなら、その境界を正確に残します。",
+            "権限を盛らない記録は実績を弱くしません。選択肢の設計やリスク評価を担った事実自体が、説明できる判断実績になります。"
           ],
           "en": [
-            "State whether you proposed, recommended, approved, or executed the decision. If final authority sat with an executive, record that boundary rather than describing the whole decision as yours.",
-            "Clarifying authority does not weaken the story. It makes accountability legible and helps a future employer or client understand what level of ownership you have already exercised.",
-            "You do not need a formal RACI chart, but distinguish proposer, approver, and execution owner. A decision approved by your manager can still demonstrate judgment if you designed the alternatives, quantified the risks, and recommended the course of action. Avoid inflating authority; instead, describe the part of the decision process you genuinely owned and how your work changed what the final approver was able to decide.",
-            "Authority should be recorded per decision rather than inferred from title. The same manager may control hiring but not capital expenditure. Note the actual delegated boundary for each case. This produces more precise career evidence than saying only that you were a manager or project lead, and it helps a future interviewer understand the types of decisions you have genuinely exercised."
+            "State whether you proposed, recommended, approved, or executed the decision. If final authority sat with your manager or an executive, record that boundary accurately instead of describing the whole decision as yours.",
+            "Honest authority does not weaken the story. Designing alternatives, quantifying risks, and making the recommendation is itself credible judgment, even when someone else gave final approval."
           ]
         },
         {
           "ja": [
-            "採用理由は「良さそうだった」ではなく、評価軸と比較結果で残します。費用、速度、品質、リスク、顧客影響のうち何を優先したのかを明記します。",
-            "判断基準が残っていると、結果が悪かった場合でも当時の判断品質を検証できます。成功だけを集めるより、基準と根拠を残す方が次の意思決定にも使えます。",
-            "採用理由には、最終的に何を諦めたかも含めます。速度を優先して機能範囲を絞った、コストを抑えるため自動化率を下げたなど、トレードオフが見えると意思決定の輪郭が出ます。万能な案を選んだように書くより、制約下で何を優先したかを記録する方が実務能力を伝えやすくなります。",
-            "採用理由には判断時点の情報鮮度も残します。古い売上データ、限られた顧客インタビュー、短い検証期間など、不完全な情報で決めた場合はその制約を明記します。完全情報を前提にした説明より、限られた情報でどの不確実性を許容したかの方が実務に近い評価材料になります。"
+            "採用理由は「良さそうだった」ではなく、費用、速度、品質、リスク、顧客影響の評価軸と比較結果で残します。",
+            "諦めたものも含めてください。速度のために機能を絞った事実や、不完全な情報で決めた制約が、当時の判断品質を検証可能にします。"
           ],
           "en": [
-            "Document why the selected option won using explicit criteria such as cost, speed, quality, risk, or customer impact. Avoid retrospective labels like 'best option' without the comparison behind them.",
-            "When criteria are recorded, the quality of the decision can be reviewed even if the outcome later disappoints. This is more useful than collecting only successful stories.",
-            "The rationale should also state what the team deliberately gave up. A faster launch may have required narrower scope, while a lower-cost option may have reduced automation. Recording the sacrificed benefit makes the trade-off visible. Real decisions rarely maximize every objective, so documenting the priority order creates stronger evidence of judgment than describing the selected option as universally superior.",
-            "Record the freshness and limitations of the information available. A decision made using partial customer interviews, an old sales forecast, or a short pilot should say so. The most valuable evidence is often how you handled uncertainty, not whether you had perfect data. Showing what remained unknown and which uncertainty you accepted makes the story more realistic and less like hindsight reconstruction."
+            "Document why the winning option won, using explicit criteria such as cost, speed, quality, risk, or customer impact. Avoid empty labels like 'best option' when there is no recorded comparison behind them.",
+            "Also record what you deliberately gave up, such as narrowing scope to protect speed. If information was incomplete, old, or based on a short test, say so; that lets others judge decision quality fairly."
           ]
         },
         {
           "ja": [
-            "結果は判断時点では分からないため、後から追記する前提にします。30日後、四半期後など確認日を決め、想定どおりだった点と外れた点を分けます。",
-            "成果が出なかった判断も削除しません。結果と判断を分離して残すと、失敗から何を学び、次にどのルールを変えたかまで職務経歴の材料になります。",
-            "結果追記では、成功・失敗の二択にせず、期待した効果、予期しなかった副作用、次回変える点を分けます。例えば処理時間は短縮したが問い合わせが増えたなら、改善と副作用を両方残します。この記録があると、職務経歴書でも「改善した」だけでなく、改善後にどのように運用を修正したかまで説明できます。",
-            "結果追記の際は、自分の判断以外の外部要因も分けます。市場環境、組織変更、予算停止などが結果に影響した場合、それを注記しておけば因果を過大評価しません。良い結果でも悪い結果でも、判断の質と偶然を切り分ける姿勢がログの信頼性を高めます。"
+            "結果は後から追記する前提にします。30日後や四半期後に確認日を置き、想定どおりの点と外れた点を分けます。",
+            "成果が出なかった判断も削除しません。副作用や外部要因も分けると、判断の質と偶然を切り分けられ、次に変えるルールが見えます。"
           ],
           "en": [
-            "Outcomes are unknown at decision time, so the log should expect later updates. Set a review date such as 30 or 90 days later and compare expected versus observed effects.",
-            "Do not delete decisions that failed. Separating outcome from reasoning lets you show what changed in your process and how you learned from evidence rather than editing history.",
-            "Update outcomes in more than a pass-or-fail format. Record the intended effect, unexpected side effects, and what you would change in a later iteration. If processing time fell but support questions increased, preserve both facts. This turns a decision log into evidence of operational learning and lets a future resume story explain not just the first intervention but how you adapted after observing the result.",
-            "When adding outcomes, separate external events from the effect of the decision. A market shift, reorganization, or budget freeze may materially alter the result. Noting those factors reduces the temptation to claim full credit for success or full blame for failure. The log becomes stronger when it preserves the difference between decision quality, execution quality, and circumstances outside the team's control."
+            "Outcomes are unknown at decision time, so build the log expecting later updates. Set a review date, such as thirty or ninety days later, and record what matched expectations and what did not.",
+            "Do not delete decisions that failed. Note the intended effect, unexpected side effects, and external factors separately, so decision quality is never confused with luck, poor execution, or circumstances that changed afterward."
           ]
         },
         {
           "ja": [
-            "社内限定情報と、社外で説明できる要約を分けます。顧客名、機密数値、未公開戦略は持ち出さず、問題構造、自分の役割、判断基準だけを抽象化して残します。",
-            "私物端末へ機密資料を保存する必要はありません。将来の説明用には、公開可能な範囲のメタ情報だけを残し、元資料は勤務先のルールに従って管理します。",
-            "守秘範囲を分けるときは、公開可能な要約を最初から作っておくと便利です。「金融機関A」「売上○億円」といった推測可能な情報を避け、業務類型、課題、判断、結果を一般化します。数値が機密なら割合やレンジも勝手に公開せず、契約上許される範囲だけを使います。証拠の存在と公開可能性は別物です。",
-            "守秘範囲の判断に迷う場合は、固有情報を削るだけでなく「この説明で相手が元顧客を推測できないか」を確認します。プロジェクト時期、地域、規模、特殊な技術の組み合わせでも特定されることがあります。安全側に抽象化しても、意思決定の構造は十分説明できます。"
+            "顧客名、機密数値、未公開戦略は持ち出さず、問題の構造、自分の役割、判断基準だけを抽象化して残します。",
+            "名前を消しても時期、地域、規模の組み合わせで特定されることがあります。推測できないかを確認し、安全側に抽象化してください。"
           ],
           "en": [
-            "Separate confidential detail from a portable summary. Keep client names, restricted figures, and unreleased strategy inside approved systems while abstracting the problem structure, your role, and decision criteria.",
-            "There is no need to copy sensitive documents to a personal device. For future career use, preserve only the information you are permitted to retain and describe the rest at an appropriate level of abstraction.",
-            "Create an external-safe summary at the time you log the decision. Remove identifiers, sensitive revenue figures, unreleased strategy, and combinations of details that could reveal the client. If a metric is confidential, do not assume that percentages or ranges are automatically safe. Keep the internal source where policy requires it and retain only the abstracted problem, your decision role, and permitted outcome for career use.",
-            "Test confidentiality at the combination level, not just by deleting names. Timing, geography, scale, and a distinctive technology stack can sometimes identify a former client even when the name is removed. Abstract further when necessary. You can still explain the decision structure, alternatives, and your authority without revealing protected context, and that is usually enough for a credible career discussion."
+            "Keep client names, restricted figures, and unreleased strategy inside approved systems, following your employer's rules. For career use, abstract only the problem structure, your role, and the decision criteria you applied.",
+            "Removing a name is not always enough, because timing, geography, scale, and a distinctive technology combination can still identify a former client. Test the summary for that risk and abstract it further when needed."
           ]
         },
         {
           "ja": [
-            "職務経歴書へ移すときは、ログ全体を貼らず「課題→判断→結果→証拠」の一文または二文に圧縮します。判断理由を話せる状態が裏側にあれば、短い記述でも面談で深掘りに耐えます。",
-            "複数のログから、狙う役割に関連するものだけを選びます。件数より、判断の難しさと再現性が伝わる事例を優先します。",
-            "職務経歴書へ圧縮する段階では、ログの中から対象求人に効く判断を選びます。マネジメント職なら人員・優先順位、プロダクト職なら仕様・顧客影響、PMOならリスク・エスカレーションの判断を優先します。同じ経験でも応募先によって使うログは変わるため、原本は広く、提出文は狭くするのが実務的です。",
-            "圧縮後の職務経歴書文は、元ログへ逆にたどれる状態を保ちます。面談で「なぜその選択をしたのか」「他の案は何だったか」と聞かれた際に、記録から一貫して説明できることが重要です。短い一文を派手にするより、深掘りに耐える事実の連鎖を残します。"
+            "職務経歴書では、ログを「課題、判断、結果、証拠」の一文か二文に圧縮します。裏側に記録があれば、短い記述でも深掘りに耐えます。",
+            "事例は狙う役割に合うものだけを選びます。原本は広く、提出文は狭くが実務的です。件数より難しさと再現性を優先します。"
           ],
           "en": [
-            "For a resume, compress the full log into one or two lines: problem, decision, result, and evidence. The underlying log exists so the short claim can withstand deeper interview questions.",
-            "Select only the decisions relevant to the role you are pursuing. A smaller number of strong examples with clear ownership and evidence is more useful than a long list of routine choices.",
-            "When converting logs into resume evidence, select decisions that match the target role. A management role may care about staffing and prioritization decisions; a product role may care about scope and customer trade-offs; a PMO role may value risk and escalation decisions. Keep the underlying archive broad, but make the submitted claim narrow and relevant. The same project can support different stories without changing the facts.",
-            "After compressing an entry into a resume bullet, verify that every phrase can be traced back to the original log. If asked why the option was chosen or what alternatives existed, the answer should remain consistent with the record. A short bullet does not need to contain all context, but it should never require a stronger story in the interview than the evidence can support."
+            "For a resume, compress each log into one or two lines: problem, decision, result, and evidence. The full log stays behind that short claim, so the claim can withstand deeper questions in an interview.",
+            "Select only decisions relevant to the role you are pursuing, and keep every phrase traceable to the original log. A few difficult, repeatable examples are far stronger than a long list of routine choices."
           ]
         }
       ]
@@ -3041,8 +3009,8 @@
       "section_copy": [
         {
           "ja": [
-            "「この会社の、この製品の、この手順に詳しい」はスキルではない。環境の知識だ。環境が消えれば、一緒に消える。",
-            "スキルとは、場所を変えても再現できる判断と技術のことだ。まず自分の実績を、環境の知識と持ち運べる能力に仕分けろ。"
+            "「この会社の、この製品の、この手順に詳しい」はスキルではありません。環境の知識です。環境が消えれば、一緒に消えます。",
+            "スキルとは、場所を変えても再現できる判断と技術のことです。まず自分の実績を、環境の知識と持ち運べる能力に仕分けてください。"
           ],
           "en": [
             "\"Deep knowledge of this company, this product, this procedure\" is not a skill. It is knowledge of an environment, and it disappears when the environment does.",
@@ -3051,8 +3019,8 @@
         },
         {
           "ja": [
-            "社内略語、独自ツール、特定の承認フロー。社外で説明に3分以上かかる知識は、固有知識の疑いが濃い。",
-            "固有知識は無価値ではない。ただし、それは今の会社の中でのみ換金できる通貨だ。両替できない資産は、資産として数え方を変える。"
+            "社内略語、独自ツール、特定の承認フロー。社外で説明に3分以上かかる知識は、固有知識の疑いが濃いです。",
+            "固有知識は無価値ではありません。ただし、それは今の会社の中でのみ換金できる通貨です。両替できない資産は、資産としての数え方を変えてください。"
           ],
           "en": [
             "Internal acronyms, proprietary tools, a unique approval flow: knowledge that needs three minutes of explanation outside the company is probably employer-specific.",
@@ -3061,8 +3029,8 @@
         },
         {
           "ja": [
-            "市場の言葉で書かれた証拠を用意しろ。求人票の要件に対応する成果、第三者が確認できる成果物、数字の前提まで書かれた記録だ。",
-            "社内の表彰状は市場で読み替えてもらえない。翻訳の手間は、売る側が引き受けるものだ。"
+            "市場の言葉で書かれた証拠を用意してください。求人票の要件に対応する成果、第三者が確認できる成果物、数字の前提まで書かれた記録です。",
+            "社内の表彰状は市場で読み替えてもらえません。翻訳の手間は、売る側が引き受けるものです。"
           ],
           "en": [
             "Prepare evidence written in the market's language: outcomes mapped to posting requirements, artifacts a third party can inspect, and records that state the assumptions behind the numbers.",
@@ -3071,8 +3039,8 @@
         },
         {
           "ja": [
-            "隣の職種の求人を読み、自分の実績がどこまで刺さるか試せ。応募は最後の手段で、最初は読み比べで十分だ。",
-            "刺さらない部分が、集中の正体だ。足りないのは経験そのものではなく、隣の市場が読める形の証拠であることが多い。"
+            "隣の職種の求人を読み、自分の実績がどこまで刺さるか試してください。応募は最後の手段で、最初は読み比べで十分です。",
+            "刺さらない部分が、集中の正体です。足りないのは経験そのものではなく、隣の市場が読める形に整えた証拠のことが多いです。"
           ],
           "en": [
             "Read postings for adjacent roles and test how far your record reaches. Applications come later; comparison comes first.",
@@ -3081,8 +3049,8 @@
         },
         {
           "ja": [
-            "求人票から自分の主力技術の名前が減っていく。それが最初の兆候だ。次に来るのは、新規案件ではなく保守案件ばかり回ってくる変化だ。",
-            "兆候は感情ではなく件数で追え。四半期ごとに、求人の出現頻度と自分の案件の内訳を記録するだけでいい。"
+            "求人票から自分の主力技術の名前が減っていきます。それが最初の兆候です。次に来るのは、新規案件ではなく保守案件ばかり回ってくる変化です。",
+            "兆候は感情ではなく件数で追ってください。四半期ごとに、求人の出現頻度と自分の案件の内訳を記録するだけで十分です。"
           ],
           "en": [
             "The first signal is your core technology appearing in fewer postings. The next is quieter: new-build work stops coming to you, and only maintenance remains.",
@@ -3091,8 +3059,8 @@
         },
         {
           "ja": [
-            "学ぶべきは「流行」ではなく「隣接性」だ。今の実績と地続きで、別の市場でも読める能力に投資しろ。",
-            "投資の順番は、証拠化の速さで決める。学んだ直後に成果物として見せられるものから手を付けろ。"
+            "学ぶ対象は「流行」ではなく「隣接性」です。今の実績と地続きで、別の市場でも読める能力に投資してください。",
+            "投資の順番は、証拠化の速さで決めてください。学んだ直後に成果物として見せられるものから手をつけてください。"
           ],
           "en": [
             "Invest by adjacency, not by trend. The right target connects to your existing record and reads clearly in at least one other market.",
@@ -3101,8 +3069,8 @@
         },
         {
           "ja": [
-            "固有名詞と機密数値を外せば、課題の構造と自分の判断は語れる。守秘は「何も話せない」という意味ではない。",
-            "話せる形に整える作業は、在職中にしかできない。辞めてからでは、確認も修正もできないからだ。"
+            "固有名詞と機密数値を外せば、課題の構造と自分の判断は語れます。守秘は「何も話せない」という意味ではありません。",
+            "話せる形に整える作業は、在職中にしかできません。辞めてからでは、確認も修正もできないからです。"
           ],
           "en": [
             "Remove names and confidential figures, and the problem structure and your decisions remain speakable. Confidentiality does not mean silence; it means editing.",
@@ -3111,8 +3079,8 @@
         },
         {
           "ja": [
-            "集中度は一度測って終わりの数字ではない。案件構成も市場の需要も動く。四半期ごとに、依存先の上位3つを書き直せ。",
-            "書き直すたびに「一つの依存先が消えたら何が残るか」を答えろ。答えが薄い四半期は、学習投資を増やす合図だ。"
+            "集中度は一度測って終わりの数字ではありません。案件構成も市場の需要も動きます。四半期ごとに、依存先の上位3つを書き直してください。",
+            "書き直すたびに「一つの依存先が消えたら何が残るか」に答えてください。答えが薄い四半期は、学習投資を増やす合図です。"
           ],
           "en": [
             "Concentration is not a number you measure once. Your project mix and market demand both move, so rewrite your top three dependencies every quarter.",
