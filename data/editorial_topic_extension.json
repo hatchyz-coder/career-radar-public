@@ -85,6 +85,88 @@
           "90日で再設計する",
           "Reset the portfolio every 90 days"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "社内評価が高くても、市場評価は別物です。肩書きや勤続年数だけでは、そのまま外部の採用担当には伝わりません。",
+            "直近の案件を時系列に並べ、着手前と完了時の状態を分けてください。自己評価と客観的な記録は決して混ぜないでください。"
+          ],
+          "en": [
+            "A strong internal reputation does not automatically travel in practice. Titles and years of service mean little to outside hiring managers unless you translate them into observable facts they can independently understand and verify.",
+            "Start with a recent assignment and record its starting conditions and final state in chronological order. Keep personal impressions separate from records, because mixing self-assessment with objective evidence weakens both accounts every time."
+          ]
+        },
+        {
+          "ja": [
+            "成果は、数字と期間で残して初めて証拠になります。「幅広く対応しました」という表現だけでは、再現性を判断してもらえません。",
+            "誰が方針を決め、どの判断を自分が引き受けたのかも添えてください。会議への参加と、対立する選択肢から方針を選んだ実績は別です。"
+          ],
+          "en": [
+            "Outcomes become evidence only when numbers and timeframes are attached to them. Saying you handled a wide range of work gives buyers no way to judge whether you can repeat the result elsewhere.",
+            "Also record who chose the direction, who executed it, and which trade-offs you personally owned. Attending a meeting is not decision ownership; resolving competing options and accepting the consequences clearly is."
+          ]
+        },
+        {
+          "ja": [
+            "意思決定の範囲は、金額や人数だけでは測れません。対立する選択肢から何を選び、何を捨てたのか、その過程こそが価値になります。",
+            "数字には母数と比較対象、担当範囲を必ず添えてください。変化が自分の行動にどこまで結び付くのかも、説明できるようにしてください。"
+          ],
+          "en": [
+            "Decision scope is not measured by budget or headcount alone. Its value lies in which competing options you chose between, what you deliberately gave up, and what constraints shaped that call at the time.",
+            "Attach a denominator, a comparison point, and your scope of responsibility to every number you cite. Explain how far the change connects to your own actions, without overstating your personal contribution."
+          ]
+        },
+        {
+          "ja": [
+            "業界知識は、別の業界の課題と掛け合わせたときに希少性が生まれます。深さだけでは持ち運べる強みにはなりません。",
+            "ただし成果の再現には条件があります。予算や権限、チーム規模、意思決定の速度を明示してから、応用できる範囲を考えてください。"
+          ],
+          "en": [
+            "Domain knowledge becomes scarce when you combine it with problems from another field. Depth alone does not travel; the combination shows buyers a capability that fewer experienced professionals can easily offer.",
+            "But results depend on conditions, so state them before claiming transferability. Budget, authority, team size, and decision speed all shape outcomes, and honest boundaries make your evidence more credible, not weaker."
+          ]
+        },
+        {
+          "ja": [
+            "かつての強みが、今の市場でそのまま評価されるとは限りません。相手が解きたい課題を、求人票や面談から丁寧に読み取ってください。",
+            "話したい経験の羅列は後回しで構いません。相手の課題に対応する根拠を先に示すことが、棚卸しにおける優先順位です。"
+          ],
+          "en": [
+            "A strength that once defined you may no longer match what the market needs. Read job descriptions and client conversations carefully to extract the actual problem buyers are trying to solve.",
+            "Listing every experience you want to discuss can wait in practice. Present evidence that answers the buyer's problem first, because that ordering is exactly how a serious portfolio review should be prioritized."
+          ]
+        },
+        {
+          "ja": [
+            "新しい市場では、小さなテストから始めてください。一度の不採用や無回答を、能力そのものへの結論にしないでください。",
+            "応募先と提案内容を少しずつ変え、反応の差を記録してください。市場の反応は求人在庫やタイミングにも大きく左右されます。"
+          ],
+          "en": [
+            "Test adjacent markets with small experiments rather than grand conclusions. Treat one rejection or one silent response as a single observation, never as a final verdict on your underlying capability at all.",
+            "Vary the target role and the evidence you present, then record how responses differ. Market reactions also depend on role inventory, timing, client circumstances, geography, and contract structure, not capability alone."
+          ]
+        },
+        {
+          "ja": [
+            "自分で語る実績より、第三者が確認できる証拠が効きます。成果物や具体例、数字を、同じ一つの事実に結び付けてください。",
+            "守秘義務がある場合は固有名詞や機密の数値を伏せてください。課題の構造と自分の判断なら、機密を守りながら伝えられます。"
+          ],
+          "en": [
+            "Evidence a third party can check consistently carries more weight than self-description. Connect a resume bullet, an interview story, a work artifact, and measurable boundaries so they all support the same fact.",
+            "Where confidentiality applies, remove client names and sensitive figures before sharing anything with clients or recruiters. You can still explain the problem structure, your decision, and the trade-off while fully respecting contractual duties."
+          ]
+        },
+        {
+          "ja": [
+            "棚卸しは一度で終わりません。90日ごとに実績と仮説を見直し、今週実行する改善を一つだけ決めてください。",
+            "反応が得られなければ前提を見直してください。一つの経路の反応だけで、市場価値の全体を決めてしまわないことが大切です。"
+          ],
+          "en": [
+            "A portfolio reset is not a one-time exercise. Every ninety days, review your evidence and hypotheses, choose one improvement to test this week, and set a date to check the result without exception.",
+            "If the response does not improve, revise the assumption instead of repeating the same application. Never let one channel's reaction define your total market value; test through multiple routes instead every time."
+          ]
+        }
       ]
     },
     "pmo-rate-negotiation-evidence": {
@@ -125,6 +207,88 @@
           "単価交渉材料へ変換する",
           "Convert evidence into rate arguments"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "会議を何回開いたかでは、単価は上がりません。何件の決定を前に進め、どれだけ停滞を解いたかで、評価ははっきり決まります。",
+            "着手前の状態と完了時の状態を時系列で並べ、自己評価ではなく、第三者が確認できる客観的な記録として示してください。"
+          ],
+          "en": [
+            "Buyers do not pay premiums for meetings attended by anyone. They pay for decisions moved forward, so count decisions closed and blockages removed, not sessions held or minutes produced in any serious negotiation.",
+            "Record the starting state and the end state in clear chronological sequence. Separate personal impressions from objective records a client can independently check and understand without your additional commentary across every recent assignment you cite."
+          ]
+        },
+        {
+          "ja": [
+            "課題を解消した事実は、誰が方針を決め、誰が実行したかをきちんと分けて初めて、交渉に使える確かな証拠になります。",
+            "会議に出席しただけの実績と、対立する選択肢から方針を選び、結果を引き受けた実績は、明確に分けて記述してください。"
+          ],
+          "en": [
+            "Issue resolution becomes usable evidence only when you clearly separate who chose the direction, who executed it, and which trade-offs you personally owned under pressure and time constraints for any future rate discussion.",
+            "Attending a meeting is not resolving a conflict between stakeholders. Distinguish mere presence from the moment you chose between competing options and personally carried the consequences of that choice when buyers compare competing candidates directly."
+          ]
+        },
+        {
+          "ja": [
+            "経営報告の質は、資料の厚さではなく、数字の読み方で伝わります。母数と比較対象、担当範囲を必ず添えてください。",
+            "成果を誇張せず、変化が自分の行動にどこまで結び付くかを説明できる形で提示すれば、報告への信頼も確実に高まります。"
+          ],
+          "en": [
+            "Executive reporting quality shows in how carefully you read numbers, not in deck thickness alone. Attach a denominator, a comparison period, and your exact scope of responsibility every time before you present any claim.",
+            "Do not inflate results to impress anyone in the room. Explain precisely how far a change connects to your own actions, so executives can trust both figure and judgement in every executive conversation you lead."
+          ]
+        },
+        {
+          "ja": [
+            "リスク低減は、避けられた遅延や抑えられた影響範囲を数字で示すことで、初めて説得力のある交渉材料になります。",
+            "同じ成果が出た条件として、予算、権限、チーム規模、意思決定速度を明示し、再現できる範囲を正直に示してください。"
+          ],
+          "en": [
+            "Risk reduction persuades only when you quantify the delay avoided and the impact contained, rather than simply listing risks you monitored passively in a register over time alone when you claim reduced exposure.",
+            "State the transfer conditions honestly and upfront for credibility: budget, authority, team size, and decision speed all shape whether the same result genuinely repeats in another organisation for the next assignment too."
+          ]
+        },
+        {
+          "ja": [
+            "部門横断の難易度は、関係者の多さではなく、利害が対立する難しい場面をどう束ね、合意まで運んだかで示してください。",
+            "発注側が本当に解きたい課題を求人票と面談から丁寧に読み取り、それに直接合う根拠を優先して提示してください。"
+          ],
+          "en": [
+            "Cross-functional complexity is not a simple headcount of stakeholders involved in the project. It is the difficulty of aligning conflicting interests and still landing one workable decision accepted by every department involved there.",
+            "Extract the buyer's actual underlying problem carefully from the role description and interview conversations. Present evidence answering that specific problem instead of listing every task you have performed for its own sake."
+          ]
+        },
+        {
+          "ja": [
+            "炎上対応は、頑張ったという物語では伝わりません。何が壊れ、どう優先順位を付け、立て直したかを構造で示してください。",
+            "一度の不採用や無回答を能力の結論にせず、提案先と証拠の見せ方を変えながら、反応の差を丁寧に記録してください。"
+          ],
+          "en": [
+            "Recovery work fails completely as a simple story of effort alone. Frame what broke, how you triaged priorities under pressure, and what measurably changed, in a clear structure when everything feels urgently broken.",
+            "Treat a single rejection or silence as one observation, not a final verdict on value. Vary the target and the evidence presented, then carefully record what changed in responses in comparable future situations."
+          ]
+        },
+        {
+          "ja": [
+            "役割境界が曖昧な実績は、高く評価されません。自分が引き受けた範囲と判断した内容を、具体的にはっきりと示してください。",
+            "顧客名や非公開数値は伏せても、課題の構造と自分の役割は説明できます。開示前に守秘義務を必ず確認してください。"
+          ],
+          "en": [
+            "Vague scope ownership kills pricing power in any serious negotiation. State exactly what you owned, what you decided, and where your responsibility clearly ended on each assignment you cite before you discuss money.",
+            "You can protect confidentiality fully without hiding your real value. Remove names and sensitive figures, retain the problem structure, and check your disclosure duties before sharing any artifacts without weakening your case."
+          ]
+        },
+        {
+          "ja": [
+            "集めた証拠は、職務経歴書の一文、面談の具体例、確認できる成果物を同じ事実に結び付けて、交渉材料に変えます。",
+            "今週実行する改善を一つ決め、結果を確認する日を設定し、反応が得られなければ前提そのものを見直してください。"
+          ],
+          "en": [
+            "Convert evidence into leverage by linking one single fact consistently across your resume, interview story, and verifiable artifact, with time, scale, or scope attached as measurable boundaries in your negotiation materials.",
+            "Choose one concrete improvement to test this week and set a firm review date. If responses do not improve, revise the underlying assumption rather than simply repeating applications at the agreed review point."
+          ]
+        }
       ]
     },
     "resume-achievement-evidence": {
@@ -653,6 +817,88 @@
           "30日後に仮説を更新する",
           "Update the hypothesis after 30 days"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "まず狙う役割と条件を一つに絞り、検証したい仮説を文章にしてください。幅広い希望では反応の理由が読めません。",
+            "直近の案件は着手前と完了時を分け、担当範囲と結果を記録します。自己評価ではなく、説明できる事実だけを残してください。"
+          ],
+          "en": [
+            "Start by narrowing your target to one role and one set of conditions, then state the hypothesis you want to test from the start. A broad wish list makes every response impossible to interpret clearly.",
+            "For a recent assignment, separate the starting state from the end state and record your scope and result. Keep only facts you can explain to any reviewer, not impressions or confident self assessment alone."
+          ]
+        },
+        {
+          "ja": [
+            "仮説に合う求人を集め、求人票から採用側が解きたい課題を読み取ってください。肩書きの一致だけで選ぶと判断を誤ります。",
+            "会議に参加した事実と、対立する選択肢から方針を選んだ実績は分けて書きます。自分が引き受けた判断を明確にしてください。"
+          ],
+          "en": [
+            "Collect roles that match your hypothesis and read each description for the problem the employer needs solved over the month. Matching job titles alone will mislead your choices and waste strong applications.",
+            "Separate attending meetings from actually choosing a direction among competing options, and state which trade offs you personally owned. Decision ownership is evidence; mere participation proves almost nothing to buyers at all."
+          ]
+        },
+        {
+          "ja": [
+            "直接応募では、同じ仮説を企業ごとに試し、書類通過や面談打診の有無を比べます。一社の無回答で結論は出しません。",
+            "成果の数字には母数、比較対象、担当範囲を添えてください。数字だけを切り出すと、貢献の大きさを誤解されてしまいます。"
+          ],
+          "en": [
+            "Apply directly to several employers with the same hypothesis and compare screening outcomes and interview invitations across the market. Silence from one company is data, never a verdict on your overall value.",
+            "Attach a denominator, a comparison point, and your exact scope to every number you present. A result stripped of context invites exaggeration and makes your real contribution harder to trust by serious employers."
+          ]
+        },
+        {
+          "ja": [
+            "紹介会社は複数使い、同じ経歴で提案の質や反応がどう違うか比較してください。担当者の得意領域でも結果は変わります。",
+            "成果が出た条件も伝えます。予算、権限、チーム規模、意思決定の速さを伏せると、再現できるか判断してもらえません。"
+          ],
+          "en": [
+            "Use several recruiters and compare how the same background is positioned and received in each conversation for the same candidate. A recruiter's specialty, inventory, and client relationships can change the outcome significantly.",
+            "State the conditions behind each result, including budget, authority, team size, and decision speed. Without those transfer conditions, employers cannot judge whether your success will repeat for them in their own organization."
+          ]
+        },
+        {
+          "ja": [
+            "LinkedInでは閲覧やスカウトの反応を、求人への応募とは別の観測点として見てください。沈黙も一つの記録になります。",
+            "プロフィールは経験の羅列ではなく、相手の課題に応える根拠を優先します。話したいことより、求められる証拠が先です。"
+          ],
+          "en": [
+            "Treat LinkedIn views, messages, and scout interest as a separate observation channel from formal applications over thirty days. Even silence belongs in your record, because patterns matter more than single reactions.",
+            "Shape your profile around evidence that answers the buyer's problem, not a catalogue of everything you have done. What employers need to verify should come before what you most want to present."
+          ]
+        },
+        {
+          "ja": [
+            "面談では結果だけでなく、聞かれた質問や評価された点をその日のうちに記録してください。記憶はすぐに曖昧になります。",
+            "不採用や無回答は能力の判決ではありません。応募先と提示する証拠を変え、反応の差が生まれた要因を検証してください。"
+          ],
+          "en": [
+            "After each interview, record the outcome, the questions asked, and the points that seemed to carry weight after every conversation. Notes written the same day stay accurate; memory fades and flatters quickly.",
+            "Treat rejection or silence as one observation in a small market experiment, not as a final judgement. Change the target or the evidence presented, then examine why responses differ across different employers."
+          ]
+        },
+        {
+          "ja": [
+            "見送り理由は、スキル不足、条件の不一致、在庫やタイミングなどに分類してください。混ぜると改善策が見えなくなります。",
+            "顧客名や非公開の数字は伏せても、課題の構造と自分の役割は説明できます。守秘を確認したうえで証拠を選んでください。"
+          ],
+          "en": [
+            "Classify every rejection by cause, such as skill gaps, condition mismatches, inventory limits, or simple timing. When reasons are mixed together, the next improvement becomes impossible to choose with confidence.",
+            "You can hide client names and unpublished figures while still explaining the problem structure and your role clearly. Check confidentiality duties first, then choose artifacts you may safely share with prospective employers."
+          ]
+        },
+        {
+          "ja": [
+            "30日たったら反応を並べ直し、仮説が当たった部分と外れた部分を分けてください。感想ではなく記録で更新します。",
+            "次は今週試す改善を一つだけ決め、結果を確認する日も決めます。反応がなければ前提を見直し、同じ応募を繰り返しません。"
+          ],
+          "en": [
+            "After thirty days, lay out all responses and separate where your hypothesis held from where it clearly failed. Update it from the record you kept, not from mood, memory, or later recollection.",
+            "Choose one improvement to test this week and set the date when you will review its result. If responses do not improve, revise the assumption instead of repeating identical applications to new employers."
+          ]
+        }
       ]
     },
     "salary-negotiation-decision-rights": {
@@ -693,6 +939,88 @@
           "交渉条件を優先順位化する",
           "Prioritize negotiation terms"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "提示額のうち、毎月確実に受け取れる固定報酬がいくらかを確認してください。総額に引かれると、安定部分の薄さを見落とします。",
+            "直近の実績を時系列に並べ、着手前と完了時の状態を分けて記録します。説明できる成果だけを残すことが、交渉の出発点になります。"
+          ],
+          "en": [
+            "Start by separating the guaranteed part of the offer from everything else, because a headline total can hide a surprisingly thin base salary that never actually changes month after month, year after year.",
+            "Record a recent assignment from its starting conditions to its observable end state, keeping only evidence that a hiring manager could independently understand and verify when you present your case later."
+          ]
+        },
+        {
+          "ja": [
+            "賞与やインセンティブは、支給条件と実績次第で変わります。満額を前提に計算すると、入社後の収入を読み違えてしまいます。",
+            "誰が方針を決め、どの判断を引き受けたかを整理してください。会議に出た事実と、対立する選択肢から選んだ実績は別物です。"
+          ],
+          "en": [
+            "Bonuses and incentives can swing widely with conditions and results, so never calculate your future income as if the maximum payout were already promised to you in a strong year for the company.",
+            "Identify who chose the direction, who executed it, and which trade-offs you personally owned, because attending meetings differs sharply from resolving conflicts between competing options in the rooms where decisions happen."
+          ]
+        },
+        {
+          "ja": [
+            "年収が上がっても、決められる範囲が狭まれば価値は下がります。何を決め、何に責任を持つのかを先に確かめてください。",
+            "数字には母数や比較対象、担当範囲を添えて読みます。成果を誇張せず、変化が自分の行動にどこまで結び付くかを説明できることが大切です。"
+          ],
+          "en": [
+            "A higher salary still loses value when the scope you may decide yourself quietly shrinks, so confirm exactly what you can decide before signing anything at all, however attractive the raise looks.",
+            "Attach a denominator, a comparison period, and your scope of responsibility to every number, so results never overstate what one person actually contributed to the outcome in the final result you report."
+          ]
+        },
+        {
+          "ja": [
+            "予算を動かせる権限は、成果の出し方を左右します。裁量の金額や承認の範囲が現職より狭くないかを確認してください。",
+            "同じ成果が別の組織でも出せるとは限りません。予算や権限、チーム規模、意思決定の速さなど、結果を左右した条件を明示します。"
+          ],
+          "en": [
+            "Authority over a budget changes how results can be produced at all, so check whether your spending discretion and approval range would narrow after the move or stay exactly the same.",
+            "A result may depend on budget, authority, team size, or decision speed, so state those transfer conditions before claiming the same approach works elsewhere too without testing that assumption first."
+          ]
+        },
+        {
+          "ja": [
+            "部下やチームの責任範囲は、肩書き以上に市場価値を決めます。人数や評価、育成まで担うのかを確認してください。",
+            "採用側が解きたい課題を求人票と面談から読み取ります。経験の羅列ではなく、相手の課題に応える根拠を優先して示します。"
+          ],
+          "en": [
+            "Responsibility for people shapes market value more than a title does, so confirm headcount, evaluation duties, and development expectations rather than accepting a vague managerial label just because it sounds senior.",
+            "Extract the actual problem the buyer needs solved from the role description and conversations, then present evidence addressing that problem instead of listing every task performed throughout your entire career history."
+          ]
+        },
+        {
+          "ja": [
+            "何で評価されるかが曖昧だと、努力の方向がずれます。成果の指標と評価の時期、決める相手を事前に確かめてください。",
+            "一度の不採用や無回答を能力の結論にしないでください。応募先と提案を変えて反応を記録し、差の要因を検証します。"
+          ],
+          "en": [
+            "When success measures stay vague, effort drifts toward the wrong targets, so clarify the metrics, the review timing, and who judges performance before you accept, no matter how generous it seems.",
+            "Treat a rejection or silence as one observation rather than a verdict, vary the target role and evidence presented, and record what changed between attempts before drawing conclusions about your value."
+          ]
+        },
+        {
+          "ja": [
+            "提示額だけでなく、3年後にどんな経験が残るかを置いてください。決裁範囲が広がる道筋があるかで、提示額の意味は変わります。",
+            "顧客名や数字は伏せても、課題の構造と自分の役割は説明できます。開示できる成果物を選び、守秘義務を先に確認します。"
+          ],
+          "en": [
+            "Place the offer against the experience it leaves behind in three years, because a clear path toward wider decision scope changes what today's figure means over the longer term ahead.",
+            "Remove client identities and sensitive figures while retaining the problem structure and your specific contribution, and check contractual confidentiality duties before sharing any supporting artifacts with prospective employers or clients."
+          ]
+        },
+        {
+          "ja": [
+            "金額、権限、責任範囲のすべてを勝ち取る必要はありません。譲れない条件と譲れる条件を分け、優先順位を決めてください。",
+            "検討で終わらせず、今週実行する改善を一つ決めます。確認する日を決め、反応がなければ前提を見直して次に反映します。"
+          ],
+          "en": [
+            "You do not need to win money, authority, and scope all at once, so separate non-negotiable terms from tradable ones and rank them before negotiating seriously with the hiring team in writing.",
+            "Choose one change to test this week and set a date to review the result, then revise the assumption instead of repeating the same application unchanged or sending the same materials again."
+          ]
+        }
       ]
     },
     "client-concentration-career-risk": {
@@ -733,6 +1061,88 @@
           "集中上限を決める",
           "Set a concentration limit"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "売上総額だけでは一社依存は見えません。顧客ごとの比率を並べますと、収入が一社の判断に委ねられている程度が見えます。",
+            "直近案件を時系列に並べ、着手前と完了時の状態を分けて記録してください。自己評価ではなく、説明できる事実だけを残します。"
+          ],
+          "en": [
+            "Total revenue alone hides concentration risk completely, every single time. List revenue share by client, and you finally see exactly how much income depends on one company's decisions and shifting priorities.",
+            "Record recent assignments in chronological sequence, carefully separating starting conditions from observable end states. Keep only facts that a third party could explain clearly, not impressions or self-assessment alone today."
+          ]
+        },
+        {
+          "ja": [
+            "契約終了時に売上と稼働がどれだけ消えるかを試算してください。高単価であるほど空白は大きく、焦りが交渉力を弱めます。",
+            "誰が方針を決め、どの判断を自分が引き受けたかを整理してください。会議への参加と、選択肢から選んだ実績は分けて記述します。"
+          ],
+          "en": [
+            "Model what disappears if the contract ends next month: revenue, workload, and internal references can vanish together. The higher the rate, the larger the gap and the weaker your negotiating position quickly becomes.",
+            "Clarify who chose the direction, who executed it, and which difficult trade-offs you personally owned. Attending meetings differs fundamentally from resolving genuine conflicts between competing options under real constraints and pressure."
+          ]
+        },
+        {
+          "ja": [
+            "依存は二種類あります。一社への依存と、業界や領域への依存です。顧客を変えても領域が同じなら、リスクは半分しか下がりません。",
+            "数字は母数と比較対象、担当範囲を添えて読んでください。成果を誇張せず、変化が自分の行動にどこまで結び付くかを示します。"
+          ],
+          "en": [
+            "Dependence actually comes in two distinct forms: dependence on one single client, and dependence on one narrow domain. Changing clients while keeping the same narrow domain only halves the underlying risk involved.",
+            "Read every number with its denominator, comparison period, and scope of responsibility clearly attached. Without those essential boundaries, reported results easily overstate what any single person actually contributed to outcomes."
+          ]
+        },
+        {
+          "ja": [
+            "紹介一本では、案件が途切れた瞬間に探し方まで失います。直接相談や紹介会社、過去の関係者、経路ごとに反応を記録してください。",
+            "同じ成果が別の組織でも出せるとは限りません。予算や権限、チーム規模、意思決定の速さなど、再現条件を明示してください。"
+          ],
+          "en": [
+            "A single referral route means losing your entire pipeline the moment current work stops unexpectedly. Record responses across direct inquiries, specialist agencies, and past contacts, and compare the patterns very carefully indeed.",
+            "Strong results may depend heavily on budget, authority, team size, or decision speed inside that organisation. State those transfer conditions explicitly before claiming the same approach works successfully elsewhere in practice."
+          ]
+        },
+        {
+          "ja": [
+            "実績が一社内でしか通用しない形では持ち運べません。課題の構造と自分の判断、結果を、相手の課題に対応する形で提示してください。",
+            "証拠は一つにしないでください。経歴書の一文、面談の具体例、成果物、数字や期間を同じ事実に結び付けますと判断しやすくなります。"
+          ],
+          "en": [
+            "Evidence trapped inside one client's systems and internal language cannot travel with you anywhere. Present the problem structure, your own decisions, and the results in terms that match the buyer's actual problem.",
+            "Build more than one independent proof point around exactly the same underlying fact. Connect a resume bullet, a concrete interview story, a shareable artifact, and measurable boundaries such as time and scope."
+          ]
+        },
+        {
+          "ja": [
+            "再契約は希望ではなく確率として見てください。予算や体制、担当者の異動など、継続を左右する条件の変化を定期的に確認します。",
+            "市場テストも有効です。無回答を結論にせず、応募先と提案を変えて反応を記録し、条件と表現の両面から要因を検証してください。"
+          ],
+          "en": [
+            "Treat renewal strictly as a probability, never as a hope or comfortable assumption about loyalty. Check regularly whether budgets, organisational structures, or key decision makers that determine continuation have already quietly changed.",
+            "Run small market experiments alongside the current contract, while you still have income security. Vary target roles and presented evidence, record all responses carefully, and never treat one rejection as a verdict."
+          ]
+        },
+        {
+          "ja": [
+            "代替顧客は終了後に慌てて探すものではありません。相談できる相手を持ち、次の受け皿を平時から少しずつ作ってください。",
+            "顧客名や非公開数値は伏せても、課題の構造と自分の役割は説明できます。開示可能な成果物を選び、守秘義務を先に確認してください。"
+          ],
+          "en": [
+            "Replacement clients simply cannot be built in panic after a sudden, unexpected termination. Develop trusted contacts during calm, stable periods, so a genuine alternative already exists before you actually need one urgently.",
+            "Remove client names and sensitive figures carefully, while retaining the problem structure and your specific personal contribution. Check contractual confidentiality duties first, before sharing any artifact with anyone at all outside."
+          ]
+        },
+        {
+          "ja": [
+            "一社への売上比率に自分の上限を決めてください。上限を超えたら新規受注より分散を優先するという基準が、依存を止めます。",
+            "今週実行する一つの改善と確認する日を決めてください。市場の反応は求人在庫や時期にも左右されますので、複数経路で検証します。"
+          ],
+          "en": [
+            "Finally, set your own clear ceiling for the revenue share coming from one single client. Once you exceed it, deliberately prioritising diversification over attractive new orders from that client protects you long-term.",
+            "Choose one concrete change to test this week and set a firm date to review the results. Market response reflects inventory and timing too, so always verify through multiple independent channels consistently."
+          ]
+        }
       ]
     },
     "executive-presence-evidence": {
@@ -773,6 +1183,88 @@
           "職務経歴書へ翻訳する",
           "Translate into resume evidence"
         ]
+      ],
+      "section_copy": [
+        {
+          "ja": [
+            "経営層の会議に出ただけでは実績にはなりませんので、出席した事実と実際に動かした変化は分けて具体的に記録してください。",
+            "着手前の状態と完了時の状態を時系列で並べますと、自分の関与がどこに効いたかが第三者にもはっきりと伝わりやすくなります。"
+          ],
+          "en": [
+            "Attending an executive meeting is not an achievement by itself, so please separate the simple fact of attendance from the concrete change you actually helped to move forward in practice for future reference.",
+            "When you record the starting conditions beside the final state in clear sequence, outside readers can see exactly where your involvement made an observable and meaningful difference to the outcome rather than relying on memory."
+          ]
+        },
+        {
+          "ja": [
+            "何を議題にしたかが残らなければ接点の価値は説明できませんので、論点の設定過程とその背景を必ず記録として残してください。",
+            "誰が方針を決め、誰が実行し、どの判断を自分が引き受けたかを分けますと、参加しただけの場合と決定した場合の違いが明確になります。"
+          ],
+          "en": [
+            "If the issue you framed is not captured in writing, the value of the access quickly disappears, so preserve how the question was defined and why it mattered to decision makers at the time.",
+            "Separate who chose the direction, who executed it, and which trade offs you personally owned, because simple participation and real decision ownership differ very sharply in market value for any later review."
+          ]
+        },
+        {
+          "ja": [
+            "選択肢を一つだけ示しますと判断には見えませんので、対立する案と比較の観点、それぞれを却下した理由まで整理してください。",
+            "売上や期間の数字には母数と比較対象、担当範囲を必ず添えますと、成果を誇張せずに自分の貢献の範囲を説明できます。"
+          ],
+          "en": [
+            "A single option does not look like genuine judgment, so present the competing alternatives together with the comparison criteria and the reasons each weaker option was rejected after discussion with supporting evidence.",
+            "Attach a denominator, a comparison period, and your precise scope of responsibility to every number, so your contribution is explained clearly without exaggerating the final result or your share in every case presented."
+          ]
+        },
+        {
+          "ja": [
+            "資料を配るだけでは弱いですので、推奨案とその根拠、捨てた案との違いを自分の言葉で明確に示すことが大切です。",
+            "同じ成果が再現できるかは予算や権限、チーム規模や決定速度で変わりますので、結果を左右した条件も明示してください。"
+          ],
+          "en": [
+            "Distributing materials alone is weak evidence, so state your recommendation, its reasoning, and how it clearly differed from the alternatives that you deliberately set aside for good reasons with clear ownership.",
+            "Whether the same result transfers elsewhere depends on budget, authority, team size, and decision speed, so name the conditions that shaped the outcome before claiming repeatability in another organisation for the reader."
+          ]
+        },
+        {
+          "ja": [
+            "反対意見を流しますと論点は曖昧になりますので、誰が何を懸念し、どう扱い、どう決着したかを具体的に記録してください。",
+            "採用側が解きたい課題に合わせて根拠を優先して選びますと、経験の羅列ではなく、使える証拠として相手に届きます。"
+          ],
+          "en": [
+            "If you gloss over serious objections, the issue stays vague, so record who raised which concern, how that concern was handled, and how it was finally resolved or accepted before moving on.",
+            "Choose and prioritise evidence that matches the actual problem the buyer wants solved, so your experience arrives as usable proof rather than a long and undifferentiated task list in the hiring process."
+          ]
+        },
+        {
+          "ja": [
+            "決まったことだけでは不十分ですので、決定事項と担当者、期限、その後の進捗や未達の理由まで継続して追跡してください。",
+            "一度の不採用や無回答で結論を出さず、応募先や提案内容を変えたときの反応の差を記録し、条件と表現の両面から検証してください。"
+          ],
+          "en": [
+            "A decision recorded alone is not enough, so track the decision itself, its named owner, its deadline, and the progress or shortfalls that followed in the later weeks of execution without losing detail.",
+            "Treat one rejection or silence as a single observation only, vary the target role and the proposal content, and record how the market response actually changed between those attempts across different channels."
+          ]
+        },
+        {
+          "ja": [
+            "決定と成果が結び付かなければ評価されませんので、何が変わったかを期間や範囲、関係者とともに具体的に示してください。",
+            "顧客名や機密数値は伏せましても、課題の構造と自分の判断、トレードオフと結果は守秘の範囲内で十分に説明できます。"
+          ],
+          "en": [
+            "Unless decisions connect clearly to outcomes, evaluators cannot price them fairly, so show what changed, over what period, within what scope, and with which stakeholders involved in delivery for independent readers.",
+            "You can remove client names and sensitive figures entirely while still explaining the problem structure, your own judgment, the trade off involved, and the resulting outcome in sufficient detail without breaking confidentiality."
+          ]
+        },
+        {
+          "ja": [
+            "最後は職務経歴書の一文へ翻訳しますので、論点と判断、結果を同じ事実で結び付け、面談でも話せる形で書いてください。",
+            "今週直す一文と結果を確認する日を決めますと、改善が検証可能になり、次の応募や商談にも学びが確実に反映されます。"
+          ],
+          "en": [
+            "Finally, translate the complete record into a concise resume bullet that links the issue, your judgment, and the result together to exactly the same underlying fact and evidence with supporting artefacts.",
+            "Choose one bullet to revise this week and set a specific date to review the response, so improvement becomes testable in the next application, interview, or client discussion going forward from here."
+          ]
+        }
       ]
     },
     "job-change-optionality-score": {

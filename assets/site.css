@@ -266,3 +266,6 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
   .review-result-card-wide { grid-column: auto; }
   .review-memo { min-height: 260px; }
 }
+
+.article-hero { margin: 0 0 34px; }
+.article-hero img { display: block; width: 100%; height: auto; border-radius: 12px; }
