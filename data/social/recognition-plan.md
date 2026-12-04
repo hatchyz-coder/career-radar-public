@@ -1,39 +1,39 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-12-04T23:06:44.643024+09:00
+Generated: 2026-12-05T02:08:53.799727+09:00
 
-## Today — day0 — 転職判断を責めずに検証するキャリア・ポストモーテム
+## Today — day3 — 一つの会社・技術に偏ったスキル資産を見直す方法
 
 ### LinkedIn
 
-【転職判断を責めずに検証するキャリア・ポストモーテム】
+【3日後にもう一度考えたい：一つの会社・技術に偏ったスキル資産を見直す方法】
 
-仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。
+公開から3日たって、もう一度『一つの会社・技術に偏ったスキル資産を見直す方法』を考えます。最初に読んだ時より、自分の経験に置き換えると違う論点が見えることがあります。
 
-一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。
+記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。
 
 CareerRadarで深掘り：
-https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-decision-postmortem_day0
+https://career.hdnjapan.com/ja/articles/skills-portfolio-concentration-risk.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=skills-portfolio-concentration-risk_day3
 
 #CareerRadar #キャリア #市場価値
 
 ### Facebook
 
-【転職判断を責めずに検証するキャリア・ポストモーテム】
+【3日後にもう一度考えたい：一つの会社・技術に偏ったスキル資産を見直す方法】
 
-仕事の入口や市場評価を一つの会社・一人の担当者だけに委ねない。CareerRadarでは、今回のテーマを『自分で選択肢を増やせる状態をどう作るか』という視点で整理しました。
+公開から3日たって、もう一度『一つの会社・技術に偏ったスキル資産を見直す方法』を考えます。最初に読んだ時より、自分の経験に置き換えると違う論点が見えることがあります。
 
-一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。
+記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。
 
 CareerRadarでは、感覚だけで結論を出さず、実績・判断・市場反応を分けて考えます。
 
-https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-decision-postmortem_day0
+https://career.hdnjapan.com/ja/articles/skills-portfolio-concentration-risk.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=skills-portfolio-concentration-risk_day3
 
 #CareerRadar #キャリア
 
 ### X
 
-【転職判断を責めずに検証するキャリア・ポストモーテム】
-一つの評価を結論にせず、複数の経路で市場の反応を確かめる。そのための材料として読んでみてください。
-https://career.hdnjapan.com/ja/articles/career-decision-postmortem.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=career-decision-postmortem_day0
+【一つの会社・技術に偏ったスキル資産を見直す方法】
+記事の主張を一つ、自分の実績や次の行動に置き換えてみてください。
+https://career.hdnjapan.com/ja/articles/skills-portfolio-concentration-risk.html?utm_source=x&utm_medium=social&utm_campaign=career_radar_recognition&utm_content=skills-portfolio-concentration-risk_day3
 #CareerRadar
