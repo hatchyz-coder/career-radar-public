@@ -1,18 +1,18 @@
 {
   "schema_version": "traffic-action-queue.v1",
-  "generated_at": "2026-12-04T10:47:36.490730+00:00",
+  "generated_at": "2026-12-05T03:01:16.686920+00:00",
   "source_generated_at": null,
   "site": "https://career.hdnjapan.com/",
   "actionable_count": 1,
   "items": [
     {
       "rank": 1,
-      "priority": "P2",
+      "priority": "P3",
       "lane": "editorial",
       "action_type": "expand_topic_cluster",
       "query": "フリーランス 2年目",
       "target_page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
-      "priority_score": 35.0,
+      "priority_score": 34.4,
       "category": "long_term",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -64,7 +64,7 @@
       "action_type": "observe",
       "query": "0地点 転職",
       "target_page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "priority_score": 13.5,
+      "priority_score": 12.1,
       "category": "observe",
       "reason": "データ量がまだ小さいため継続観測",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -77,7 +77,7 @@
       "action_type": "observe",
       "query": "転職エージェント 副業",
       "target_page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "priority_score": 13.3,
+      "priority_score": 12.0,
       "category": "observe",
       "reason": "データ量がまだ小さいため継続観測",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -114,19 +114,6 @@
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
-      "query": "株式会社hdnコーポレーション",
-      "target_page": "https://career.hdnjapan.com/contact.html",
-      "priority_score": 10.4,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 10,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
       "query": "40代転職 リスク",
       "target_page": "https://career.hdnjapan.com/ja/articles/midcareer-risk-budget.html",
       "priority_score": 8.2,
@@ -136,7 +123,7 @@
       "status": "observing"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -149,7 +136,7 @@
       "status": "observing"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -162,7 +149,7 @@
       "status": "observing"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -175,7 +162,7 @@
       "status": "observing"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -188,7 +175,7 @@
       "status": "observing"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -201,7 +188,7 @@
       "status": "observing"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
