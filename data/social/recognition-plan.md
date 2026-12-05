@@ -1,6 +1,6 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-12-05T09:09:40.975595+09:00
+Generated: 2026-12-05T10:44:59.746584+09:00
 
 ## Today — day3 — 一つの会社・技術に偏ったスキル資産を見直す方法
 
