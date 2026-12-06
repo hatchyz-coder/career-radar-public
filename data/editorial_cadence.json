@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "career-decision-postmortem",
-    "published_at": "2026-12-04",
+    "article_id": "ai-review-capacity-budget",
+    "published_at": "2026-12-07",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -518,7 +518,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-07"
     },
     {
       "article_id": "probation-period-exit-signals",
@@ -550,6 +551,15 @@
     {
       "article_id": "reference-check-preparation",
       "due_at": "2026-12-11",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "bonus-timing-job-change",
+      "due_at": "2026-12-14",
       "locales": [
         "ja",
         "en"
