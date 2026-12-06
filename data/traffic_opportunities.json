@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-05",
-    "end_date": "2026-12-02",
+    "start_date": "2026-11-06",
+    "end_date": "2026-12-03",
     "days": 28
   },
-  "source_generated_at": "2026-12-05T03:01:16+00:00",
-  "input_rows": 15,
-  "scored_rows": 15,
+  "source_generated_at": "2026-12-06T02:41:29+00:00",
+  "input_rows": 13,
+  "scored_rows": 13,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 1,
-    "observe": 14
+    "observe": 12
   },
   "top_opportunities": [
     {
@@ -75,20 +75,6 @@
       "priority_score": 17.1
     },
     {
-      "query": "0地点 転職",
-      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 42.0,
-      "expected_ctr": 0.008,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 12.1
-    },
-    {
       "query": "転職エージェント 副業",
       "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
       "clicks": 0,
@@ -117,12 +103,12 @@
       "priority_score": 11.8
     },
     {
-      "query": "フリーランス 転向 タイミング",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
+      "query": "0地点 転職",
+      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 28.0,
+      "position": 42.33,
       "expected_ctr": 0.008,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
@@ -165,20 +151,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 55.0,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 5.1
-    },
-    {
-      "query": "転職",
-      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 64.0,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",

@@ -4,11 +4,11 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-05",
-    "end_date": "2026-12-02",
+    "start_date": "2026-11-06",
+    "end_date": "2026-12-03",
     "days": 28
   },
-  "generated_at": "2026-12-05T03:01:16+00:00",
+  "generated_at": "2026-12-06T02:41:29+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
@@ -19,20 +19,20 @@
       "position": 88.833
     },
     {
-      "query": "0地点 転職",
-      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 42.0
-    },
-    {
       "query": "転職エージェント 副業",
       "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0.0,
       "position": 74.5
+    },
+    {
+      "query": "0地点 転職",
+      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 42.333
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -83,28 +83,12 @@
       "position": 26.0
     },
     {
-      "query": "フリーランス 転向 タイミング",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 28.0
-    },
-    {
       "query": "キャリア",
       "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
       "position": 55.0
-    },
-    {
-      "query": "転職",
-      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 64.0
     },
     {
       "query": "転職 市場価値 調べ方 評価基準",
