@@ -1,6 +1,6 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-12-07T04:14:35.504122+09:00
+Generated: 2026-12-07T10:50:43.411879+09:00
 
 ## Today — day0 — AI導入後に人間のレビュー能力を枯らさない設計
 
