@@ -1,6 +1,6 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-12-08T10:52:44.924597+09:00
+Generated: 2026-12-08T22:06:51.025600+09:00
 
 ## Today — day0 — 試用期間で『合わない』と判断するための確認項目
 
