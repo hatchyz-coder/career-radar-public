@@ -1,12 +1,12 @@
-# CareerRadar Social Pack — 2026-12-07
+# CareerRadar Social Pack — 2026-12-08
 
-Article: `ai-review-capacity-budget`
+Article: `probation-period-exit-signals`
 
 ## LinkedIn
 
-【AI導入後に人間のレビュー能力を枯らさない設計 / How to Preserve Human Review Capacity After AI Adoption】
+【試用期間で『合わない』と判断するための確認項目 / How to Judge Fit During a Probation Period】
 
-生成量が増えても確認能力が追いつかなければ、承認は形式化します。レビュー量、専門知識、訓練、停止権限を一つの能力予算として設計します。
+試用期間は、会社があなたを見る期間であると同時に、あなたが会社を見る期間だ。違和感を「慣れの問題」で片付けず、確認できる事実で判断する。
 
 CareerRadarでは今回、次の3点に分けて整理しました。
 ・市場の反応を一つの評価で決めない
@@ -16,14 +16,14 @@ CareerRadarでは今回、次の3点に分けて整理しました。
 このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
 
 記事はこちら
-https://career.hdnjapan.com/ja/articles/ai-review-capacity-budget.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-review-capacity-budget_ja
+https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_ja
 
 English follows below.
 
-When generation volume exceeds review capacity, approval becomes ceremonial. Treat reviewer time, expertise, training, and stop authority as an explicit capacit
+Probation runs both ways: the company is testing you, and you are testing the company. Judge the fit from checkable facts, not from a hope that discomfort fades
 
 Read the full article:
-https://career.hdnjapan.com/en/articles/ai-review-capacity-budget.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-review-capacity-budget_en
+https://career.hdnjapan.com/en/articles/probation-period-exit-signals.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_en
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -31,9 +31,9 @@ https://career.hdnjapan.com/en/articles/ai-review-capacity-budget.html?utm_sourc
 
 ## Facebook
 
-【AI導入後に人間のレビュー能力を枯らさない設計】
+【試用期間で『合わない』と判断するための確認項目】
 
-生成量が増えても確認能力が追いつかなければ、承認は形式化します。レビュー量、専門知識、訓練、停止権限を一つの能力予算として設計します。
+試用期間は、会社があなたを見る期間であると同時に、あなたが会社を見る期間だ。違和感を「慣れの問題」で片付けず、確認できる事実で判断する。
 
 キャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。
 
@@ -49,7 +49,7 @@ https://career.hdnjapan.com/en/articles/ai-review-capacity-budget.html?utm_sourc
 
 転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。
 
-https://career.hdnjapan.com/ja/articles/ai-review-capacity-budget.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=ai-review-capacity-budget_ja
+https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_ja
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -57,7 +57,7 @@ https://career.hdnjapan.com/ja/articles/ai-review-capacity-budget.html?utm_sourc
 
 ## X
 
-【AI導入後に人間のレビュー能力を枯らさない設計】
+【試用期間で『合わない』と判断するための確認項目】
 一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。
-https://career.hdnjapan.com/ja/articles/ai-review-capacity-budget.html?utm_source=x&utm_medium=social
+https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=x&utm_medium=social
 #CareerRadar

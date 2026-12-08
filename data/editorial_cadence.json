@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "ai-review-capacity-budget",
-    "published_at": "2026-12-07",
+    "article_id": "probation-period-exit-signals",
+    "published_at": "2026-12-08",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -528,7 +528,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-08"
     },
     {
       "article_id": "internal-transfer-vs-resignation",
@@ -560,6 +561,15 @@
     {
       "article_id": "bonus-timing-job-change",
       "due_at": "2026-12-14",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "offer-deadline-negotiation",
+      "due_at": "2026-12-15",
       "locales": [
         "ja",
         "en"
