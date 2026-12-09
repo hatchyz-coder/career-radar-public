@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-08",
-    "end_date": "2026-12-05",
+    "start_date": "2026-11-09",
+    "end_date": "2026-12-06",
     "days": 28
   },
-  "source_generated_at": "2026-12-08T07:15:52+00:00",
-  "input_rows": 10,
-  "scored_rows": 10,
+  "source_generated_at": "2026-12-09T06:04:50+00:00",
+  "input_rows": 8,
+  "scored_rows": 8,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 1,
-    "observe": 9
+    "observe": 7
   },
   "top_opportunities": [
     {
@@ -36,15 +36,15 @@
       "query": "evaluate mix talent on market access recruiting comparison",
       "page": "https://career.hdnjapan.com/en/articles/career-agent-comparison-framework.html",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 4.5,
-      "expected_ctr": 0.08,
-      "estimated_missed_clicks": 0.2,
+      "position": 5.0,
+      "expected_ctr": 0.06,
+      "estimated_missed_clicks": 0.1,
       "category": "observe",
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 31.8
+      "priority_score": 27.8
     },
     {
       "query": "キャリアレビューとは",
@@ -61,34 +61,6 @@
       "priority_score": 23.0
     },
     {
-      "query": "人材 アフィリエイト",
-      "page": "https://career.hdnjapan.com/disclosure.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 19.0,
-      "expected_ctr": 0.015,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 17.1
-    },
-    {
-      "query": "評価 年収",
-      "page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 26.0,
-      "expected_ctr": 0.008,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 11.8
-    },
-    {
       "query": "0地点 転職",
       "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
@@ -101,20 +73,6 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 8.2
-    },
-    {
-      "query": "転職エージェント 副業",
-      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 73.5,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 8.1
     },
     {
       "query": "フリーランス 正社員 戻る",
@@ -137,6 +95,20 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 66.0,
+      "expected_ctr": 0.004,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 5.1
+    },
+    {
+      "query": "転職エージェント 副業",
+      "page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 73.0,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",

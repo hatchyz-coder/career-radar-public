@@ -1,6 +1,6 @@
 {
   "schema_version": "traffic-action-queue.v1",
-  "generated_at": "2026-12-08T07:15:52.827994+00:00",
+  "generated_at": "2026-12-09T06:04:50.293681+00:00",
   "source_generated_at": null,
   "site": "https://career.hdnjapan.com/",
   "actionable_count": 1,
@@ -25,7 +25,7 @@
       "action_type": "observe",
       "query": "evaluate mix talent on market access recruiting comparison",
       "target_page": "https://career.hdnjapan.com/en/articles/career-agent-comparison-framework.html",
-      "priority_score": 31.8,
+      "priority_score": 27.8,
       "category": "observe",
       "reason": "データ量がまだ小さいため継続観測",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -49,32 +49,6 @@
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
-      "query": "人材 アフィリエイト",
-      "target_page": "https://career.hdnjapan.com/disclosure.html",
-      "priority_score": 17.1,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 5,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
-      "query": "評価 年収",
-      "target_page": "https://career.hdnjapan.com/articles/high-class-transition.html",
-      "priority_score": 11.8,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 6,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
       "query": "0地点 転職",
       "target_page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "priority_score": 8.2,
@@ -84,20 +58,7 @@
       "status": "observing"
     },
     {
-      "rank": 7,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
-      "query": "転職エージェント 副業",
-      "target_page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
-      "priority_score": 8.1,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -110,7 +71,7 @@
       "status": "observing"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -123,7 +84,20 @@
       "status": "observing"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "priority": "P3",
+      "lane": "monitoring",
+      "action_type": "observe",
+      "query": "転職エージェント 副業",
+      "target_page": "https://career.hdnjapan.com/ja/topics/self-directed-job-search.html",
+      "priority_score": 5.1,
+      "category": "observe",
+      "reason": "データ量がまだ小さいため継続観測",
+      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
+      "status": "observing"
+    },
+    {
+      "rank": 8,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
