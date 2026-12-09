@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "probation-period-exit-signals",
-    "published_at": "2026-12-08",
+    "article_id": "internal-transfer-vs-resignation",
+    "published_at": "2026-12-09",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -538,7 +538,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-09"
     },
     {
       "article_id": "remote-work-compensation-geography",
@@ -570,6 +571,15 @@
     {
       "article_id": "offer-deadline-negotiation",
       "due_at": "2026-12-15",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "resignation-timing-negotiation",
+      "due_at": "2026-12-16",
       "locales": [
         "ja",
         "en"

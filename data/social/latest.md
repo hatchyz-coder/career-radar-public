@@ -1,12 +1,12 @@
-# CareerRadar Social Pack — 2026-12-08
+# CareerRadar Social Pack — 2026-12-09
 
-Article: `probation-period-exit-signals`
+Article: `internal-transfer-vs-resignation`
 
 ## LinkedIn
 
-【試用期間で『合わない』と判断するための確認項目 / How to Judge Fit During a Probation Period】
+【社内異動と退職、どちらが得かを先に計算する方法 / Internal Transfer or Resignation: Calculate Before You Choose】
 
-試用期間は、会社があなたを見る期間であると同時に、あなたが会社を見る期間だ。違和感を「慣れの問題」で片付けず、確認できる事実で判断する。
+社内異動は「辞めずに変える」手段だが、万能ではない。異動で解ける問題と、会社を変えなければ解けない問題を分けて計算する。
 
 CareerRadarでは今回、次の3点に分けて整理しました。
 ・市場の反応を一つの評価で決めない
@@ -16,14 +16,14 @@ CareerRadarでは今回、次の3点に分けて整理しました。
 このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
 
 記事はこちら
-https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_ja
+https://career.hdnjapan.com/ja/articles/internal-transfer-vs-resignation.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-transfer-vs-resignation_ja
 
 English follows below.
 
-Probation runs both ways: the company is testing you, and you are testing the company. Judge the fit from checkable facts, not from a hope that discomfort fades
+An internal transfer changes your job without changing your employer, but it is not a universal solvent. Calculate which problems a transfer solves and which on
 
 Read the full article:
-https://career.hdnjapan.com/en/articles/probation-period-exit-signals.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_en
+https://career.hdnjapan.com/en/articles/internal-transfer-vs-resignation.html?utm_source=linkedin&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-transfer-vs-resignation_en
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -31,9 +31,9 @@ https://career.hdnjapan.com/en/articles/probation-period-exit-signals.html?utm_s
 
 ## Facebook
 
-【試用期間で『合わない』と判断するための確認項目】
+【社内異動と退職、どちらが得かを先に計算する方法】
 
-試用期間は、会社があなたを見る期間であると同時に、あなたが会社を見る期間だ。違和感を「慣れの問題」で片付けず、確認できる事実で判断する。
+社内異動は「辞めずに変える」手段だが、万能ではない。異動で解ける問題と、会社を変えなければ解けない問題を分けて計算する。
 
 キャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。
 
@@ -49,7 +49,7 @@ https://career.hdnjapan.com/en/articles/probation-period-exit-signals.html?utm_s
 
 転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。
 
-https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=probation-period-exit-signals_ja
+https://career.hdnjapan.com/ja/articles/internal-transfer-vs-resignation.html?utm_source=facebook&utm_medium=social&utm_campaign=career_radar_editorial&utm_content=internal-transfer-vs-resignation_ja
 
 #CareerRadar #キャリア #転職 #市場価値
 
@@ -57,7 +57,7 @@ https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_s
 
 ## X
 
-【試用期間で『合わない』と判断するための確認項目】
+【社内異動と退職、どちらが得かを先に計算する方法】
 一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。
-https://career.hdnjapan.com/ja/articles/probation-period-exit-signals.html?utm_source=x&utm_medium=social
+https://career.hdnjapan.com/ja/articles/internal-transfer-vs-resignation.html?utm_source=x&utm_medium=social
 #CareerRadar
