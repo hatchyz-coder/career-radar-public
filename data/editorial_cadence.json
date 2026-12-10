@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "remote-work-compensation-geography",
-    "published_at": "2026-12-10",
+    "article_id": "reference-check-preparation",
+    "published_at": "2026-12-11",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -558,7 +558,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-11"
     },
     {
       "article_id": "bonus-timing-job-change",
@@ -590,6 +591,15 @@
     {
       "article_id": "certification-roi-decision",
       "due_at": "2026-12-17",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "job-search-while-employed",
+      "due_at": "2026-12-18",
       "locales": [
         "ja",
         "en"
