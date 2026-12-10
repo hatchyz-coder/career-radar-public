@@ -5,8 +5,8 @@
     "maximum_gap_days": 2
   },
   "last_publication": {
-    "article_id": "internal-transfer-vs-resignation",
-    "published_at": "2026-12-09",
+    "article_id": "remote-work-compensation-geography",
+    "published_at": "2026-12-10",
     "article_count": 1,
     "locale_page_count": 2
   },
@@ -548,7 +548,8 @@
         "ja",
         "en"
       ],
-      "status": "queued"
+      "status": "published",
+      "published_at": "2026-12-10"
     },
     {
       "article_id": "reference-check-preparation",
@@ -580,6 +581,15 @@
     {
       "article_id": "resignation-timing-negotiation",
       "due_at": "2026-12-16",
+      "locales": [
+        "ja",
+        "en"
+      ],
+      "status": "queued"
+    },
+    {
+      "article_id": "certification-roi-decision",
+      "due_at": "2026-12-17",
       "locales": [
         "ja",
         "en"
