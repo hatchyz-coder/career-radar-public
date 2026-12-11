@@ -4,11 +4,11 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-10",
-    "end_date": "2026-12-07",
+    "start_date": "2026-11-11",
+    "end_date": "2026-12-08",
     "days": 28
   },
-  "generated_at": "2026-12-10T09:55:49+00:00",
+  "generated_at": "2026-12-11T11:06:27+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
@@ -17,14 +17,6 @@
       "impressions": 22,
       "ctr": 0.0,
       "position": 91.909
-    },
-    {
-      "query": "フリーランス 正社員 戻る",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 98.0
     },
     {
       "query": "evaluate mix talent on market access recruiting comparison",
@@ -51,12 +43,28 @@
       "position": 44.0
     },
     {
+      "query": "人材 アフィリエイト広告",
+      "page": "https://career.hdnjapan.com/disclosure.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 64.0
+    },
+    {
       "query": "転職 市場価値 調べ方 評価基準",
       "page": "https://career.hdnjapan.com/ja/articles/career-agent-comparison-framework.html",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
       "position": 66.0
+    },
+    {
+      "query": "フリーランス 正社員 戻る",
+      "page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 98.0
     }
   ]
 }

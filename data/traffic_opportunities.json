@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-10",
-    "end_date": "2026-12-07",
+    "start_date": "2026-11-11",
+    "end_date": "2026-12-08",
     "days": 28
   },
-  "source_generated_at": "2026-12-10T09:55:49+00:00",
-  "input_rows": 6,
-  "scored_rows": 6,
+  "source_generated_at": "2026-12-11T11:06:27+00:00",
+  "input_rows": 7,
+  "scored_rows": 7,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 1,
-    "observe": 5
+    "observe": 6
   },
   "top_opportunities": [
     {
@@ -61,20 +61,6 @@
       "priority_score": 23.0
     },
     {
-      "query": "フリーランス 正社員 戻る",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 98.0,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 8.1
-    },
-    {
       "query": "0地点 転職",
       "page": "https://career.hdnjapan.com/articles/career-navigation.html",
       "clicks": 0,
@@ -89,12 +75,40 @@
       "priority_score": 5.2
     },
     {
+      "query": "人材 アフィリエイト広告",
+      "page": "https://career.hdnjapan.com/disclosure.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 64.0,
+      "expected_ctr": 0.004,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 5.1
+    },
+    {
       "query": "転職 市場価値 調べ方 評価基準",
       "page": "https://career.hdnjapan.com/ja/articles/career-agent-comparison-framework.html",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
       "position": 66.0,
+      "expected_ctr": 0.004,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 5.1
+    },
+    {
+      "query": "フリーランス 正社員 戻る",
+      "page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 98.0,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
