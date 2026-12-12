@@ -1,6 +1,6 @@
 {
   "schema_version": "traffic-action-queue.v1",
-  "generated_at": "2026-12-11T11:06:28.008496+00:00",
+  "generated_at": "2026-12-12T11:27:49.707934+00:00",
   "source_generated_at": null,
   "site": "https://career.hdnjapan.com/",
   "actionable_count": 1,
@@ -12,7 +12,7 @@
       "action_type": "expand_topic_cluster",
       "query": "フリーランス 2年目",
       "target_page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
-      "priority_score": 33.7,
+      "priority_score": 33.3,
       "category": "long_term",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
       "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
@@ -20,19 +20,6 @@
     },
     {
       "rank": 2,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
-      "query": "evaluate mix talent on market access recruiting comparison",
-      "target_page": "https://career.hdnjapan.com/en/articles/career-agent-comparison-framework.html",
-      "priority_score": 27.8,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 3,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -45,7 +32,7 @@
       "status": "observing"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -58,7 +45,7 @@
       "status": "observing"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
@@ -71,25 +58,12 @@
       "status": "observing"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
       "query": "転職 市場価値 調べ方 評価基準",
       "target_page": "https://career.hdnjapan.com/ja/articles/career-agent-comparison-framework.html",
-      "priority_score": 5.1,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 7,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
-      "query": "フリーランス 正社員 戻る",
-      "target_page": "https://career.hdnjapan.com/ja/articles/freelance-to-employment-return-path.html",
       "priority_score": 5.1,
       "category": "observe",
       "reason": "データ量がまだ小さいため継続観測",
