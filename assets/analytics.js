@@ -68,21 +68,37 @@
   }
 
   function trackGatewayView() {
-    var gateways = document.querySelectorAll('[data-affiliate-funnel-gateway="true"]');
+    var gateways = Array.prototype.slice.call(document.querySelectorAll('[data-affiliate-funnel-gateway="true"]'));
     if (!gateways.length) return;
-    track('affiliate_gateway_view', {
-      page_path: window.location.pathname,
-      placement: gateways[0].getAttribute('data-placement') || ''
-    });
-    Array.prototype.forEach.call(gateways, function (gateway) {
+
+    function emit(gateway) {
+      var placement = gateway.getAttribute('data-placement') || '';
+      track('affiliate_gateway_view', {
+        page_path: window.location.pathname,
+        placement: placement
+      });
       trackMeta('ViewContent', {
-        content_name: gateway.getAttribute('data-placement') || '',
+        content_name: placement,
         content_category: 'affiliate_gateway',
         page_path: window.location.pathname
       });
-    });
-  }
+    }
 
+    if (!('IntersectionObserver' in window)) {
+      gateways.forEach(emit);
+      return;
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.25) return;
+        emit(entry.target);
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: [0.25] });
+
+    gateways.forEach(function (gateway) { observer.observe(gateway); });
+  }
   var seenAffiliateImpressions = [];
 
   function trackAffiliateImpressions() {
