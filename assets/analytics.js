@@ -20,6 +20,44 @@
     if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
   }
 
+  var META_PIXEL_ID = '1840036114089247';
+
+  try {
+    if (!window.fbq) {
+      var fbqStub = function () {
+        if (fbqStub.callMethod) {
+          fbqStub.callMethod.apply(fbqStub, arguments);
+        } else {
+          fbqStub.queue.push(arguments);
+        }
+      };
+      fbqStub.push = fbqStub;
+      fbqStub.loaded = true;
+      fbqStub.version = '2.0';
+      fbqStub.queue = [];
+      window.fbq = fbqStub;
+      if (!window._fbq) window._fbq = fbqStub;
+      var pixelTag = document.createElement('script');
+      pixelTag.async = true;
+      pixelTag.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      document.head.appendChild(pixelTag);
+    }
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  } catch (e) {
+    // Meta Pixel failures must not affect GA4 measurement.
+  }
+
+  function trackMeta(eventName, params, isCustom) {
+    try {
+      if (typeof window.fbq === 'function') {
+        window.fbq(isCustom ? 'trackCustom' : 'track', eventName, params || {});
+      }
+    } catch (e) {
+      // Ignore Meta Pixel errors so GA4 tracking continues.
+    }
+  }
+
   function cleanLabel(link) {
     var label = (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 120);
     if (!label && link.querySelector) {
@@ -30,11 +68,18 @@
   }
 
   function trackGatewayView() {
-    var gateway = document.querySelector('[data-affiliate-funnel-gateway="true"]');
-    if (!gateway) return;
+    var gateways = document.querySelectorAll('[data-affiliate-funnel-gateway="true"]');
+    if (!gateways.length) return;
     track('affiliate_gateway_view', {
       page_path: window.location.pathname,
-      placement: gateway.getAttribute('data-placement') || ''
+      placement: gateways[0].getAttribute('data-placement') || ''
+    });
+    Array.prototype.forEach.call(gateways, function (gateway) {
+      trackMeta('ViewContent', {
+        content_name: gateway.getAttribute('data-placement') || '',
+        content_category: 'affiliate_gateway',
+        page_path: window.location.pathname
+      });
     });
   }
 
@@ -113,6 +158,11 @@
         link_text: label,
         source_path: sourcePath
       });
+      trackMeta('CareerReviewClick', {
+        link_url: absolute.href,
+        link_text: label,
+        source_path: sourcePath
+      }, true);
     }
 
     if (link.getAttribute('data-affiliate-funnel-link') === 'true') {
@@ -154,6 +204,14 @@
         link_text: label,
         source_path: sourcePath
       });
+      trackMeta('AffiliateClick', {
+        partner_id: partnerId,
+        offer_id: offerId,
+        placement: placement,
+        source_path: sourcePath,
+        link_url: absolute.href,
+        link_text: label
+      }, true);
     }
 
     if (absolute.origin === window.location.origin && /\/(?:ja|en)\/articles\//.test(targetPath) && !/\/articles\/$/.test(targetPath)) {
