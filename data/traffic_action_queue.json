@@ -1,6 +1,6 @@
 {
   "schema_version": "traffic-action-queue.v1",
-  "generated_at": "2026-12-12T11:27:49.707934+00:00",
+  "generated_at": "2026-12-13T09:15:51.652326+00:00",
   "source_generated_at": null,
   "site": "https://career.hdnjapan.com/",
   "actionable_count": 1,
@@ -36,19 +36,6 @@
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",
-      "query": "0地点 転職",
-      "target_page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "priority_score": 5.2,
-      "category": "observe",
-      "reason": "データ量がまだ小さいため継続観測",
-      "guardrail": "No automatic public rewrite until the item has non-zero Search Console impressions and passes content-quality checks.",
-      "status": "observing"
-    },
-    {
-      "rank": 4,
-      "priority": "P3",
-      "lane": "monitoring",
-      "action_type": "observe",
       "query": "人材 アフィリエイト広告",
       "target_page": "https://career.hdnjapan.com/disclosure.html",
       "priority_score": 5.1,
@@ -58,7 +45,7 @@
       "status": "observing"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "priority": "P3",
       "lane": "monitoring",
       "action_type": "observe",

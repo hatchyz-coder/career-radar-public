@@ -4,11 +4,11 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-12",
-    "end_date": "2026-12-09",
+    "start_date": "2026-11-13",
+    "end_date": "2026-12-10",
     "days": 28
   },
-  "generated_at": "2026-12-12T11:27:49+00:00",
+  "generated_at": "2026-12-13T09:15:51+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
@@ -25,14 +25,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 11.0
-    },
-    {
-      "query": "0地点 転職",
-      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 44.0
     },
     {
       "query": "人材 アフィリエイト広告",

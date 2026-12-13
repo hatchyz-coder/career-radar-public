@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-12",
-    "end_date": "2026-12-09",
+    "start_date": "2026-11-13",
+    "end_date": "2026-12-10",
     "days": 28
   },
-  "source_generated_at": "2026-12-12T11:27:49+00:00",
-  "input_rows": 5,
-  "scored_rows": 5,
+  "source_generated_at": "2026-12-13T09:15:51+00:00",
+  "input_rows": 4,
+  "scored_rows": 4,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 1,
-    "observe": 4
+    "observe": 3
   },
   "top_opportunities": [
     {
@@ -45,20 +45,6 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 23.0
-    },
-    {
-      "query": "0地点 転職",
-      "page": "https://career.hdnjapan.com/articles/career-navigation.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 44.0,
-      "expected_ctr": 0.008,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 5.2
     },
     {
       "query": "人材 アフィリエイト広告",
