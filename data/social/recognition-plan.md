@@ -1,6 +1,6 @@
 # CareerRadar Recognition Plan
 
-Generated: 2026-12-13T18:07:44.337125+09:00
+Generated: 2026-12-13T19:51:59.105515+09:00
 
 ## Today — day3 — リモート勤務の報酬が勤務地で変わる仕組みと交渉の進め方
 
