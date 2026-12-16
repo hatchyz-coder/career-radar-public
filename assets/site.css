@@ -269,3 +269,17 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 
 .article-hero { margin: 0 0 34px; }
 .article-hero img { display: block; width: 100%; height: auto; border-radius: 12px; }
+
+.partner-catch { font-weight: 700; font-size: 16px; line-height: 1.7; }
+.partner-subhead { margin: 18px 0 8px; font-size: 15px; }
+.partner-points { margin: 0 0 12px; padding-left: 20px; }
+.partner-points li { margin-bottom: 8px; line-height: 1.8; }
+.partner-note { line-height: 1.8; }
+.partner-flow { font-size: 13px; color: var(--muted); line-height: 1.8; }
+.compare-table-wrap { overflow-x: auto; margin: 20px 0 8px; }
+.compare-table { border-collapse: collapse; width: 100%; font-size: 13px; line-height: 1.7; }
+.compare-table th, .compare-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.compare-table th { background: var(--dark); color: #fff; }
+.market-test-note { margin-top: 28px; padding: 20px 22px; border: 1px solid var(--line); }
+.market-test-note h3 { margin: 0 0 8px; font-size: 16px; }
+.market-test-note p { line-height: 1.9; margin: 0; }
