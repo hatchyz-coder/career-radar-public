@@ -89,13 +89,16 @@
       return;
     }
 
+    // The gateway element spans the whole comparison block, so a 25%
+    // intersection ratio can exceed the viewport height and never fire.
+    // Use a 5% threshold so "reached the comparison block" is recorded.
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (!entry.isIntersecting || entry.intersectionRatio < 0.25) return;
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.05) return;
         emit(entry.target);
         observer.unobserve(entry.target);
       });
-    }, { threshold: [0.25] });
+    }, { threshold: [0.05] });
 
     gateways.forEach(function (gateway) { observer.observe(gateway); });
   }
@@ -108,20 +111,23 @@
     function emit(container) {
       var partnerId = container.getAttribute('data-partner-id') || '';
       var offerId = container.getAttribute('data-offer-id') || '';
+      var ctaPosition = container.getAttribute('data-cta-position') || '';
       var placementContainer = container.closest && container.closest('[data-placement]');
       var placement = placementContainer ? (placementContainer.getAttribute('data-placement') || '') : '';
-      var key = partnerId + '|' + offerId + '|' + placement;
+      var key = partnerId + '|' + offerId + '|' + placement + '|' + ctaPosition;
       if (seenAffiliateImpressions.indexOf(key) !== -1) return;
       seenAffiliateImpressions.push(key);
       track('affiliate_impression', {
         provider: partnerId,
         offer_id: offerId,
         placement: placement,
+        cta_position: ctaPosition,
         source_path: window.location.pathname
       });
       if (partnerId === 'assign') {
         track('affiliate_assign_impression', {
           placement: placement,
+          cta_position: ctaPosition,
           source_path: window.location.pathname
         });
       }
@@ -196,10 +202,15 @@
       var partnerId = partnerContainer.getAttribute('data-partner-id') || '';
       var offerId = partnerContainer.getAttribute('data-offer-id') || '';
       var placement = placementContainer ? (placementContainer.getAttribute('data-placement') || '') : '';
+      var ctaContainer = link.closest('[data-cta-position]');
+      var ctaPosition = ctaContainer
+        ? (ctaContainer.getAttribute('data-cta-position') || '')
+        : (link.closest('.partner-banner') ? 'banner' : 'card-bottom');
       track('affiliate_click', {
         provider: partnerId,
         offer_id: offerId,
         placement: placement,
+        cta_position: ctaPosition,
         source_path: sourcePath,
         link_url: absolute.href,
         link_text: label
@@ -207,6 +218,7 @@
       if (partnerId === 'assign') {
         track('affiliate_assign_click', {
           placement: placement,
+          cta_position: ctaPosition,
           source_path: sourcePath,
           link_url: absolute.href,
           link_text: label
@@ -216,6 +228,7 @@
         partner_id: partnerId,
         offer_id: offerId,
         placement: placement,
+        cta_position: ctaPosition,
         link_url: absolute.href,
         link_text: label,
         source_path: sourcePath
@@ -224,6 +237,7 @@
         partner_id: partnerId,
         offer_id: offerId,
         placement: placement,
+        cta_position: ctaPosition,
         source_path: sourcePath,
         link_url: absolute.href,
         link_text: label
