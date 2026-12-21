@@ -4,19 +4,19 @@
   "monitoring_started_at": "2026-09-03",
   "warmup_days": 7,
   "window": {
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-16",
+    "start_date": "2026-11-21",
+    "end_date": "2026-12-18",
     "days": 28
   },
-  "generated_at": "2026-12-19T23:58:47+00:00",
+  "generated_at": "2026-12-21T00:41:03+00:00",
   "rows": [
     {
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 18,
       "ctr": 0.0,
-      "position": 93.667
+      "position": 93.278
     },
     {
       "query": "キャリアレビューとは",

@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-19",
-    "end_date": "2026-12-16",
+    "start_date": "2026-11-21",
+    "end_date": "2026-12-18",
     "days": 28
   },
-  "source_generated_at": "2026-12-19T23:58:47+00:00",
+  "source_generated_at": "2026-12-21T00:41:03+00:00",
   "input_rows": 4,
   "scored_rows": 4,
   "summary": {
@@ -22,15 +22,15 @@
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 18,
       "ctr": 0.0,
-      "position": 93.67,
+      "position": 93.28,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.1,
       "category": "long_term",
       "recommended_action": "cluster_or_expand",
       "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
-      "priority_score": 33.3
+      "priority_score": 32.2
     },
     {
       "query": "キャリアレビューとは",
