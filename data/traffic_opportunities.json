@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-24",
-    "end_date": "2026-12-21",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-22",
     "days": 28
   },
-  "source_generated_at": "2026-12-24T01:49:25+00:00",
+  "source_generated_at": "2026-12-25T01:43:34+00:00",
   "input_rows": 4,
   "scored_rows": 4,
   "summary": {
@@ -14,24 +14,10 @@
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
-    "long_term": 1,
-    "observe": 3
+    "long_term": 0,
+    "observe": 4
   },
   "top_opportunities": [
-    {
-      "query": "フリーランス 2年目",
-      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0.0,
-      "position": 93.09,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "long_term",
-      "recommended_action": "cluster_or_expand",
-      "reason": "需要シグナルはあるが順位が低く、記事強化または新規クラスタ候補",
-      "priority_score": 28.6
-    },
     {
       "query": "キャリアレビューとは",
       "page": "https://career.hdnjapan.com/review.html",
@@ -45,6 +31,20 @@
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
       "priority_score": 23.0
+    },
+    {
+      "query": "フリーランス 2年目",
+      "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0.0,
+      "position": 93.33,
+      "expected_ctr": 0.004,
+      "estimated_missed_clicks": 0.0,
+      "category": "observe",
+      "recommended_action": "wait_for_more_data",
+      "reason": "データ量がまだ小さいため継続観測",
+      "priority_score": 17.2
     },
     {
       "query": "人材 アフィリエイト広告",
