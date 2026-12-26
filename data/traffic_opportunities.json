@@ -2,20 +2,20 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-25",
-    "end_date": "2026-12-22",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-23",
     "days": 28
   },
-  "source_generated_at": "2026-12-25T01:43:34+00:00",
-  "input_rows": 4,
-  "scored_rows": 4,
+  "source_generated_at": "2026-12-26T01:41:29+00:00",
+  "input_rows": 3,
+  "scored_rows": 3,
   "summary": {
     "quick_win": 0,
     "ctr_fix": 0,
     "content_gap": 0,
     "defend": 0,
     "long_term": 0,
-    "observe": 4
+    "observe": 3
   },
   "top_opportunities": [
     {
@@ -36,15 +36,15 @@
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 93.33,
+      "position": 93.62,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 17.2
+      "priority_score": 16.4
     },
     {
       "query": "人材 アフィリエイト広告",
@@ -53,20 +53,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 64.0,
-      "expected_ctr": 0.004,
-      "estimated_missed_clicks": 0.0,
-      "category": "observe",
-      "recommended_action": "wait_for_more_data",
-      "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 5.1
-    },
-    {
-      "query": "転職 市場価値 調べ方 評価基準",
-      "page": "https://career.hdnjapan.com/ja/articles/career-agent-comparison-framework.html",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 66.0,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
