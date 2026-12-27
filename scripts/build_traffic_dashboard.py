@@ -10,7 +10,7 @@ SOCIAL = ROOT / "data" / "social" / "latest.json"
 CADENCE = ROOT / "data" / "editorial_cadence.json"
 SEARCH = ROOT / "data" / "search_console_queries.json"
 ACTIONS = ROOT / "data" / "traffic_action_queue.json"
-OUT = ROOT / "traffic-dashboard.html"
+OUT = ROOT / "_traffic-dashboard.html"
 
 
 def load(path: Path) -> dict:

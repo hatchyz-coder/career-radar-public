@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="CareerRadar daily traffic operations dashboard">
+  <title>CareerRadar Traffic Dashboard</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    :root { color-scheme: light; }
+    body { background:#f6f7f9; }
+    .dash { max-width:1180px; margin:0 auto; padding:28px 20px 56px; }
+    .dash-header { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; margin-bottom:22px; }
+    .dash-header h1 { margin:.15rem 0 .4rem; }
+    .muted { color:#667085; }
+    .status-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:18px 0 26px; }
+    .status-card, .post-card, .today-card { background:#fff; border:1px solid #e4e7ec; border-radius:16px; padding:18px; box-shadow:0 1px 2px rgba(16,24,40,.04); }
+    .status-card strong { display:block; font-size:1.02rem; margin-top:5px; overflow-wrap:anywhere; }
+    .kicker { font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; color:#667085; }
+    .today-card { margin-bottom:18px; }
+    .today-card h2 { margin:.25rem 0 .5rem; }
+    .today-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+    .today-actions a { text-decoration:none; }
+    .post-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .post-card:first-child { grid-column:1 / -1; }
+    .post-head { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; margin-bottom:10px; }
+    .post-head h2 { margin:.25rem 0 0; }
+    .priority { display:inline-block; font-size:.74rem; font-weight:700; background:#101828; color:#fff; border-radius:999px; padding:4px 8px; }
+    textarea { width:100%; min-height:280px; border:1px solid #d0d5dd; border-radius:12px; padding:14px; box-sizing:border-box; resize:vertical; font:inherit; line-height:1.6; background:#fcfcfd; }
+    .post-card:first-child textarea { min-height:360px; }
+    button.copy { border:0; border-radius:10px; padding:10px 14px; font-weight:700; cursor:pointer; background:#111827; color:#fff; }
+    button.copy.done { background:#027a48; }
+    .footer-note { margin-top:18px; color:#667085; font-size:.9rem; }
+    @media (max-width:800px) {
+      .status-grid { grid-template-columns:1fr 1fr; }
+      .post-grid { grid-template-columns:1fr; }
+      .post-card:first-child { grid-column:auto; }
+      .dash-header { display:block; }
+    }
+    @media (max-width:520px) { .status-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<main class="dash">
+  <header class="dash-header">
+    <div>
+      <div class="kicker">CareerRadar Operator</div>
+      <h1>Traffic Dashboard</h1>
+      <div class="muted">今日やることを1画面に集約。投稿文はそのままコピーできます。</div>
+    </div>
+    <a class="button secondary" href="index.html">CareerRadar本体を見る</a>
+  </header>
+
+  <section class="status-grid">
+    <div class="status-card"><span class="kicker">Latest publication</span><strong>2026-12-14</strong><span class="muted">bonus-timing-job-change</span></div>
+    <div class="status-card"><span class="kicker">Next release</span><strong>2026-12-15</strong><span class="muted">offer-deadline-negotiation</span></div>
+    <div class="status-card"><span class="kicker">Search Console</span><strong>Search Console実データ 4行を取得済み</strong><span class="muted">Traffic Action Queue: 1件</span></div>
+    <div class="status-card"><span class="kicker">Traffic actions</span><strong>1件</strong><span class="muted">Search Console由来の優先アクション</span></div>
+  </section>
+
+  <section class="today-card">
+    <span class="priority">TODAY / 最優先</span>
+    <h2>LinkedInへ1投稿</h2>
+    <p><strong>賞与の支給日と転職タイミングを感情で決めない方法</strong></p>
+    <p class="muted">まずLinkedIn。余力があればFacebook → Xの順で配信。各リンクはUTM付きです。</p>
+    <div class="today-actions">
+      <a class="button primary" href="https://career.hdnjapan.com/ja/articles/bonus-timing-job-change.html?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=career_radar_editorial&amp;utm_content=bonus-timing-job-change_ja" target="_blank" rel="noopener">日本語記事を開く</a>
+      <a class="button secondary" href="https://career.hdnjapan.com/en/articles/bonus-timing-job-change.html?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=career_radar_editorial&amp;utm_content=bonus-timing-job-change_en" target="_blank" rel="noopener">英語記事を開く</a>
+    </div>
+  </section>
+
+  <section class="post-grid">
+    <section class="post-card">
+          <div class="post-head"><div><span class="priority">P0</span><h2>LinkedIn</h2></div><button class="copy" data-copy="linkedin">コピー</button></div>
+          <textarea id="copy-linkedin" readonly>【賞与の支給日と転職タイミングを感情で決めない方法 / Bonus Dates and Job-Change Timing: Decide by Rules, Not Mood】
+
+「賞与をもらってから辞める」は感情ではなく計算の問題だ。支給日、在籍条件、転職市場の季節性を並べれば、答えは先に出る。
+
+CareerRadarでは今回、次の3点に分けて整理しました。
+・市場の反応を一つの評価で決めない
+・実績を外部から確認できる形へ変える
+・次の行動を小さく試して更新する
+
+このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
+
+記事はこちら
+https://career.hdnjapan.com/ja/articles/bonus-timing-job-change.html?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=career_radar_editorial&amp;utm_content=bonus-timing-job-change_ja
+
+English follows below.
+
+&quot;Leave after the bonus&quot; is arithmetic, not sentiment. Line up the payment date, the eligibility conditions, and the hiring market&#x27;s seasons, and the answer appe
+
+Read the full article:
+https://career.hdnjapan.com/en/articles/bonus-timing-job-change.html?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=career_radar_editorial&amp;utm_content=bonus-timing-job-change_en
+
+#CareerRadar #キャリア #転職 #市場価値</textarea>
+        </section>
+    <section class="post-card">
+          <div class="post-head"><div><span class="priority">P1</span><h2>Facebook</h2></div><button class="copy" data-copy="facebook">コピー</button></div>
+          <textarea id="copy-facebook" readonly>【賞与の支給日と転職タイミングを感情で決めない方法】
+
+「賞与をもらってから辞める」は感情ではなく計算の問題だ。支給日、在籍条件、転職市場の季節性を並べれば、答えは先に出る。
+
+キャリアの話になると、私たちはつい『紹介が来た／来ない』『年収が上がった／下がった』『肩書きが強い／弱い』のように、一つの数字や一人の評価者で結論を出しがちです。
+
+でも本当に知りたいのは、別の会社、別の案件、別の働き方でも、自分の経験が価値として通用するかどうかです。
+
+今回のCareerRadarでは、
+・市場の反応を一つの評価で決めない
+・実績を外部から確認できる形へ変える
+・次の行動を小さく試して更新する
+という視点で整理しました。
+
+このテーマを、自分の次のキャリア判断にどう使えるでしょうか。
+
+転職エージェントも求人サイトも便利です。ただ、キャリアの主導権まで預ける必要はありません。市場を観測し、自分の仮説を持ち、複数の経路で確かめる。そのための材料として使っていただければと思います。
+
+https://career.hdnjapan.com/ja/articles/bonus-timing-job-change.html?utm_source=facebook&amp;utm_medium=social&amp;utm_campaign=career_radar_editorial&amp;utm_content=bonus-timing-job-change_ja
+
+#CareerRadar #キャリア #転職 #市場価値</textarea>
+        </section>
+    <section class="post-card">
+          <div class="post-head"><div><span class="priority">P2</span><h2>X</h2></div><button class="copy" data-copy="x">コピー</button></div>
+          <textarea id="copy-x" readonly>【賞与の支給日と転職タイミングを感情で決めない方法】
+一つの評価だけで市場価値を決めない。市場の反応を分解して見るためのフレームです。
+https://career.hdnjapan.com/ja/articles/bonus-timing-job-change.html?utm_source=x&amp;utm_medium=social
+#CareerRadar</textarea>
+        </section>
+  </section>
+
+  <p class="footer-note">このページは検索エンジン向けではなく運用確認用です。Search Consoleの検索語そのものは表示しません。</p>
+</main>
+<script>
+  document.querySelectorAll('button.copy').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const key = button.dataset.copy;
+      const text = document.getElementById('copy-' + key).value;
+      try {
+        await navigator.clipboard.writeText(text);
+        button.textContent = 'コピー済み';
+        button.classList.add('done');
+        setTimeout(() => { button.textContent = 'コピー'; button.classList.remove('done'); }, 1600);
+      } catch (e) {
+        const area = document.getElementById('copy-' + key);
+        area.focus(); area.select(); document.execCommand('copy');
+        button.textContent = 'コピー済み';
+      }
+    });
+  });
+</script>
+</body>
+</html>
