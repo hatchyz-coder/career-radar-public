@@ -178,15 +178,11 @@ def body_html(topic: dict, locale: str) -> str:
             parts.extend([f"<h2>{html.escape(heading)}</h2>", f"<p>{html.escape(p1)}</p>", f"<p>{html.escape(p2)}</p>"])
     if locale == "ja":
         parts.extend([
-            "<h2>根拠の扱い方</h2>",
-            "<p>CareerRadarでは、公開資料が示す事実と、そこから導く解釈を分けます。WEFやOECDなどの調査は方向性を考える背景情報として扱い、個人の年収や成果を保証する根拠には使いません。</p>",
             "<h2>CareerRadarの実践チェック</h2>",
             "<p>次の応募や面談の前に確認する。①市場価値と求人在庫を分けているか。②成果・判断・再現性を説明できるか。③一つのチャネルで結論を出していないか。④見送り理由を記録しているか。⑤30日から90日で戦略を更新する仕組みがあるか。</p>",
         ])
     else:
         parts.extend([
-            "<h2>Evidence and interpretation</h2>",
-            "<p>CareerRadar separates source-supported facts from interpretation. Reports from bodies such as the WEF, OECD, and PMI are context for direction, not guarantees of individual pay or outcomes.</p>",
             "<h2>CareerRadar action check</h2>",
             "<p>Before your next application or interview: separate market value from one channel's inventory, be ready to explain outcomes and decisions, test more than one route, record rejection reasons, and set a 30- to 90-day review point.</p>",
         ])
