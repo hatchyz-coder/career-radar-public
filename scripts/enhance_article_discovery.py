@@ -57,7 +57,7 @@ def enhance_home(items):
     # Editorial picks are deliberately not presented as measured popularity.
     picks=[i for i in items if any(k in i["id"] for k in ("pmo","midcareer","direct-client","career-agent","ai-"))][:6]
     if len(picks)<3: picks=items[:6]
-    block=f'''<!-- HOME_DISCOVERY_START --><section class="section" id="latest"><div class="eyebrow">新着記事</div><h2>新しい記事から読む</h2><p class="section-intro">CareerRadarの最新記事を公開日の新しい順に表示しています。</p><div class="grid">{latest}</div><div class="actions"><a class="button secondary" href="ja/articles/index.html">新着記事をすべて見る</a></div></section><section class="section" id="featured"><div class="eyebrow">注目記事</div><h2>まず読んでほしいテーマ</h2><p class="section-intro">実測PVランキングが十分に蓄積するまでは、CareerRadarの主要テーマから編集上の注目記事を表示します。</p><div class="grid">{"".join(card(i) for i in picks)}</div></section><!-- HOME_DISCOVERY_END -->'''
+    block=f'''<!-- HOME_DISCOVERY_START --><section class="section" id="latest"><div class="eyebrow">新着記事</div><h2>新しい記事から読む</h2><p class="section-intro">CareerRadarの最新記事を公開日の新しい順に表示しています。</p><div class="grid">{latest}</div><div class="actions"><a class="button secondary" href="ja/articles/index.html">新着記事をすべて見る</a></div></section><section class="section" id="featured"><div class="eyebrow">注目記事</div><h2>まず読んでほしいテーマ</h2><div class="grid">{"".join(card(i) for i in picks)}</div></section><!-- HOME_DISCOVERY_END -->'''
     pattern=re.escape("<!-- HOME_DISCOVERY_START -->")+r".*?"+re.escape("<!-- HOME_DISCOVERY_END -->")
     if re.search(pattern,text,re.S):
         text=re.sub(pattern,block,text,flags=re.S)
