@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-23",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-24",
     "days": 28
   },
-  "source_generated_at": "2026-12-26T01:41:29+00:00",
+  "source_generated_at": "2026-12-27T01:00:11+00:00",
   "input_rows": 3,
   "scored_rows": 3,
   "summary": {
@@ -36,15 +36,15 @@
       "query": "フリーランス 2年目",
       "page": "https://career.hdnjapan.com/ja/articles/freelance-transition-risk.html",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 93.62,
+      "position": 94.17,
       "expected_ctr": 0.004,
       "estimated_missed_clicks": 0.0,
       "category": "observe",
       "recommended_action": "wait_for_more_data",
       "reason": "データ量がまだ小さいため継続観測",
-      "priority_score": 16.4
+      "priority_score": 14.5
     },
     {
       "query": "人材 アフィリエイト広告",
