@@ -2,11 +2,11 @@
   "schema_version": "traffic-opportunities.v1",
   "site": "https://career.hdnjapan.com/",
   "source_window": {
-    "start_date": "2026-12-01",
-    "end_date": "2026-12-28",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-29",
     "days": 28
   },
-  "source_generated_at": "2026-12-31T01:54:28+00:00",
+  "source_generated_at": "2027-01-01T02:05:03+00:00",
   "input_rows": 1,
   "scored_rows": 1,
   "summary": {
